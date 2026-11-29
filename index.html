@@ -1,152 +1,140 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4f2eb">
-<meta name="description" content="AppKart is the software catalogue by Shiva Putti. Find original project repositories, app identities and clearly labelled Android build or release routes.">
-<meta name="author" content="Shiva Putti"><meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="https://appkart-bay.vercel.app/"><link rel="icon" href="./favicon.svg" type="image/svg+xml">
-<meta property="og:type" content="website"><meta property="og:site_name" content="AppKart"><meta property="og:title" content="AppKart — The software catalogue by Shiva Putti"><meta property="og:description" content="Browse original project sources and available app builds."><meta property="og:url" content="https://appkart-bay.vercel.app/"><meta property="og:image" content="https://appkart-bay.vercel.app/social-preview.svg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AppKart — Shiva Putti"><meta name="twitter:description" content="Original sources. Clear build routes. One project catalogue."><meta name="twitter:image" content="https://appkart-bay.vercel.app/social-preview.svg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://appkart-bay.vercel.app/#website","url":"https://appkart-bay.vercel.app/","name":"AppKart","publisher":{"@id":"https://github.com/puttishiva147"}},{"@type":"Person","@id":"https://github.com/puttishiva147","name":"Shiva Putti","alternateName":["Shiva","Shiva Putti","Putti Shiva","Putti Shiva Mallaya"],"url":"https://github.com/puttishiva147","sameAs":["https://github.com/puttishiva147"]},{"@type":"CollectionPage","url":"https://appkart-bay.vercel.app/","name":"AppKart software catalogue","about":{"@id":"https://github.com/puttishiva147"}}]}</script>
-<title>AppKart — Original project sources and app builds</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11130f">
+<meta name="description" content="AppKart is an independent software library by Shiva Putti. Explore original projects, verified sources, real build status and application details.">
+<meta name="author" content="Shiva Putti">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://appkart-bay.vercel.app/">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AppKart">
+<meta property="og:title" content="AppKart — Independent Software Library">
+<meta property="og:description" content="A considered catalogue of independent software projects, original sources and verified build status.">
+<meta property="og:url" content="https://appkart-bay.vercel.app/">
+<meta property="og:image" content="https://appkart-bay.vercel.app/social-preview.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AppKart — Independent Software Library">
+<meta name="twitter:description" content="Original projects. Honest release status. One library.">
+<meta name="twitter:image" content="https://appkart-bay.vercel.app/social-preview.svg">
+<title>AppKart — Independent Software Library</title>
 <style>
-:root{--paper:#f4f2eb;--paper2:#ebe8de;--card:#fffefa;--ink:#20221d;--muted:#66685f;--quiet:#8b8c81;--line:#dcd9ce;--accent:#b9d66a;--accent-ink:#253013;--deep:#242821;--serif:Georgia,"Times New Roman",serif;--sans:"Instrument Sans","DM Sans",Inter,ui-sans-serif,system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.55}a{color:inherit}button,input,select{font:inherit}.shell{max-width:1320px;width:calc(100% - 64px);margin:auto}
-.topbar{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-.wordmark{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:600;font-size:17px;letter-spacing:-.3px}.mark{height:34px;width:34px;border-radius:9px;background:var(--deep);color:var(--accent);display:grid;place-items:center;font-size:12px;letter-spacing:-1px}
-.nav{display:flex;align-items:center;gap:28px}.nav a{font-size:13px;color:var(--muted);text-decoration:none}.nav a:hover{color:var(--ink)}.nav .github{padding:8px 13px;border:1px solid var(--line);border-radius:8px;color:var(--ink)}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,.88fr);gap:56px;align-items:center;padding:74px 0 66px;min-height:520px}
-.eyebrow{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:11px;margin:0 0 22px}.eyebrow:before{content:"";width:22px;height:1px;background:var(--ink)}
-h1{font-family:var(--serif);font-size:clamp(46px,6vw,76px);line-height:.99;letter-spacing:-2.6px;font-weight:400;max-width:690px;margin:0 0 22px}
-.hero-copy{max-width:560px;font-size:17px;line-height:1.65;color:#595b52;margin:0}.hero-copy strong{font-weight:600;color:var(--ink)}
-.hero-actions{display:flex;align-items:center;gap:10px;margin-top:28px}.btn{height:46px;display:inline-flex;align-items:center;justify-content:center;padding:0 17px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;transition:background .16s var(--ease),border-color .16s var(--ease),transform .16s var(--ease)}.btn:active{transform:scale(.98)}.btn-primary{background:var(--deep);color:#fffefa;border:1px solid var(--deep)}.btn-primary:hover{background:#363b31}.btn-secondary{border:1px solid #c8c6bb;background:transparent;color:var(--ink)}.btn-secondary:hover{background:#eae8df}
-.hero-art{position:relative;min-height:350px;background:var(--deep);border-radius:16px;overflow:hidden;padding:25px;color:#f6f4ec}
-.art-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff24;padding-bottom:17px;font-size:11px;color:#c8cabe}.art-top strong{font-weight:500;color:#f6f4ec}
-.art-feature{display:grid;grid-template-columns:104px 1fr;gap:19px;align-items:center;padding:25px 0 21px;border-bottom:1px solid #ffffff24}
-.feature-logo{width:104px;height:104px;background:#30362b;border-radius:13px;display:grid;place-items:center;overflow:hidden}.feature-logo img{width:100%;height:100%;object-fit:contain;padding:9px}.feature-logo span{font-family:var(--serif);font-size:35px;color:var(--accent)}
-.art-feature h2{font-family:var(--serif);font-size:30px;font-weight:400;line-height:1.05;margin:0 0 7px}.art-feature p{font-size:12px;color:#c8cabe;margin:0 0 12px}.art-link{font-size:11px;color:var(--accent);text-decoration:none;border-bottom:1px solid #b9d66a66;padding-bottom:3px}
-.art-index{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:18px}.art-tile{height:65px;border-radius:9px;background:#30362b;display:grid;place-items:center;overflow:hidden}.art-tile img{width:100%;height:100%;object-fit:contain;padding:8px}.art-tile span{font-family:var(--serif);font-size:19px;color:#d7dfc3}
-.art-caption{display:flex;justify-content:space-between;gap:12px;margin-top:12px;color:#aeb2a3;font-size:10px}
-.metrics{display:flex;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;margin-bottom:54px}.metric{padding:0 34px;border-right:1px solid var(--line)}.metric:first-child{padding-left:0}.metric:last-child{border:0}.metric strong{display:block;font-size:21px;line-height:1.1;font-weight:500;font-variant-numeric:tabular-nums}.metric span{display:block;margin-top:5px;color:var(--quiet);font-size:11px}
-.catalog{padding:0 0 76px}.catalog-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:24px}.catalog-head h2{font-family:var(--serif);font-size:38px;font-weight:400;letter-spacing:-1px;line-height:1.1;margin:0 0 7px}.catalog-head p{color:var(--muted);font-size:13px;margin:0}
-.search-area{display:grid;grid-template-columns:minmax(220px,1.5fr) repeat(4,minmax(125px,1fr)) auto;gap:8px;margin-bottom:12px}.reset-filter{cursor:pointer;background:#ebe9e0;font-weight:600}.reset-filter:hover{background:#e1dfd5}.field{height:43px;border:1px solid #d5d2c7;border-radius:8px;background:#fbfaf5;color:var(--ink);padding:0 12px;outline:none;min-width:0}.field::placeholder{color:#898a80}.field:focus{border-color:#727c55;box-shadow:0 0 0 2px #b9d66a55}
-.list-head{display:grid;grid-template-columns:58px minmax(240px,1fr) 130px 150px 190px;gap:16px;padding:11px 14px;color:var(--quiet);font-size:10px;border-bottom:1px solid var(--line);letter-spacing:.02em}
-.project-list{border-bottom:1px solid var(--line)}.project{display:grid;grid-template-columns:58px minmax(240px,1fr) 130px 150px 190px;gap:16px;align-items:center;padding:16px 14px;border-bottom:1px solid var(--line);transition:background .16s var(--ease)}.project:hover{background:#ebe9e0}.project:last-child{border-bottom:0}
-.project-logo{width:48px;height:48px;border-radius:10px;background:#e8e6dc;border:1px solid #dfddd2;display:grid;place-items:center;overflow:hidden}.project-logo img{width:100%;height:100%;object-fit:contain;padding:5px}.project-logo span{font-family:var(--serif);font-size:19px;color:#586044}
-.project-name{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.project-name h3{font-size:15px;font-weight:600;letter-spacing:-.2px;margin:0}.visibility{font-size:10px;color:#74766b;background:#eeece4;border:1px solid #dedbd0;padding:2px 6px;border-radius:4px}.project-desc{font-size:12px;color:#66685f;line-height:1.45;margin:4px 0 0;max-width:690px}
-.meta{font-size:11px;color:#66685f}.status{display:inline-flex;align-items:center;gap:7px;font-size:11px;color:#5e6255}.status:before{content:"";width:6px;height:6px;background:#a6a99a;border-radius:50%;flex:none}.status.ready:before{background:#6d8d3e}.status.private:before{background:#b18d4e}
-.actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.source-link,.build-link,.detail-link{font-size:11px;text-decoration:none;padding:7px 9px;border-radius:6px;border:1px solid #d3d0c5;color:#373a32;background:#faf9f3;white-space:nowrap}.source-link:hover{border-color:#858a75;background:#fff}.build-link{background:var(--deep);border-color:var(--deep);color:#fffefa}.build-link:hover{background:#3a4033}.detail-link{border:1px solid #c7c4b8;background:#ebe9e0;color:#36392f;text-decoration:none;padding:7px 9px;border-radius:6px;white-space:nowrap}.detail-link:hover{background:#e0ded3}.no-link{font-size:10px;color:#8b8c81}
-.empty{display:none;padding:36px 14px;text-align:center;color:var(--muted);border-bottom:1px solid var(--line)}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;border-top:1px solid var(--line);padding:34px 0 48px}.about h2{font-family:var(--serif);font-size:25px;font-weight:400;margin:0 0 9px}.about p{font-size:13px;line-height:1.7;color:#66685f;margin:0;max-width:560px}.provenance{border-left:2px solid var(--accent);padding:3px 0 3px 17px}.provenance strong{font-size:12px;font-weight:600}.provenance p{font-size:12px}
-footer{border-top:1px solid var(--line);padding:18px 0 27px;display:flex;justify-content:space-between;gap:20px;color:#7d7e73;font-size:11px}footer a{text-underline-offset:3px}
-@media(max-width:980px){.shell{width:calc(100% - 40px)}.hero{grid-template-columns:1fr 1fr;gap:28px}.search-area{grid-template-columns:repeat(3,minmax(0,1fr))}.list-head{display:none}.project{grid-template-columns:54px minmax(0,1fr) 160px;gap:12px}.project .meta-platform{display:none}.actions{justify-content:flex-end}}
-@media(max-width:640px){.shell{width:calc(100% - 28px)}.topbar{height:62px}.nav{gap:13px}.nav a{font-size:11px}.nav a:nth-child(2){display:none}.wordmark{font-size:15px}.mark{width:31px;height:31px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:48px 0 38px;gap:27px;min-height:0}h1{font-size:47px;letter-spacing:-1.7px}.hero-copy{font-size:15px}.hero-art{min-height:0;padding:17px}.art-feature{grid-template-columns:78px 1fr;gap:13px;padding:19px 0}.feature-logo{width:78px;height:78px}.art-feature h2{font-size:25px}.art-index{gap:7px}.art-tile{height:54px}.metrics{margin-bottom:42px;justify-content:space-between}.metric{padding:0 12px}.metric strong{font-size:18px}.metric span{font-size:10px}.catalog{padding-bottom:52px}.catalog-head{display:block}.catalog-head h2{font-size:33px}.search-area{grid-template-columns:1fr 1fr}.search-area #search{grid-column:span 2}.search-area #reset-filters{grid-column:span 2}.project{grid-template-columns:44px minmax(0,1fr);gap:11px;padding:14px 5px}.project-logo{width:42px;height:42px}.project .status-col{grid-column:2}.project .actions{grid-column:2;justify-content:flex-start;margin-top:-3px}.project-desc{font-size:11px}.about{grid-template-columns:1fr;gap:20px;padding:27px 0 34px}footer{display:block}footer span{display:block;margin-top:6px}}
+:root{color-scheme:dark;--bg:#11130f;--panel:#191c17;--panel2:#20241d;--line:#34392f;--ink:#f1f2e9;--muted:#a2a89a;--quiet:#737b6d;--lime:#d8ff5c;--lime-ink:#171b0d;--red:#ff806e;--amber:#e9c47b;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--max:1320px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 var(--sans);-webkit-font-smoothing:antialiased}a{color:
+…[1 chars truncated — re-run with head/grep/tail for full output]…
+
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(220px,1.3fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:86px}.stat{padding:19px 22px 19px 0;border-right:1px solid var(--line)}.stat+.stat{padding-left:22px}.stat strong{display:block;font-size:32px;line-height:1;font-weight:850;letter-spacing:-.07em}.stat small{display:block;margin-top:8px;color:var(--quiet);font:9px var(--mono);letter-spacing:.09em;text-transform:uppercase}.stat-note{display:flex;align-items:center;padding:16px 0 16px 22px;color:var(--muted);font-size:11px;line-height:1.55}.stat-note b{color:var(--lime);font-weight:700}
+.library{padding-bottom:88px}.section-top{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:24px}.section-index{color:var(--lime);font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}.section-top h2{font-size:clamp(36px,4.8vw,58px);line-height:.95;letter-spacing:-.075em;margin:0;font-weight:850}.section-top p{max-width:380px;color:var(--muted);font-size:12px;line-height:1.6;margin:0}.toolbar{display:grid;grid-template-columns:minmax(210px,1.6fr) repeat(4,minmax(125px,.8fr)) auto;gap:8px;padding:12px;background:var(--panel);border:1px solid var(--line);margin-bottom:14px}.field{width:100%;height:43px;min-width:0;background:#11140f;border:1px solid #3a4035;color:var(--ink);padding:0 12px;border-radius:0;outline:none;font-size:11px}.field::placeholder{color:#7b8374}.field:focus-visible{border-color:var(--lime);box-shadow:0 0 0 1px var(--lime)}select.field{cursor:pointer}.reset{height:43px;padding:0 13px;background:transparent;color:var(--lime);border:1px solid #69734c;font:9px var(--mono);letter-spacing:.07em;text-transform:uppercase;cursor:pointer}.reset:hover{background:var(--lime);color:var(--lime-ink)}.results-bar{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:0 2px 13px;color:var(--quiet);font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase}.results-bar strong{color:var(--ink);font-weight:700}.card-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.app-card{min-width:0;min-height:270px;background:var(--panel);border:1px solid var(--line);padding:17px;display:flex;flex-direction:column;transition:border-color .16s,background .16s}.app-card:hover{border-color:#7b8b4b;background:#1d211a}.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:18px}.category-tag,.visibility-tag{font:8px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--quiet)}.visibility-tag{color:var(--amber)}.visibility-tag.public{color:#91b978}.visibility-tag.unverified{color:var(--red)}.card-main{display:block;text-decoration:none;flex:1}.app-mark{width:62px;height:62px;margin:19px 0 15px;background:#242a20;border:1px solid #3b4432;display:grid;place-items:center;overflow:hidden}.app-mark img{width:100%;height:100%;object-fit:contain;padding:8px}.app-mark.logo-light{background:#f0f1e9}.app-mark.logo-dark{background:#11130f}.app-mark .monogram{font-size:21px;letter-spacing:-.09em;font-weight:900;color:var(--lime)}.card-heading{display:flex;align-items:baseline;justify-content:space-between;gap:9px}.card-heading h3{font-size:18px;letter-spacing:-.055em;line-height:1.1;margin:0;font-weight:800}.platform-tag{font:8px var(--mono);letter-spacing:.06em;color:var(--quiet);white-space:nowrap}.card-summary{font-size:11px;line-height:1.55;color:var(--muted);margin:9px 0 16px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.card-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}.status{display:inline-flex;align-items:center;gap:6px;font:8px var(--mono);letter-spacing:.02em;color:var(--muted)}.status:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--quiet);flex:none}.status.artifact:before{background:var(--lime)}.status.private:before{background:var(--amber)}.status.unverified:before{background:var(--red)}.card-open{font:9px var(--mono);color:var(--lime);text-decoration:none;white-space:nowrap}.card-open:hover{text-decoration:underline;text-underline-offset:3px}.empty{display:none;padding:44px 20px;border:1px dashed var(--line);text-align:center;color:var(--muted);font-size:12px}.empty button{margin-left:10px}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;border-top:1px solid var(--line);padding:35px 0 52px}.about h2{font-size:28px;letter-spacing:-.06em;margin:0 0 11px}.about p{max-width:610px;color:var(--muted);font-size:12px;line-height:1.7;margin:0}.policy{border-left:2px solid var(--lime);padding:4px 0 4px 18px}.policy strong{font:9px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--lime)}.policy p{margin-top:10px}.footer{border-top:1px solid var(--line);padding:20px 0 28px;display:flex;justify-content:space-between;gap:18px;color:var(--quiet);font:9px var(--mono);letter-spacing:.04em}.footer a{color:var(--muted);text-underline-offset:3px}
+@media(max-width:1100px){.card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.toolbar{grid-template-columns:repeat(3,minmax(0,1fr))}.toolbar #search{grid-column:span 2}.reset{grid-column:span 1}.hero{gap:38px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat-note{grid-column:1/-1;border-top:1px solid var(--line);padding:13px 0}}
+@media(max-width:760px){.shell{width:calc(100% - 36px)}.topbar{height:66px}.brand-caption{display:none}.nav{gap:15px}.nav a{font-size:9px}.nav a:nth-child(2){display:none}.hero{display:flex;flex-direction:column;align-items:stretch;gap:32px;padding:53px 0 48px;min-height:0}.hero h1{font-size:clamp(56px,13vw,88px)}.hero-copy{font-size:14px;margin-top:20px}.feature{min-height:285px;padding:19px}.feature-main{grid-template-columns:82px 1fr;gap:15px;padding:28px 0}.feature-logo{width:82px;height:82px}.feature h2{font-size:36px}.stats{margin-bottom:62px}.stat{padding:14px 10px 14px 0}.stat+.stat{padding-left:10px}.stat strong{font-size:26px}.stat small{font-size:7px;letter-spacing:.04em}.stat-note{font-size:10px}.section-top{display:block}.section-top p{margin-top:12px}.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-card{min-height:255px;padding:14px}.app-mark{width:54px;height:54px;margin:17px 0 13px}.card-heading h3{font-size:16px}.card-summary{font-size:10px}.about{grid-template-columns:1fr;gap:25px;padding:29px 0 38px}.footer{display:block;line-height:1.8}.footer span{display:block}}
+@media(max-width:480px){.shell{width:calc(100% - 28px)}.nav .nav-cta{padding:8px 9px}.hero h1{font-size:56px}.hero-actions .button{flex:1}.feature-main{grid-template-columns:72px 1fr}.feature-logo{width:72px;height:72px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat small{max-width:70px;line-height:1.4}.toolbar{grid-template-columns:1fr 1fr;padding:9px;gap:7px}.toolbar #search{grid-column:1/-1}.toolbar #availability{grid-column:1/-1}.toolbar #sort{grid-column:1/2}.toolbar .reset{grid-column:2/3}.card-grid{grid-template-columns:1fr}.app-card{min-height:220px;padding:16px}.app-mark{margin:13px 0}.card-summary{-webkit-line-clamp:2}.results-bar{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#library">Skip to project library</a>
 <div class="shell">
 <header class="topbar">
-<a class="wordmark" href="/" aria-label="AppKart home"><span class="mark">AK</span><span>AppKart</span></a>
-<nav class="nav" aria-label="Main navigation"><a href="#catalogue">Catalogue</a><a href="#about">About</a><a class="github" href="https://github.com/puttishiva147" target="_blank" rel="noopener">GitHub profile ↗</a></nav>
+<a class="brand" href="./" aria-label="AppKart home"><span class="brand-mark">AK</span><span class="brand-name">APPKART</span><span class="brand-caption">Independent software index</span></a>
+<nav class="nav" aria-label="Main navigation"><a href="#library">Library</a><a href="#about">About</a><a class="nav-cta" href="https://github.com/puttishiva147" target="_blank" rel="noopener noreferrer">Creator ↗</a></nav>
 </header>
 <main>
 <section class="hero">
-<div>
-<p class="eyebrow">An independent software catalogue</p>
-<h1>Every project has a source. Find the right one.</h1>
-<p class="hero-copy">AppKart brings together software projects by <strong>Shiva Putti</strong> (Putti Shiva Mallaya). Open the original repository, check its platform, and follow a clearly labelled route to a release or build when one exists.</p>
-<div class="hero-actions"><a class="btn btn-primary" href="#catalogue">Explore the catalogue</a><a class="btn btn-secondary" href="https://github.com/puttishiva147" target="_blank" rel="noopener">Creator profile ↗</a></div>
+<div class="hero-copy-wrap">
+<p class="micro">A personal software archive <span>—</span> 2026</p>
+<h1>Built to be<br><span>used.</span> Not just<br>shown.</h1>
+<p class="hero-copy">A home for independent software by <strong>Shiva Putti</strong>. Explore what each project actually does, follow its original source, and see what can genuinely be downloaded.</p>
+<div class="hero-actions"><a class="button button-primary" href="#library">Explore the library <span>↓</span></a><a class="button button-quiet" href="https://github.com/puttishiva147" target="_blank" rel="noopener noreferrer">Developer profile ↗</a></div>
+<p class="hero-note">No invented releases. No repackaged source archives.</p>
 </div>
-<aside class="hero-art" aria-label="Featured project and app collection">
-<div class="art-top"><strong>From the project archive</strong><span>Featured · 01 / 20</span></div>
-<div class="art-feature">
-<div class="feature-logo"><img src="https://raw.githubusercontent.com/puttishiva147/Veil-Privacy-Focused-/main/app/src/main/res/drawable/veil_official_logo.jpg" alt="VEIL original logo"></div>
-<div><h2>VEIL</h2><p>Android · Privacy and notification control</p><a class="art-link" href="https://github.com/puttishiva147/Veil-Privacy-Focused-" target="_blank" rel="noopener">View original source ↗</a></div>
-</div>
-<div class="art-index">
-<div class="art-tile"><img src="./unbound-original-launcher.webp" alt="Unbound original app icon"></div>
-<div class="art-tile"><img src="https://raw.githubusercontent.com/puttishiva147/Flexo-Ai/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Flexo AI original app icon"></div>
-<div class="art-tile"><img src="./seaflow-original-logo.svg" alt="SEAFLOW original app logo"></div>
-<div class="art-tile"><img src="./ntt-original-logo.svg" alt="NTT original app logo"></div>
-</div>
-<div class="art-caption"><span>Original project marks</span><span>Source-linked catalogue</span></div>
+<aside class="feature" aria-label="Featured project VEIL">
+<div class="feature-top"><span>Featured project / 001</span><span>Privacy &amp; security</span></div>
+<div class="feature-main"><div class="feature-logo"><img src="./veil-official-logo.svg" alt="VEIL original project logo"></div><div><p class="feature-kicker">Android application</p><h2>VEIL</h2><p>Notification privacy controls for selected apps and contacts.</p><a class="feature-link" href="./app.html?app=veil">Explore the project ↗</a></div></div>
+<div class="feature-bottom"><span>Original project identity</span><span>Source-linked · Release not verified</span></div>
 </aside>
 </section>
-<section class="metrics" aria-label="Catalogue totals"><div class="metric"><strong id="total-count">20</strong><span>Project entries</span></div><div class="metric"><strong id="source-count">16</strong><span>Repository origins</span></div><div class="metric"><strong id="build-count">3</strong><span>Verified debug APK artifacts</span></div></section>
-<section class="catalog" id="catalogue">
-<div class="catalog-head"><div><h2>Project index</h2><p>Search by name, platform or category. Each source link opens the project's own repository.</p></div></div>
-<div class="search-area">
-<input class="field" id="search" type="search" placeholder="Search name, developer or feature" aria-label="Search by application, developer or functionality">
-<select class="field" id="category" aria-label="Filter category"><option value="">All categories</option></select>
-<select class="field" id="platform" aria-label="Filter platform"><option value="">All platforms</option></select>
-<select class="field" id="availability" aria-label="Filter download availability"><option value="">All availability</option><option value="artifact">Verified APK artifact</option><option value="workflow">Build / release history</option><option value="source">Source only</option><option value="unverified">Origin unverified</option></select>
-<select class="field" id="sort" aria-label="Sort projects"><option value="name">Name A–Z</option><option value="recent">Recently pushed</option><option value="platform">Platform</option></select>
-<button class="field reset-filter" id="reset-filters" type="button">Reset filters</button>
+<section class="stats" aria-label="Catalogue summary">
+<div class="stat"><strong id="total-count">20</strong><small>Projects indexed</small></div>
+<div class="stat"><strong id="source-count">16</strong><small>Repository origins</small></div>
+<div class="stat"><strong id="build-count">03</strong><small>Temporary debug archives</small></div>
+<div class="stat-note"><span><b>Release status, honestly labelled.</b> A workflow archive is not a signed production APK. Private source stays private.</span></div>
+</section>
+<section class="library" id="library">
+<div class="section-top"><div><p class="section-index">The collection / 001—020</p><h2>Find your next app.</h2></div><p>Search by project, platform, category or capability. Open a project page for its documented features, limitations, source and real download status.</p></div>
+<div class="toolbar" role="search">
+<input class="field" id="search" type="search" placeholder="Search apps, features, developer…" aria-label="Search applications and features">
+<select class="field" id="category" aria-label="Filter by category"><option value="">All categories</option></select>
+<select class="field" id="platform" aria-label="Filter by platform"><option value="">All platforms</option></select>
+<select class="field" id="availability" aria-label="Filter by build availability"><option value="">Any availability</option><option value="artifact">Temporary debug archive</option><option value="workflow">Build history available</option><option value="source">Source only</option><option value="unverified">Origin unverified</option></select>
+<select class="field" id="sort" aria-label="Sort projects"><option value="name">Name A–Z</option><option value="recent">Recently updated</option><option value="platform">Platform</option></select>
+<button class="reset" id="reset-filters" type="button">Reset filters</button>
 </div>
-<div class="list-head"><span>Mark</span><span>Project</span><span>Platform</span><span>Availability</span><span>Origin and build</span></div>
-<div class="project-list" id="project-list" aria-live="polite"></div><div class="empty" id="empty">No projects match those filters. <button class="reset-filter" id="empty-reset" type="button">Clear filters</button></div>
+<div class="results-bar"><span><strong id="results-count">20 projects</strong> / filtered index</span><span>Open a card for full project details ↗</span></div>
+<div class="card-grid" id="project-list" aria-live="polite"></div>
+<div class="empty" id="empty">No projects match those filters. <button class="reset" id="empty-reset" type="button">Clear filters</button></div>
 </section>
 <section class="about" id="about">
-<div><h2>About this catalogue</h2><p>AppKart is an index of independent software projects, not a single combined app. Each project keeps its own identity, repository and release process. The catalogue does not repackage APKs or claim a build is installable unless a real download route is available.</p></div>
-<div class="provenance"><strong>Source and download policy</strong><p>Public source links open the original GitHub repository. Private repositories remain access-controlled. A GitHub Actions page is a build-history route, not a direct APK download; download an artifact only from a successful run. Projects without a verified origin are marked instead of being assigned a guessed repository.</p></div>
+<div><p class="section-index">About AppKart</p><h2>One library. Independent projects.</h2><p>AppKart is a catalogue, not a single combined application. Every project keeps its own identity, source repository, platform and release process. The site does not build or modify the listed applications.</p></div>
+<div class="policy"><strong>Source &amp; download policy</strong><p>Repository links are source links, not APK downloads. Temporary GitHub Actions artifacts are labelled as ZIP archives containing debug builds and may require GitHub access. A public signed release is shown only when a real release asset is verified. Unverified projects remain clearly marked.</p></div>
 </section>
 </main>
-<footer><span>AppKart · Curated by <a href="https://github.com/puttishiva147">Shiva Putti</a></span><span>Design approach adapted from <a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener">Unslop by Damir Sokolovsky</a>, CC BY 4.0 · EZflexz is not a catalogue entry</span></footer>
+<footer class="footer"><span>APPKART · CURATED BY SHIVA PUTTI · 2026</span><span>EZflexz is intentionally excluded · <a href="https://github.com/puttishiva147" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer>
 </div>
 <script>
-const list=document.getElementById("project-list"),search=document.getElementById("search"),category=document.getElementById("category"),platform=document.getElementById("platform"),availability=document.getElementById("availability"),sort=document.getElementById("sort"),empty=document.getElementById("empty");
-const total=document.getElementById("total-count"),sources=document.getElementById("source-count"),artifacts=document.getElementById("build-count");
-const reset=()=>{search.value="";category.value="";platform.value="";availability.value="";sort.value="name";render()};
-document.getElementById("reset-filters").addEventListener("click",reset);
-document.getElementById("empty-reset").addEventListener("click",reset);
-function addOption(select,value){const o=document.createElement("option");o.value=value;o.textContent=value;select.append(o)}
-function safeExternal(value){try{const u=new URL(value);return u.protocol==="https:"&&["github.com","raw.githubusercontent.com","puttishiva147.github.io"].includes(u.hostname)?u.href:""}catch{return ""}}
-function makeLink(url,label,cls){const safe=safeExternal(url);if(!safe)return null;const a=document.createElement("a");a.className=cls;a.href=safe;a.target="_blank";a.rel="noopener noreferrer";a.textContent=label;return a}
+const list=document.getElementById('project-list');
+const search=document.getElementById('search');
+const category=document.getElementById('category');
+const platform=document.getElementById('platform');
+const availability=document.getElementById('availability');
+const sort=document.getElementById('sort');
+const empty=document.getElementById('empty');
+const count=document.getElementById('results-count');
+const safeText=value=>String(value??'');
+const initials=name=>safeText(name).split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase()||'·';
+function make(tag,className,text){const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node;}
+function link(url,label,className){if(!url)return null;try{const u=new URL(url);if(u.protocol!=='https:')return null;const a=make('a',className,label);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;}catch{return null;}}
+function fillOptions(select,values){[...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b)).forEach(v=>{const o=make('option','',v);o.value=v;select.append(o);});}
+function statusFor(p){if(p.artifact)return {label:'Debug ZIP · temporary',kind:'artifact'};if(p.visibility==='Unverified'||!p.repo)return {label:'Origin unverified',kind:'unverified'};if(p.visibility==='Private')return {label:'Private source',kind:'private'};if(p.workflowUrl||p.releaseUrl)return {label:'Build history · no public APK',kind:''};return {label:'Source linked · no APK',kind:''};}
+function cardFor(p){
+ const article=make('article','app-card');
+ const top=make('div','card-top');top.append(make('span','category-tag',p.category||'Project'));const visibility=make('span','visibility-tag '+(p.visibility==='Private'?'':p.visibility==='Unverified'?'unverified':'public'),p.visibility==='Unverified'?'Unverified':p.visibility==='Private'?'Private':'Public');top.append(visibility);
+ const main=make('a','card-main');main.href='./app.html?app='+encodeURIComponent(p.slug);main.setAttribute('aria-label','View details for '+p.name);
+ const mark=make('div','app-mark'+(p.logoDark?' logo-dark':''));
+ if(p.logo){const img=make('img');img.src=p.logo;img.alt=(p.logoSource==='Original repository asset'?'Original ':'')+p.name+' project mark';img.loading='lazy';img.decoding='async';img.onerror=()=>{mark.replaceChildren(make('span','monogram',initials(p.name)));img.remove();};mark.append(img);}else{mark.append(make('span','monogram',initials(p.name)));}
+ const heading=make('div','card-heading');heading.append(make('h3','',p.name),make('span','platform-tag',p.platform||'Platform unknown'));
+ const desc=make('p','card-summary',p.summary||'No verified project description is available.');main.append(mark,heading,desc);
+ const bottom=make('div','card-bottom');const status=statusFor(p);bottom.append(make('span','status '+status.kind,status.label));const open=make('a','card-open','View project ↗');open.href=main.href;bottom.append(open);
+ article.append(top,main,bottom);return article;
+}
 function render(){
  const q=search.value.trim().toLocaleLowerCase();
  let rows=projects.filter(p=>{
-  const text=[p.name,p.developer||"",p.category,p.platform,p.summary,...(p.features||[]),...(p.limitations||[])].join(" ").toLocaleLowerCase();
-  const availabilityMatch=!availability.value||(availability.value==="artifact"?!!p.artifact:availability.value==="workflow"?!!(p.workflowUrl||p.releaseUrl):availability.value==="source"?!!p.repo&&!p.artifact&&!p.workflowUrl&&!p.releaseUrl:!p.repo);
-  return (!category.value||p.category===category.value)&&(!platform.value||p.platform===platform.value)&&availabilityMatch&&(!q||text.includes(q));
+  const haystack=[p.name,p.developer,p.category,p.platform,p.summary,...(p.features||[]),...(p.limitations||[])].join(' ').toLocaleLowerCase();
+  const buildMatch=!availability.value||(availability.value==='artifact'?!!p.artifact:availability.value==='workflow'?!!(p.workflowUrl||p.releaseUrl):availability.value==='source'?!!p.repo&&!p.artifact&&!p.workflowUrl&&!p.releaseUrl:(p.visibility==='Unverified'||!p.repo));
+  return (!category.value||p.category===category.value)&&(!platform.value||p.platform===platform.value)&&buildMatch&&(!q||haystack.includes(q));
  });
- if(sort.value==="recent")rows.sort((a,b)=>(Date.parse(b.lastPushedAt||"")||0)-(Date.parse(a.lastPushedAt||"")||0)||a.name.localeCompare(b.name));
- else if(sort.value==="platform")rows.sort((a,b)=>a.platform.localeCompare(b.platform)||a.name.localeCompare(b.name));
+ if(sort.value==='recent')rows.sort((a,b)=>(Date.parse(b.lastPushedAt||'')||0)-(Date.parse(a.lastPushedAt||'')||0)||a.name.localeCompare(b.name));
+ else if(sort.value==='platform')rows.sort((a,b)=>(a.platform||'').localeCompare(b.platform||'')||a.name.localeCompare(b.name));
  else rows.sort((a,b)=>a.name.localeCompare(b.name));
- list.replaceChildren();
- for(const p of rows){
-  const row=document.createElement("article");row.className="project";
-  const logo=document.createElement("div");logo.className="project-logo"+(p.logoDark?" dark":"");if(p.logoDark)logo.style.background="#20231e";
-  if(p.logo){const img=document.createElement("img");img.src=p.logo;img.alt=p.name+" original logo";img.loading="lazy";img.onerror=()=>{logo.replaceChildren();const t=document.createElement("span");t.textContent="Logo unavailable";logo.append(t)};logo.append(img)}
-  else{const t=document.createElement("span");t.textContent="Logo unavailable";logo.append(t)}
-  const info=document.createElement("div"),title=document.createElement("div");title.className="project-name";const h=document.createElement("h3");h.textContent=p.name;title.append(h);
-  const vis=document.createElement("span");vis.className="visibility";vis.textContent=p.visibility==="Unverified"?"Origin unverified":p.visibility;title.append(vis);
-  const desc=document.createElement("p");desc.className="project-desc";desc.textContent=p.summary;info.append(title,desc);
-  const plat=document.createElement("div");plat.className="meta meta-platform";plat.textContent=p.platform;
-  const stat=document.createElement("div");stat.className="status-col";const st=document.createElement("span");st.className="status"+(p.artifact?" ready":p.visibility==="Private"||!p.repo?" private":"");st.textContent=p.artifact?"Debug APK artifact ZIP verified":p.workflowUrl?"Build history · no public APK verified":p.repo?"Source linked · no APK verified":"Original source not verified";stat.append(st);
-  const actions=document.createElement("div");actions.className="actions";
-  const detail=document.createElement("a");detail.className="detail-link";detail.href="./app.html?app="+encodeURIComponent(p.slug);detail.textContent="Details";actions.append(detail);
-  const source=makeLink(p.repo,p.visibility==="Private"?"Private source ↗":"Original source ↗","source-link");if(source)actions.append(source);
-  if(p.artifact){const a=makeLink(p.artifact.runUrl,"APK artifact run ↗","build-link");if(a)actions.append(a)}
-  else if(p.workflowUrl){const a=makeLink(p.workflowUrl,"Build history ↗","build-link");if(a)actions.append(a)}
-  else if(p.releaseUrl){const a=makeLink(p.releaseUrl,"Releases ↗","build-link");if(a)actions.append(a)}
-  if(!p.repo){const t=document.createElement("span");t.className="no-link";t.textContent="No verified origin";actions.append(t)}
-  row.append(logo,info,plat,stat,actions);list.append(row);
- }
- empty.style.display=rows.length?"none":"block";
+ list.replaceChildren(...rows.map(cardFor));
+ empty.style.display=rows.length?'none':'block';
+ count.textContent=rows.length+' '+(rows.length===1?'project':'projects');
 }
+function reset(){search.value='';category.value='';platform.value='';availability.value='';sort.value='name';render();}
+document.getElementById('reset-filters').addEventListener('click',reset);
+document.getElementById('empty-reset').addEventListener('click',reset);
+[search,category,platform,availability,sort].forEach(el=>el.addEventListener(el===search?'input':'change',render));
 let projects=[];
-fetch("./apps.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Catalogue data request failed");return r.json()}).then(data=>{
- if(!Array.isArray(data))throw new Error("Invalid catalogue data");
- projects=data;
- total.textContent=projects.length;sources.textContent=projects.filter(p=>p.repo).length;artifacts.textContent=projects.filter(p=>p.artifact).length;
- [...new Set(projects.map(p=>p.category))].sort().forEach(v=>addOption(category,v));
- [...new Set(projects.map(p=>p.platform))].sort().forEach(v=>addOption(platform,v));
- [search,category,platform,availability,sort].forEach(x=>x.addEventListener(x===search?"input":"change",render));
- render();
-}).catch(()=>{
- list.replaceChildren();empty.textContent="The catalogue could not be loaded. Check your connection and reload the page.";empty.style.display="block";
-});
+fetch('./apps.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('Catalogue request failed');return r.json();}).then(data=>{
+ if(!Array.isArray(data))throw new Error('Catalogue format is invalid');projects=data;
+ document.getElementById('total-count').textContent=projects.length;
+ document.getElementById('source-count').textContent=projects.filter(p=>p.repo).length;
+ document.getElementById('build-count').textContent=String(projects.filter(p=>p.artifact).length).padStart(2,'0');
+ fillOptions(category,projects.map(p=>p.category));fillOptions(platform,projects.map(p=>p.platform));render();
+}).catch(()=>{list.replaceChildren();empty.textContent='The project library could not be loaded. Check your connection and reload the page.';empty.style.display='block';count.textContent='Catalogue unavailable';});
 </script>
-</body></html>
+</body>
+</html>

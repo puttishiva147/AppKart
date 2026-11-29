@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b10"><meta name="description" content="AppKart — an independent catalogue of apps and digital projects.">
+<title>AppKart — Apps & Projects</title>
+<style>
+:root{color-scheme:dark;--bg:#090b10;--panel:#11151d;--line:#252c38;--muted:#9ba6b7;--text:#f4f6fa;--accent:#d9ff70}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#202a38 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;letter-spacing:-.7px}.mark{width:34px;height:34px;border-radius:11px;background:var(--accent);color:#10130b;display:grid;place-items:center;font-weight:950}.nav a{color:var(--muted);text-decoration:none}.hero{padding:78px 0 46px;max-width:760px}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(42px,7vw,76px);line-height:.99;letter-spacing:-4px;margin:18px 0}.hero p{color:var(--muted);font-size:18px;max-width:620px}.stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:30px}.stat strong{display:block;font-size:24px}.stat span{font-size:12px;color:var(--muted)}.toolbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:22px 0 18px}.toolbar input,.toolbar select{background:#11151d;border:1px solid var(--line);color:var(--text);border-radius:12px;padding:13px 15px;font:inherit}.toolbar input{flex:1;min-width:220px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:14px;padding-bottom:70px}.card{background:linear-gradient(145deg,#151a24,#0f1219);border:1px solid var(--line);border-radius:18px;padding:20px;min-height:190px;display:flex;flex-direction:column}.top{display:flex;justify-content:space-between;gap:12px;align-items:center}.glyph{width:38px;height:38px;border-radius:12px;background:#ffffff0b;border:1px solid var(--line);display:grid;place-items:center;font-weight:800}.status{font-size:10px;letter-spacing:.4px;text-transform:uppercase;color:var(--accent);border:1px solid #d9ff7040;border-radius:99px;padding:5px 8px}.card h2{font-size:18px;margin:16px 0 5px;letter-spacing:-.3px}.card p{font-size:13px;color:var(--muted);margin:0 0 15px}.category{margin-top:auto;color:#738096;font-size:11px;text-transform:uppercase;letter-spacing:1px}.empty{color:var(--muted);padding:30px;display:none}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}@media(max-width:600px){.hero{padding-top:55px}.hero h1{letter-spacing:-2px}.nav{height:65px}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="nav"><div class="brand"><span class="mark">A</span> AppKart</div><a href="https://github.com/puttishiva147/AppKart" target="_blank" rel="noreferrer">GitHub ↗</a></header>
+<main><section class="hero"><div class="eyebrow">Independent app directory</div><h1>Discover what’s<br>being built.</h1><p>A clean directory of independent apps, experiments and digital products. Each project keeps its own identity and development status.</p><div class="stats"><div class="stat"><strong>19</strong><span>PROJECT ENTRIES</span></div><div class="stat"><strong>16</strong><span>ANDROID-BEARING</span></div><div class="stat"><strong>02</strong><span>LIVE WEBSITES</span></div></div></section>
+<section><div class="toolbar"><input id="q" type="search" placeholder="Search apps and projects…" aria-label="Search projects"><select id="cat" aria-label="Filter category"><option value="">All categories</option></select><select id="sort" aria-label="Sort projects"><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></div><div class="grid" id="grid"></div><div class="empty" id="empty">No projects match your search.</div></section></main>
+<footer>AppKart is an independent project directory. Status labels describe source/release evidence, not a promise that an app is production-ready. AppKart is separate from every listed project's source repository.</footer>
+</div>
+<script>
+const projects=[
+["VEIL","Privacy & Security","In development","An Android privacy utility for managing how selected apps’ notifications are handled on a device."],
+["Unbound","Launcher & Personalization","In development","A customizable Android home-screen and system-control experience."],
+["YUKRI","AI & Productivity","In development","An Android-first, permission-based AI workflow coordination foundation."],
+["Egle Eye","Commerce & Shopping","Prototype","A mobile-first virtual shopping web app with an interactive WebGL store."],
+["Nexro Ultra","Privacy & Security","In development","An Android notification privacy utility with configurable notification handling."],
+["Freedom Glass","System UI & Personalization","Device-test prototype","A no-root Runtime Resource Overlay test package for selected System UI elements."],
+["Campus Flow","Education & Campus","Coming Soon","An upcoming campus-focused digital space for student information and everyday campus workflows."],
+["AssistX","AI & Productivity","In development","A permission-aware Android floating assistant and quick-action utility."],
+["Votomark","AI & Productivity","Available source package","A protected AI workflow continuity protocol package."],
+["PullNotify","Notifications & Utilities","Prototype","A native Android notification animation prototype."],
+["Shanti Jeewan","Automation & Lifestyle","Personal-use starter","A personal Android automation app for location-aware silent mode."],
+["SEAFLOW","Device Control","In development","An independent Android phone and Android TV / Google TV control project."],
+["NTT — Not That Type","Accessibility & Language","In development","An Android screen-understanding and accessibility assistant."],
+["Flexo AI","AI & Productivity","Source available — deployment not rechecked","A local-first AI-style chat and personal knowledge web experience."],
+["Nexro TV","Entertainment & Device Control","Prototype","A TV launcher and remote-control ecosystem."],
+["ClipForge","Video & Media","Early starter","An Android video-editor starter project."],
+["Randomgram Pro","Social & Community","Prototype","A mobile-first photo-sharing frontend demo."],
+["NEXRO Assistant — Phase 1","AI & Productivity","Early starter","An early Android assistant foundation with character selection and editable wake phrase."],
+["Flexz Lock Screen","Personalization & Accessibility","Early foundation","An Android lock-screen foundation with accessibility overlay."]
+];
+const grid=document.querySelector('#grid'),q=document.querySelector('#q'),cat=document.querySelector('#cat'),sort=document.querySelector('#sort');
+[...new Set(projects.map(p=>p[1]))].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;cat.append(o)});
+function render(){let rows=projects.filter(p=>(!cat.value||p[1]===cat.value)&&p.join(' ').toLowerCase().includes(q.value.toLowerCase()));rows.sort((a,b)=>sort.value==='az'?a[0].localeCompare(b[0]):b[0].localeCompare(a[0]));grid.innerHTML='';rows.forEach(p=>{const card=document.createElement('article');card.className='card';const top=document.createElement('div');top.className='top';const glyph=document.createElement('div');glyph.className='glyph';glyph.textContent=p[0].slice(0,1);const status=document.createElement('span');status.className='status';status.textContent=p[2];top.append(glyph,status);const h=document.createElement('h2');h.textContent=p[0];const d=document.createElement('p');d.textContent=p[3];const c=document.createElement('div');c.className='category';c.textContent=p[1];card.append(top,h,d,c);grid.append(card)});document.querySelector('#empty').style.display=rows.length?'none':'block'}
+[q,cat,sort].forEach(el=>el.addEventListener('input',render));render();
+</script></body></html>

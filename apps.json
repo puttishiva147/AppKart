@@ -44,133 +44,9 @@
     "logo": null,
     "summary": "Customizable Android home-screen and system-control experience built with Kotlin and Jetpack Compose.",
     "features": [
-      "Customizable home screen and app placement",
-      "App discovery, app drawer and universal search",
-      "User-managed groups",
-      "Control-centre and settings surfaces",
-      "Assistive floating control and capability checks"
-    ],
-    "limitations": [
-      "The repository describes an Android application foundation, not unrestricted system control.",
-      "Privileged and user-granted capabilities must be enabled by the device owner.",
-      "OEM and Android-version restrictions affect individual system actions."
-    ],
-    "version": "1.0",
-    "versionCode": 1,
-    "minAndroid": "Android 7.0 (API 24)+",
-    "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/Unbound-/actions",
-    "lastPushedAt": null,
-    "artifact": null,
-    "screenshots": [],
-    "logoSource": null
-  },
-  {
-    "slug": "yukri",
-    "name": "YUKRI",
-    "category": "AI & productivity",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/YUKRI",
-    "logo": "./yukri-original-logo.svg",
-    "logoDark": true,
-    "summary": "Android-first, permission-based AI workflow coordination foundation for prompt improvement, task context and supported AI-tool handoffs.",
-    "features": [
-      "Local heuristic prompt analysis and rewrite suggestions",
-      "Optional Gemini prompt-improvement request using a user-supplied key",
-      "Gemini API key encrypted with Android Keystore AES-GCM",
-      "Local project records, prompt history and JSON export",
-      "Local workflow ledger with pause, resume and cancel states",
-      "Limited opt-in accessibility observation and one-time text insertion"
-    ],
-    "limitations": [
-      "Early Android foundation; not a production-ready universal autonomous AI controller.",
-      "No OpenAI API adapter, OAuth/account linking or multi-provider credential manager.",
-      "No provider workflow submission, automatic Send, generated-result retrieval or autonomous correction loop.",
-      "A local workflow state does not mean a provider job is running."
-    ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No version value verified in the reviewed README",
-    "workflowUrl": "https://github.com/puttishiva147/YUKRI/actions",
-    "lastPushedAt": null,
-    "artifact": null,
-    "screenshots": [],
-    "logoSource": "Original repository asset"
-  },
-  {
-    "slug": "egle-eye",
-    "name": "Egle Eye",
-    "category": "Shopping & 3D",
-    "platform": "Web app",
-    "developer": "Shiva Putti",
-    "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/Egle-Eye-",
-    "logo": "./egle-eye-original-icon.svg",
-    "summary": "Mobile-first virtual shopping web app with a real-time WebGL 3D store experience; installable as a PWA.",
-    "features": [
-      "First-person Three.js shopping aisle",
-      "Six sample departments: Grocery, Fashion, Electronics, Shoes, Beauty and Furniture",
-      "Interactive 3D product inspection",
-      "Search and teleport to product departments",
-      "Persistent local trolley, quantities and demo order history"
-    ],
-    "limitations": [
-      "Catalogue, trolley and demo orders are stored locally in the browser.",
-      "Checkout does not collect money and is not connected to live inventory, retailers or courier fulfilment.",
-      "WebGL support is required for the 3D store."
-    ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": "Modern browser with WebGL; Node.js 20+ for local development",
-    "versionSource": "No application version verified in the README",
-    "workflowUrl": "",
-    "lastPushedAt": null,
-    "artifact": null,
-    "screenshots": [],
-    "logoSource": "Original repository asset"
-  },
-  {
-    "slug": "nexro-ultra",
-    "name": "Nexro Ultra",
-    "category": "Privacy & security",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/Nexro-ultra-",
-    "logo": "./nexro-ultra-original-logo.svg",
-    "summary": "Independent Android notification-privacy project with per-app controls and a Quick Settings tile.",
-    "features": [
-      "Per-app switches for WhatsApp, WhatsApp Business, Telegram and Instagram",
-      "Notification-access and Android 13+ notification-permission status",
-      "Quick Settings tile for the protection preference",
-      "On-device notification listener with safe replacement notices"
-    ],
-    "limitations": [
-      "Android does not expose a universal API for rewriting every other app's notification.",
-      "Replacing a source notification can remove reply actions, buttons or grouping.",
-      "Some notifications are left untouched when standard text extras are unavailable.",
-      "The app does not offer contact-level filtering or global volume-button triggers."
-    ],
-    "version": "0.2.0",
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "Repository README; version code not stated there",
-    "workflowUrl": "https://github.com/puttishiva147/Nexro-ultra-/actions",
-    "lastPushedAt": "2026-11-15T04:57:53Z",
-    "artifact": null,
-    "screenshots": [],
-    "logoSource": "Original repository asset",
-    "logoDark": true
-  },
-  {
-    "slug": "freedom-glass",
-    "name": "Freedom Glass",
-    "category": "System UI",
-    "platform": "Android",
-    "developer": "Shiva Putti",
+      "Cus
+…[1 chars truncated — re-run with head/grep/tail for full output]…
+eloper": "Shiva Putti",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/My-glass-",
     "logo": null,
@@ -248,7 +124,7 @@
     "lastPushedAt": "2026-11-15T04:57:19Z",
     "artifact": null,
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original Android vector artwork, converted for web"
   },
   {
     "slug": "votomark",

@@ -7,7 +7,7 @@
     "developer": "Shiva Putti",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Veil-Privacy-Focused-",
-    "logo": "https://raw.githubusercontent.com/puttishiva147/Veil-Privacy-Focused-/main/app/src/main/res/drawable/veil_official_logo.jpg",
+    "logo": "./veil-official-logo.svg",
     "website": "https://puttishiva147.github.io/Veil-Privacy-Focused-/",
     "summary": "Android privacy utility for managing how selected apps' notifications are handled on the device.",
     "features": [
@@ -30,7 +30,8 @@
     "workflowUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/actions",
     "lastPushedAt": "2026-11-29T06:36:37Z",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "unbound",
@@ -40,134 +41,16 @@
     "developer": "Shiva Putti",
     "visibility": "Private",
     "repo": "https://github.com/puttishiva147/Unbound-",
-    "logo": "./unbound-original-launcher.webp",
+    "logo": null,
     "summary": "Customizable Android home-screen and system-control experience built with Kotlin and Jetpack Compose.",
     "features": [
-      "Customizable home screen and app placement",
-      "App discovery, app drawer and universal search",
-      "User-managed groups",
-      "Control-centre and settings surfaces",
-      "Assistive floating control and capability checks"
-    ],
-    "limitations": [
-      "The repository describes an Android application foundation, not unrestricted system control.",
-      "Privileged and user-granted capabilities must be enabled by the device owner.",
-      "OEM and Android-version restrictions affect individual system actions."
-    ],
-    "version": "1.0",
-    "versionCode": 1,
-    "minAndroid": "Android 7.0 (API 24)+",
-    "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/Unbound-/actions",
-    "lastPushedAt": null,
-    "artifact": null,
-    "screenshots": []
-  },
-  {
-    "slug": "yukri",
-    "name": "YUKRI",
-    "category": "AI & productivity",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/YUKRI",
-    "logo": "./yukri-original-logo.svg",
-    "logoDark": true,
-    "summary": "Android-first, permission-based AI workflow coordination foundation for prompt improvement, task context and supported AI-tool handoffs.",
-    "features": [
-      "Local heuristic prompt analysis and rewrite suggestions",
-      "Optional Gemini prompt-improvement request using a user-supplied key",
-      "Gemini API key encrypted with Android Keystore AES-GCM",
-      "Local project records, prompt history and JSON export",
-      "Local workflow ledger with pause, resume and cancel states",
-      "Limited opt-in accessibility observation and one-time text insertion"
-    ],
-    "limitations": [
-      "Early Android foundation; not a production-ready universal autonomous AI controller.",
-      "No OpenAI API adapter, OAuth/account linking or multi-provider credential manager.",
-      "No provider workflow submission, automatic Send, generated-result retrieval or autonomous correction loop.",
-      "A local workflow state does not mean a provider job is running."
-    ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No version value verified in the reviewed README",
-    "workflowUrl": "https://github.com/puttishiva147/YUKRI/actions",
-    "lastPushedAt": null,
-    "artifact": null,
-    "screenshots": []
-  },
-  {
-    "slug": "egle-eye",
-    "name": "Egle Eye",
-    "category": "Shopping & 3D",
-    "platform": "Web app",
-    "developer": "Shiva Putti",
-    "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/Egle-Eye-",
-    "logo": "./egle-eye-original-icon.svg",
-    "summary": "Mobile-first virtual shopping web app with a real-time WebGL 3D store experience; installable as a PWA.",
-    "features": [
-      "First-person Three.js shopping aisle",
-      "Six sample departments: Grocery, Fashion, Electronics, Shoes, Beauty and Furniture",
-      "Interactive 3D product inspection",
-      "Search and teleport to product departments",
-      "Persistent local trolley, quantities and demo order history"
-    ],
-    "limitations": [
-      "Catalogue, trolley and demo orders are stored locally in the browser.",
-      "Checkout does not collect money and is not connected to live inventory, retailers or courier fulfilment.",
-      "WebGL support is required for the 3D store."
-    ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": "Modern browser with WebGL; Node.js 20+ for local development",
-    "versionSource": "No application version verified in the README",
-    "workflowUrl": "",
-    "lastPushedAt": null,
-    "artifact": null,
-    "screenshots": []
-  },
-  {
-    "slug": "nexro-ultra",
-    "name": "Nexro Ultra",
-    "category": "Privacy & security",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/Nexro-ultra-",
-    "logo": "",
-    "summary": "Independent Android notification-privacy project with per-app controls and a Quick Settings tile.",
-    "features": [
-      "Per-app switches for WhatsApp, WhatsApp Business, Telegram and Instagram",
-      "Notification-access and Android 13+ notification-permission status",
-      "Quick Settings tile for the protection preference",
-      "On-device notification listener with safe replacement notices"
-    ],
-    "limitations": [
-      "Android does not expose a universal API for rewriting every other app's notification.",
-      "Replacing a source notification can remove reply actions, buttons or grouping.",
-      "Some notifications are left untouched when standard text extras are unavailable.",
-      "The app does not offer contact-level filtering or global volume-button triggers."
-    ],
-    "version": "0.2.0",
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "Repository README; version code not stated there",
-    "workflowUrl": "https://github.com/puttishiva147/Nexro-ultra-/actions",
-    "lastPushedAt": "2026-11-15T04:57:53Z",
-    "artifact": null,
-    "screenshots": []
-  },
-  {
-    "slug": "freedom-glass",
-    "name": "Freedom Glass",
-    "category": "System UI",
-    "platform": "Android",
+      "Cus
+…[1 chars truncated — re-run with head/grep/tail for full output]…
+orm": "Android",
     "developer": "Shiva Putti",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/My-glass-",
-    "logo": "",
+    "logo": null,
     "summary": "No-root Android Runtime Resource Overlay test package targeting selected Realme / OPPO System UI resources.",
     "features": [
       "Attempts to override exposed System UI colours",
@@ -187,7 +70,8 @@
     "workflowUrl": "https://github.com/puttishiva147/My-glass-/actions",
     "lastPushedAt": "2026-11-15T04:57:41Z",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": null
   },
   {
     "slug": "campus-flow",
@@ -213,7 +97,8 @@
     "workflowUrl": "https://github.com/puttishiva147/Campus-Flow-/actions",
     "lastPushedAt": null,
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "assistx",
@@ -223,7 +108,7 @@
     "developer": "Shiva Putti",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Flux-assist-",
-    "logo": "",
+    "logo": "./assistx-original-logo.svg",
     "summary": "Native Android floating-assistant and quick-action utility built with Kotlin and Jetpack Compose.",
     "features": [
       "Android assistant interface and floating-control direction documented in the project README."
@@ -239,7 +124,8 @@
     "workflowUrl": "https://github.com/puttishiva147/Flux-assist-/actions",
     "lastPushedAt": "2026-11-15T04:57:19Z",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "votomark",
@@ -249,7 +135,7 @@
     "developer": "Shiva Putti",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Votomark-",
-    "logo": "",
+    "logo": null,
     "summary": "Protected AI continuity package that distributes encrypted VKMX components separately from licensed access credentials.",
     "features": [
       "Independently encrypted source files using AES-256-GCM",
@@ -271,7 +157,8 @@
     "workflowUrl": "",
     "lastPushedAt": "2026-11-15T04:57:30Z",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": null
   },
   {
     "slug": "pullnotify",
@@ -306,7 +193,8 @@
       "expiresAt": "2026-12-15T04:59:20Z",
       "runUrl": "https://github.com/puttishiva147/Punchoo/actions/runs/43678994536"
     },
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "shanti-jeewan",
@@ -316,7 +204,7 @@
     "developer": "Shiva Putti",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Shanti-Jeewan",
-    "logo": "https://raw.githubusercontent.com/puttishiva147/Shanti-Jeewan/main/branding/shanti-jeewan-logo.svg",
+    "logo": "./shanti-jeewan-original-logo.svg",
     "summary": "Personal Android automation that switches the phone to Silent around a saved home area, speaks a reminder and restores the previous ringer mode on exit.",
     "features": [
       "Home geofence with configurable radius",
@@ -335,7 +223,8 @@
     "workflowUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/43679023940",
     "lastPushedAt": "2026-11-15T04:58:14Z",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "chatgpt-skin-overlay",
@@ -345,7 +234,7 @@
     "developer": "Shiva Putti",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay",
-    "logo": "",
+    "logo": null,
     "summary": "Unofficial offline Android UI prototype with a ChatGPT-inspired dark chat layout and local mock conversations.",
     "features": [
       "Kotlin and Jetpack Compose chat-style screen",
@@ -365,7 +254,8 @@
     "workflowUrl": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay/actions",
     "lastPushedAt": "2026-11-29T07:26:06Z",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": null
   },
   {
     "slug": "seaflow",
@@ -403,7 +293,8 @@
       "expiresAt": "2027-02-22T17:27:41Z",
       "runUrl": "https://github.com/puttishiva147/SEA-FLOW-/actions/runs/45448816873"
     },
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "ntt",
@@ -433,7 +324,8 @@
     "workflowUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/43679003129",
     "lastPushedAt": "2026-11-15T04:57:55Z",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "flexo-ai",
@@ -443,7 +335,7 @@
     "developer": "Shiva Putti",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Flexo-Ai",
-    "logo": "https://raw.githubusercontent.com/puttishiva147/Flexo-Ai/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+    "logo": "./flexo-ai-original-logo.svg",
     "summary": "Android WebView app with a local-first chat interface, built-in response catalogue, searchable knowledge library, conversation history and local backup/restore.",
     "features": [
       "Chat, Knowledge, Tools, History, Settings and Data Hub sections",
@@ -466,7 +358,8 @@
     "workflowUrl": "https://github.com/puttishiva147/Flexo-Ai/actions",
     "lastPushedAt": "2026-11-15T04:58:06Z",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "nexro-tv",
@@ -503,7 +396,8 @@
       "expiresAt": "2027-01-24T09:25:29Z",
       "runUrl": "https://github.com/puttishiva147/NexroTV-/actions/runs/40299430306"
     },
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "clipforge",
@@ -513,7 +407,7 @@
     "developer": null,
     "visibility": "Unverified",
     "repo": "",
-    "logo": "",
+    "logo": null,
     "summary": "This catalogue entry has no verified original repository or project documentation.",
     "features": [],
     "limitations": [
@@ -525,7 +419,8 @@
     "minAndroid": null,
     "versionSource": "No source found in the connected GitHub account",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": null
   },
   {
     "slug": "randomgram-pro",
@@ -535,7 +430,7 @@
     "developer": null,
     "visibility": "Unverified",
     "repo": "",
-    "logo": "",
+    "logo": null,
     "summary": "This catalogue entry has no verified original repository or project documentation.",
     "features": [],
     "limitations": [
@@ -547,7 +442,8 @@
     "minAndroid": null,
     "versionSource": "No source found in the connected GitHub account",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": null
   },
   {
     "slug": "nexro-assistant-phase-1",
@@ -557,7 +453,7 @@
     "developer": null,
     "visibility": "Unverified",
     "repo": "",
-    "logo": "",
+    "logo": null,
     "summary": "This catalogue entry has no verified original repository or project documentation.",
     "features": [],
     "limitations": [
@@ -569,7 +465,8 @@
     "minAndroid": null,
     "versionSource": "No source found in the connected GitHub account",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": null
   },
   {
     "slug": "flexz-lock-screen",
@@ -579,7 +476,7 @@
     "developer": null,
     "visibility": "Unverified",
     "repo": "",
-    "logo": "",
+    "logo": null,
     "summary": "This catalogue entry has no verified original repository or project documentation.",
     "features": [],
     "limitations": [
@@ -591,6 +488,7 @@
     "minAndroid": null,
     "versionSource": "No source found in the connected GitHub account",
     "artifact": null,
-    "screenshots": []
+    "screenshots": [],
+    "logoSource": null
   }
 ]

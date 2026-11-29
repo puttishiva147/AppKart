@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f2eb">
+<meta name="description" content="Verified project details, original source, compatibility and real download status on AppKart.">
+<title>Application details — AppKart</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<style>
+:root{--paper:#f4f2eb;--card:#fffefa;--ink:#20221d;--muted:#66685f;--quiet:#8b8c81;--line:#dcd9ce;--deep:#242821;--accent:#b9d66a;--serif:Georgia,"Times New Roman",serif;--sans:"Instrument Sans","DM Sans",Inter,ui-sans-serif,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.6 var(--sans)}a{color:inherit}button{font:inherit}.shell{width:min(1040px,calc(100% - 40px));margin:auto}.topbar{height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:650;font-size:17px}.mark{width:34px;height:34px;border-radius:9px;background:var(--deep);color:var(--accent);display:grid;place-items:center;font-size:12px}.back{font-size:13px;color:var(--muted);text-decoration:none}.back:hover{color:var(--ink)}
+main{padding:40px 0 76px}.crumb{font-size:11px;color:var(--quiet);margin:0 0 22px}.hero{display:grid;grid-template-columns:112px 1fr;gap:24px;align-items:center;padding:28px;background:var(--card);border:1px solid var(--line);border-radius:14px}.logo{width:112px;height:112px;border-radius:15px;background:#ebe9e0;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}.logo img{width:100%;height:100%;object-fit:contain;padding:10px}.logo span{font-size:11px;color:var(--quiet);text-align:center;padding:8px}.eyebrow{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--quiet);margin:0 0 8px}.hero h1{font:400 clamp(34px,5vw,52px)/1.05 var(--serif);letter-spacing:-1px;margin:0 0 8px}.summary{font-size:15px;color:#5d5f56;max-width:720px;margin:0}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}.chip{font-size:10px;padding:4px 8px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}.chip.private{border-color:#d8c7a4;color:#806333}.chip.unverified{border-color:#d7b7b1;color:#8a4338}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 14px;border-radius:7px;text-decoration:none;font-size:12px;font-weight:600;border:1px solid var(--line);background:transparent}.btn.primary{background:var(--deep);border-color:var(--deep);color:#fff}.btn:hover{filter:brightness(.96)}.warning{padding:13px 15px;border:1px solid #d8c7a4;background:#f6f0e3;border-radius:9px;color:#69532d;font-size:12px;margin:20px 0 0}
+.grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(260px,.8fr);gap:18px;margin-top:20px}.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;min-width:0}.panel h2{font:400 25px/1.15 var(--serif);margin:0 0 14px}.panel h3{font-size:12px;margin:20px 0 7px}.panel p{color:var(--muted);font-size:13px;margin:0}.panel ul{margin:0;padding-left:19px;color:#51534b;font-size:13px}.panel li+li{margin-top:7px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}.fact small{display:block;font-size:10px;color:var(--quiet);margin-bottom:3px}.fact strong{font-size:12px;font-weight:600;overflow-wrap:anywhere}.section{margin-top:18px}.notice{font-size:12px;color:var(--muted);padding:13px;border-radius:8px;background:#f0eee6;border:1px solid var(--line)}.notice strong{color:var(--ink)}.statusline{font-size:12px;color:var(--muted);margin-top:8px}.muted{color:var(--quiet)}footer{border-top:1px solid var(--line);padding:20px 0 30px;color:var(--quiet);font-size:11px;display:flex;justify-content:space-between;gap:18px}
+@media(max-width:720px){.shell{width:calc(100% - 28px)}.topbar{height:62px}.hero{grid-template-columns:72px 1fr;gap:14px;padding:17px}.logo{width:72px;height:72px;border-radius:11px}.logo img{padding:6px}.hero h1{font-size:34px}.summary{font-size:13px}.grid{grid-template-columns:1fr}.panel{padding:18px}.facts{gap:12px}.actions .btn{flex:1 1 auto}footer{display:block}footer span{display:block;margin-top:5px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="topbar"><a class="brand" href="./"><span class="mark">AK</span><span>AppKart</span></a><a class="back" href="./#catalogue">← Back to catalogue</a></header>
+<main id="main" aria-live="polite"><p class="crumb">AppKart / Application details</p><section class="panel"><p>Loading verified project information…</p></section></main>
+<footer><span>AppKart · Independent software catalogue</span><span>Project claims are limited to linked source documentation. Download availability is checked separately from source availability.</span></footer>
+</div>
+<script>
+const params=new URLSearchParams(location.search),slug=params.get("app");
+const main=document.getElementById("main");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const trustedUrl=value=>{try{const u=new URL(value,location.href);if(u.protocol!=="https:")return "";if(u.origin===location.origin)return u.href;if(["github.com","raw.githubusercontent.com","puttishiva147.github.io"].includes(u.hostname))return u.href;return ""}catch{return ""}};
+const link=(url,label,primary=false)=>{const safe=trustedUrl(url);return safe?'<a class="btn '+(primary?'primary':'')+'" href="'+esc(safe)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>':""};
+const list=(items)=>items&&items.length?'<ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul>':'<p class="muted">No verified details published in the reviewed project documentation.</p>';
+const date=v=>v?new Date(v).toLocaleDateString(undefined,{day:"numeric",month:"short",year:"numeric"}):"Not stated";
+function render(p){
+ document.title=p.name+" — AppKart application details";
+ const logo=p.logo?'<img src="'+esc(p.logo)+'" alt="'+esc(p.name)+' original project logo" onerror="this.remove();this.parentElement.innerHTML=\'<span>Official logo unavailable</span>\'">':'<span>Official logo<br>not verified</span>';
+ const visibility=p.visibility==="Private"?"Private source":p.visibility==="Unverified"?"Origin unverified":"Public source";
+ const artifact=p.artifact;
+ const download=artifact?'<div class="notice"><strong>Verified debug APK artifact</strong><br>A GitHub Actions artifact named <b>'+esc(artifact.name)+'</b> was confirmed. It is a ZIP containing a debug APK, not a signed production release. Download it from the run page and extract the APK. GitHub sign-in may be required. Artifact expiry: '+esc(date(artifact.expiresAt))+'.</div><div class="actions">'+link(artifact.runUrl,"Open APK artifact run",true)+'</div>':'<div class="notice"><strong>No verified public APK download is currently available.</strong><br>Do not treat a repository ZIP or build-history page as an installable APK. No signed GitHub Release APK asset was verified for this project.</div>';
+ const release=p.releaseUrl?link(p.releaseUrl,"View release history"):"";
+ const repo=p.repo?link(p.repo,p.visibility==="Private"?"Open private repository":"Open original repository"):"";
+ const website=p.website?link(p.website,"Official project website"):"";
+ const workflow=p.workflowUrl?link(p.workflowUrl,"Build / workflow history"):"";
+ const version=p.version?esc(p.version)+(p.versionCode?" · code "+esc(p.versionCode):""):"Not stated in reviewed docs";
+ const features=list(p.features),limitations=list(p.limitations);
+ const requirements=p.minAndroid?esc(p.minAndroid):"Not stated in reviewed docs";
+ const developer=p.developer?esc(p.developer):"Not independently verified";
+ const screenshot=p.screenshots&&p.screenshots.length?'<div class="notice">Project screenshots are linked from the original source.</div>':'<div class="notice">No verified in-app screenshots were found in the reviewed project documentation. Promotional artwork is not presented as an app screenshot.</div>';
+ const privateNote=p.visibility==="Private"?'<div class="warning">This repository is private. Visitors without repository access cannot inspect its source or download its private build artifacts.</div>':"";
+ const unknownNote=p.visibility==="Unverified"?'<div class="warning">This entry is retained for catalogue continuity only. Its original repository, official description, version, compatibility and download are not verified. No feature claims or download links are shown.</div>':"";
+ main.innerHTML='<p class="crumb"><a href="./">AppKart</a> / '+esc(p.category)+'</p>'+
+ '<section class="hero"><div class="logo">'+logo+'</div><div><p class="eyebrow">'+esc(p.platform)+' · '+esc(visibility)+'</p><h1>'+esc(p.name)+'</h1><p class="summary">'+esc(p.summary)+'</p><div class="chips"><span class="chip">'+esc(p.category)+'</span><span class="chip">'+esc(p.platform)+'</span><span class="chip '+(p.visibility==="Private"?"private":p.visibility==="Unverified"?"unverified":"")+'">'+esc(visibility)+'</span></div><div class="actions">'+repo+website+workflow+'</div></div></section>'+
+ privateNote+unknownNote+
+ '<div class="grid"><div><section class="panel"><h2>Overview</h2><p>'+esc(p.summary)+'</p><h3>Documented features</h3>'+features+'<h3>Known limitations</h3>'+limitations+'</section>'+
+ '<section class="panel section"><h2>Screenshots</h2>'+screenshot+'</section>'+
+ '<section class="panel section"><h2>Downloads</h2>'+ (p.platform==="Android"||p.platform==="Android TV"?download:'<div class="notice"><strong>APK download not applicable.</strong><br>This listing is a '+esc(p.platform)+' project, not a verified Android installer.</div>')+
+ '<div class="actions">'+release+'</div><p class="statusline">Release date: Not stated · Public signed release assets: none verified in the reviewed repository check.</p></section></div>'+
+ '<aside><section class="panel"><h2>Project information</h2><div class="facts"><div class="fact"><small>Developer / owner</small><strong>'+developer+'</strong></div><div class="fact"><small>Platform</small><strong>'+esc(p.platform)+'</strong></div><div class="fact"><small>Version</small><strong>'+version+'</strong></div><div class="fact"><small>Minimum requirements</small><strong>'+requirements+'</strong></div><div class="fact"><small>Repository visibility</small><strong>'+esc(p.visibility)+'</strong></div><div class="fact"><small>Last repository push</small><strong>'+(p.lastPushedAt?date(p.lastPushedAt):"Not verified")+'</strong></div></div><p class="statusline">Version source: '+esc(p.versionSource||"Not available")+'. Release date is not inferred from a build or commit date.</p></section>'+
+ '<section class="panel section"><h2>Release history</h2><p>No public signed release APK asset was verified. Build artifacts, when present, are labelled separately and may expire.</p><div class="actions">'+release+workflow+'</div></section>'+
+ '<section class="panel section"><h2>Original project identity</h2><p>Logo shown above is taken from the original project asset or a copy bundled from that source. If no authentic asset could be verified, AppKart states that instead of inventing a replacement.</p></section></aside></div>';
+}
+fetch("./apps.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Catalogue data unavailable");return r.json()}).then(items=>{const p=items.find(x=>x.slug===slug);if(!p){main.innerHTML='<section class="panel"><h1>Project not found</h1><p>This application identifier is not present in the verified AppKart catalogue.</p><div class="actions"><a class="btn primary" href="./">Return to catalogue</a></div></section>';return}render(p)}).catch(()=>{main.innerHTML='<section class="panel"><h1>Could not load project details</h1><p>The catalogue data request failed. Check your connection and try again.</p><div class="actions"><a class="btn" href="./">Return to catalogue</a><button class="btn primary" onclick="location.reload()">Retry</button></div></section>'});
+</script>
+</body>
+</html>

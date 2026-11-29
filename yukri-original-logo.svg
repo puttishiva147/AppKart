@@ -7,11 +7,27 @@
     <path d="M 43,177 C 65,207 99,221 132,209 C 151,202 164,188 169,171" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M 150 91 C 162 91 170 100 170 113 C 170 126 162 135 150 135 C 138 135 130 126 130 113 C 130 100 138 91 150 91 Z" fill="#FFFFFF"/>
   </g>
+
+  <!-- Custom-drawn cinematic YUKRI lettering; vector paths, no external font dependency -->
   <g transform="translate(294 87)" fill="none" stroke="#FFFFFF" stroke-width="6.2" stroke-linecap="square" stroke-linejoin="bevel">
-    <path d="M2 2 L25 29 L48 2 M25 29 V70"/><path d="M8 2 L25 22 L42 2" stroke-width="1.8" opacity="0.72"/>
-    <path d="M76 2 V43 C76 61 86 70 103 70 C120 70 130 61 130 43 V2"/><path d="M84 2 V42 C84 55 90 62 103 62 C116 62 122 55 122 42 V2" stroke-width="1.8" opacity="0.72"/>
-    <path d="M158 2 V70 M163 36 L205 2 M163 36 L205 70"/><path d="M170 31 L198 8 M170 41 L198 64" stroke-width="1.8" opacity="0.72"/>
-    <path d="M233 70 V2 H260 C278 2 287 10 287 24 C287 38 278 46 260 46 H233 M259 46 L290 70"/><path d="M241 10 H259 C272 10 279 14 279 24 C279 34 272 38 259 38 H241" stroke-width="1.8" opacity="0.72"/>
-    <path d="M315 2 H359 M337 2 V70 M315 70 H359"/><path d="M323 10 H351 M323 62 H351" stroke-width="1.8" opacity="0.72"/>
+    <!-- Y: long tapered arms and deep central stem -->
+    <path d="M2 2 L25 29 L48 2 M25 29 V70"/>
+    <path d="M8 2 L25 22 L42 2" stroke-width="1.8" opacity="0.72"/>
+
+    <!-- U: broad cinematic bowl -->
+    <path d="M76 2 V43 C76 61 86 70 103 70 C120 70 130 61 130 43 V2"/>
+    <path d="M84 2 V42 C84 55 90 62 103 62 C116 62 122 55 122 42 V2" stroke-width="1.8" opacity="0.72"/>
+
+    <!-- K: engineered split diagonals -->
+    <path d="M158 2 V70 M163 36 L205 2 M163 36 L205 70"/>
+    <path d="M170 31 L198 8 M170 41 L198 64" stroke-width="1.8" opacity="0.72"/>
+
+    <!-- R: squared bowl with decisive diagonal leg -->
+    <path d="M233 70 V2 H260 C278 2 287 10 287 24 C287 38 278 46 260 46 H233 M259 46 L290 70"/>
+    <path d="M241 10 H259 C272 10 279 14 279 24 C279 34 272 38 259 38 H241" stroke-width="1.8" opacity="0.72"/>
+
+    <!-- I: monolithic stem with extended top and bottom bars -->
+    <path d="M315 2 H359 M337 2 V70 M315 70 H359"/>
+    <path d="M323 10 H351 M323 62 H351" stroke-width="1.8" opacity="0.72"/>
   </g>
 </svg>

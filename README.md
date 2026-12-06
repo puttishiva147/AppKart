@@ -30,3 +30,15 @@ GitHub Pages workflow: `.github/workflows/pages.yml`. If GitHub Pages is used, e
 ## Project separation
 
 This repository contains only the AppKart catalogue website. It does not build or modify the listed applications. EZflexz is intentionally excluded.
+
+## Creator and project identity
+
+AppKart is an independent project catalogue curated by **Putti Shiva Mallaya**, also known professionally as **Shiva Putti** and **Shiva Mallaya**.
+
+- Official portfolio: https://shiva-personal-portfolio.vercel.app/
+- Complete project directory: https://the-index-public.vercel.app/
+- AppKart website: https://appkart-bay.vercel.app/
+
+The names **Putti Shiva**, **Shiva Putti Mallaya**, and **P. Shiva Mallaya** are additional name forms associated with the same creator. These references identify one person; they do not represent separate authors or organisations.
+
+AppKart lists independent software projects and links to their respective sources. Listing a project does not imply that every project is owned by this repository or shares the same release process.

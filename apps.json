@@ -501,7 +501,9 @@
       "runUrl": "https://github.com/puttishiva147/SEA-FLOW-/actions/runs/47281893854"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original repository asset",
+    "apkUrl": "https://github.com/puttishiva147/SEA-FLOW-/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "ntt",

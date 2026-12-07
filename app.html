@@ -60,8 +60,12 @@ function render(p){
  const artifact=p.artifact;
  let download='';
  if(p.platform==='Android'||p.platform==='Android TV'){
-  if(artifact){download='<div class="notice warn"><strong>Direct APK download not published yet</strong>The verified build is currently stored as a GitHub Actions ZIP. You asked for a standalone APK installer, so AppKart will not send you to a ZIP archive or label it as an APK.</div>';}
-  else{download='<div class="notice warn"><strong>No public APK download verified</strong>No public signed release APK asset was found in the reviewed repository check. A source ZIP or workflow page is not an installable APK.</div>'+(p.workflowUrl?'<div class="actions">'+external(p.workflowUrl,'Inspect build history')+'</div>':'');}
+  if(p.apkUrl){
+   const access=p.apkAccess?'<div class="notice warn"><strong>Private APK — sign-in required</strong>This installer is hosted in a private GitHub repository. Only authorised GitHub accounts can download it.</div>':'<div class="notice debug"><strong>Standalone APK installer ready</strong>Tap Download APK to download the Android installer directly. This is a debug-signed build, not a production-signed release; Android may show a security warning during installation.</div>';
+   download=access+'<div class="actions"><a class="button button-primary" href="'+esc(p.apkUrl)+'" download>Download APK ↓</a></div>';
+   if(Array.isArray(p.apkAlternates)){for(const v of p.apkAlternates){download+='<div class="actions"><a class="button" href="'+esc(v.url)+'" download>Download '+esc(v.name)+' APK ↓</a></div>';}}
+  }else if(artifact){download='<div class="notice warn"><strong>Standalone download is being prepared</strong>A build exists, but no direct APK release asset is verified yet. AppKart will not send you to a ZIP archive.</div>'+(p.workflowUrl?'<div class="actions">'+external(p.workflowUrl,'View build status')+'</div>':'');}
+  else{download='<div class="notice warn"><strong>No verified APK download</strong>No standalone APK release asset is available for this project yet.</div>'+(p.workflowUrl?'<div class="actions">'+external(p.workflowUrl,'Inspect build history')+'</div>':'');}
  }else{download='<div class="notice"><strong>APK download not applicable</strong>This is listed as '+esc(p.platform||'a non-Android project')+'. AppKart will not present it as an Android installer.</div>'+(p.workflowUrl?'<div class="actions">'+external(p.workflowUrl,'Inspect project workflow')+'</div>':'');}
  const source=p.repo?external(p.repo,p.visibility==='Private'?'Open private repository':'Open original repository'):'';
  const website=p.website?external(p.website,'Project website'):'';
@@ -69,8 +73,8 @@ function render(p){
  const version=p.version?esc(p.version)+(p.versionCode?' · code '+esc(p.versionCode):''):'Not stated in reviewed docs';
  const logoSource=p.logo?(p.logoSource||'Original repository asset'):'No verified logo asset';
  const isAndroid=p.platform==='Android'||p.platform==='Android TV';
- const releaseAssetFact=artifact?'Temporary debug ZIP':(isAndroid?'No public signed APK verified':'No public package verified');
- const releaseHistoryCopy=artifact?'A temporary debug artifact was confirmed for the linked workflow run. It is not a signed production release.':(isAndroid?'No public signed release APK asset was verified for this project in the reviewed repository check.':'No public packaged release asset was verified for this project in the reviewed repository check.');
+ const releaseAssetFact=p.apkUrl?'Standalone APK release asset':artifact?'Temporary build artifact · ZIP':'No public package verified';
+ const releaseHistoryCopy=p.apkUrl?(p.apkAccess?'A standalone APK release asset is published, but the source repository is private and GitHub sign-in is required.':'A standalone APK release asset is published. This is a debug build, not a production-signed release.'):(artifact?'A build artifact was confirmed, but it is not yet published as a standalone APK.':(isAndroid?'No standalone APK release asset was verified for this project.':'No public packaged release asset was verified for this project.'));
  const warning=p.visibility==='Private'?'<div class="warning">This repository is private. Visitors without GitHub access cannot inspect its source or access private build artifacts.</div>':p.visibility==='Unverified'?'<div class="warning unverified">This entry is retained for catalogue continuity only. Its original repository, official description, features, version and download are not verified. No claims or source links have been invented.</div>':'';
  const screenshot=p.screenshots&&p.screenshots.length?'<div class="notice">Verified screenshots are referenced by the project record.</div>':'<div class="notice"><strong>No verified screenshots available</strong>AppKart does not substitute promotional graphics or generated mockups for real in-app screenshots.</div>';
  main.innerHTML='<p class="crumb"><a href="./">APPKART</a> / '+esc(p.category||'PROJECT')+' / DETAILS</p>'+

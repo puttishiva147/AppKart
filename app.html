@@ -61,7 +61,7 @@ function render(p){
  let download='';
  if(p.platform==='Android'||p.platform==='Android TV'){
   if(p.apkUrl){
-   const access=p.apkAccess?'<div class="notice warn"><strong>Private APK — sign-in required</strong>This installer is hosted in a private GitHub repository. Only authorised GitHub accounts can download it.</div>':'<div class="notice debug"><strong>Standalone APK installer ready</strong>Tap Download APK to download the Android installer directly. This is a debug-signed build, not a production-signed release; Android may show a security warning during installation.</div>';
+   const access=p.apkAccess?'<div class="notice warn"><strong>Private APK — sign-in required</strong>This installer is hosted in a private GitHub repository. Only authorised GitHub accounts can download it.</div>':'<div class="notice debug"><strong>Standalone APK installer ready</strong>Tap Download APK to fetch the standalone installer. After it finishes, open the downloaded APK and approve Install; Android may ask you to allow installs from your browser. This is a debug-signed build, not a production-signed release.</div>';
    download=access+'<div class="actions"><a class="button button-primary" href="'+esc(p.apkUrl)+'" download>Download APK ↓</a></div>';
    if(Array.isArray(p.apkAlternates)){for(const v of p.apkAlternates){download+='<div class="actions"><a class="button" href="'+esc(v.url)+'" download>Download '+esc(v.name)+' APK ↓</a></div>';}}
   }else if(artifact){download='<div class="notice warn"><strong>Standalone download is being prepared</strong>A build exists, but no direct APK release asset is verified yet. AppKart will not send you to a ZIP archive.</div>'+(p.workflowUrl?'<div class="actions">'+external(p.workflowUrl,'View build status')+'</div>':'');}

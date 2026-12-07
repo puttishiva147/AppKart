@@ -37,7 +37,9 @@
       "runUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/actions/runs/47617915331"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original repository asset",
+    "apkUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "unbound",
@@ -273,7 +275,7 @@
     "logoSource": "Original repository asset",
     "apkUrl": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-public-debug.apk",
     "apkType": "debug",
-    "apkAccess": "Private repository — GitHub sign-in required",
+    "apkAccess": "Private repository — GitHub sign-in and authorised access required",
     "apkAlternates": [
       {
         "name": "Personal build",
@@ -540,7 +542,9 @@
       "runUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/47281956873"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original repository asset",
+    "apkUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "flexo-ai",

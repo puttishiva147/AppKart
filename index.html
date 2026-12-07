@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#11130f">
+<meta name="theme-color" content="#050505">
 <meta name="description" content="AppKart is the independent software library curated by Putti Shiva Mallaya (also known as Shiva Putti and Putti Shiva), a technology founder and AI developer. Explore his documented apps, AI projects, Android tools and web software.">
 <meta name="author" content="Putti Shiva Mallaya">
 <meta name="googlebot" content="index,follow,max-image-preview:large">
@@ -35,12 +35,28 @@
 @media(max-width:480px){.shell{width:calc(100% - 28px)}.nav .nav-cta{padding:8px 9px}.hero h1{font-size:56px}.hero-actions .button{flex:1}.feature-main{grid-template-columns:72px 1fr}.feature-logo{width:72px;height:72px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat small{max-width:70px;line-height:1.4}.toolbar{grid-template-columns:1fr 1fr;padding:9px;gap:7px}.toolbar #search{grid-column:1/-1}.toolbar #availability{grid-column:1/-1}.toolbar #sort{grid-column:1/2}.toolbar .reset{grid-column:2/3}.card-grid{grid-template-columns:1fr}.app-card{min-height:220px;padding:16px}.app-mark{margin:13px 0}.card-summary{-webkit-line-clamp:2}.results-bar{font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
-</head>
+<style id="appkart-monochrome">
+:root{color-scheme:dark;--bg:#050505;--panel:#101010;--panel2:#171717;--line:#303030;--ink:#f5f5f5;--muted:#b9b9b9;--quiet:#858585;--lime:#f2f2f2;--lime-ink:#050505;--amber:#d0d0d0;--red:#ff8585}
+body{background:#050505;color:#f5f5f5}
+.brand{min-width:0;display:flex;align-items:center;text-decoration:none}
+.brand-logo{display:block;width:min(270px,38vw);height:54px;object-fit:contain;object-position:left center;background:#000}
+.brand-mark,.brand-name,.brand-caption{display:none!important}
+.button-primary,.reset:hover{background:#f2f2f2!important;color:#050505!important;border-color:#f2f2f2!important}
+.feature{background:#f0f0f0;color:#090909}
+.feature-logo{background:#050505}
+.app-mark{background:#171717;border-color:#444}
+.app-mark.logo-light{background:#eee}
+.nav a:hover,.nav a:focus-visible,.card-open,.micro,.section-index,.policy strong,.eyebrow,.panel h3{color:#f2f2f2}
+.policy{border-color:#eee}
+.feature-bottom{border-color:#bbb}
+@media(max-width:760px){.brand-logo{width:min(220px,52vw);height:46px}}
+@media(max-width:480px){.brand-logo{width:min(190px,54vw);height:42px}}
+</style></head>
 <body>
 <a class="skip" href="#library">Skip to project library</a>
 <div class="shell">
 <header class="topbar">
-<a class="brand" href="./" aria-label="AppKart home"><span class="brand-mark">AK</span><span class="brand-name">APPKART</span><span class="brand-caption">Independent software index</span></a>
+<a class="brand" href="./" aria-label="AppKart home"><img class="brand-logo" src="./appkart-official-logo.webp" alt="AppKart from EZflexz official logo"></a>
 <nav class="nav" aria-label="Main navigation"><a href="#library">Library</a><a href="#about">About</a><a href="./creator.html">Creator profile</a><a class="nav-cta" href="https://github.com/puttishiva147" target="_blank" rel="noopener noreferrer">Creator ↗</a></nav>
 </header>
 <main>

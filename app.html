@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#11130f">
+<meta name="theme-color" content="#050505">
 <meta name="description" content="Project details, original source, documented features, compatibility and honest release status on AppKart.">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
@@ -14,10 +14,26 @@
 @media(max-width:760px){.shell{width:calc(100% - 36px)}.topbar{height:66px}.brand-caption{display:none}.hero{grid-template-columns:82px 1fr;gap:15px;padding:17px}.logo{width:82px;height:82px}.logo img{padding:7px}.hero h1{font-size:36px}.summary{font-size:12px}.grid{grid-template-columns:1fr}.panel{padding:18px}.facts{gap:12px}.footer{display:block;line-height:1.8}.footer span{display:block}}@media(max-width:480px){.shell{width:calc(100% - 28px)}.back{font-size:8px}.hero{grid-template-columns:64px 1fr;padding:13px;gap:12px}.logo{width:64px;height:64px}.hero h1{font-size:30px}.chips{gap:5px}.chip{font-size:7px;padding:4px 6px}.actions .button{flex:1}.facts{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
-</head>
+<style id="appkart-monochrome">
+:root{color-scheme:dark;--bg:#050505;--panel:#101010;--panel2:#171717;--line:#303030;--ink:#f5f5f5;--muted:#b9b9b9;--quiet:#858585;--lime:#f2f2f2;--lime-ink:#050505;--amber:#d0d0d0;--red:#ff8585}
+body{background:#050505;color:#f5f5f5}
+.brand{min-width:0;display:flex;align-items:center;text-decoration:none}
+.brand-logo{display:block;width:min(270px,38vw);height:54px;object-fit:contain;object-position:left center;background:#000}
+.brand-mark,.brand-name,.brand-caption{display:none!important}
+.button-primary,.reset:hover{background:#f2f2f2!important;color:#050505!important;border-color:#f2f2f2!important}
+.feature{background:#f0f0f0;color:#090909}
+.feature-logo{background:#050505}
+.app-mark{background:#171717;border-color:#444}
+.app-mark.logo-light{background:#eee}
+.nav a:hover,.nav a:focus-visible,.card-open,.micro,.section-index,.policy strong,.eyebrow,.panel h3{color:#f2f2f2}
+.policy{border-color:#eee}
+.feature-bottom{border-color:#bbb}
+@media(max-width:760px){.brand-logo{width:min(220px,52vw);height:46px}}
+@media(max-width:480px){.brand-logo{width:min(190px,54vw);height:42px}}
+</style></head>
 <body>
 <div class="shell">
-<header class="topbar"><a class="brand" href="./" aria-label="AppKart home"><span class="brand-mark">AK</span><span class="brand-name">APPKART</span><span class="brand-caption">Independent software index</span></a><a class="back" href="./#library">← Back to library</a></header>
+<header class="topbar"><a class="brand" href="./" aria-label="AppKart home"><img class="brand-logo" src="./appkart-official-logo.webp" alt="AppKart from EZflexz official logo"></a><a class="back" href="./#library">← Back to library</a></header>
 <main id="main" aria-live="polite"><p class="crumb"><a href="./">APPKART</a> / PROJECT DETAILS</p><section class="panel"><p>Loading project record…</p></section></main>
 <footer class="footer"><span>APPKART · CURATED BY SHIVA PUTTI · 2026</span><span>Source claims are based on linked project documentation. Download status is checked separately.</span></footer>
 </div>
@@ -36,7 +52,7 @@ function render(p){
  const artifact=p.artifact;
  let download='';
  if(p.platform==='Android'||p.platform==='Android TV'){
-  if(artifact){download='<div class="notice debug"><strong>Temporary debug build archive verified</strong>The workflow produced an artifact ZIP named <b>'+esc(artifact.name)+'</b>. It contains a debug APK, not a signed production release. Open the successful workflow run, download the ZIP, then extract the APK. GitHub sign-in may be required. The archive is a temporary GitHub Actions artifact. GitHub sign-in may be required and retention limits apply.</div><div class="actions">'+external(artifact.runUrl,'Download debug APK ZIP',true)+'</div>';if(Array.isArray(artifact.alternates)){for(const variant of artifact.alternates){download+='<div class="actions">'+external(variant.runUrl,'Download '+variant.name+' ZIP')+'</div>';}}}
+  if(artifact){download='<div class="notice warn"><strong>Direct APK download not published yet</strong>The verified build is currently stored as a GitHub Actions ZIP. You asked for a standalone APK installer, so AppKart will not send you to a ZIP archive or label it as an APK.</div>';}
   else{download='<div class="notice warn"><strong>No public APK download verified</strong>No public signed release APK asset was found in the reviewed repository check. A source ZIP or workflow page is not an installable APK.</div>'+(p.workflowUrl?'<div class="actions">'+external(p.workflowUrl,'Inspect build history')+'</div>':'');}
  }else{download='<div class="notice"><strong>APK download not applicable</strong>This is listed as '+esc(p.platform||'a non-Android project')+'. AppKart will not present it as an Android installer.</div>'+(p.workflowUrl?'<div class="actions">'+external(p.workflowUrl,'Inspect project workflow')+'</div>':'');}
  const source=p.repo?external(p.repo,p.visibility==='Private'?'Open private repository':'Open original repository'):'';

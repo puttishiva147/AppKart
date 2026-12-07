@@ -99,7 +99,7 @@ const initials=name=>safeText(name).split(/\s+/).filter(Boolean).slice(0,2).map(
 function make(tag,className,text){const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node;}
 function link(url,label,className){if(!url)return null;try{const u=new URL(url);if(u.protocol!=='https:')return null;const a=make('a',className,label);a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';return a;}catch{return null;}}
 function fillOptions(select,values){[...new Set(values.filter(Boolean))].sort((a,b)=>a.localeCompare(b)).forEach(v=>{const o=make('option','',v);o.value=v;select.append(o);});}
-function statusFor(p){if(p.artifact)return {label:'Debug ZIP · temporary',kind:'artifact'};if(p.visibility==='Unverified'||!p.repo)return {label:'Origin unverified',kind:'unverified'};if(p.visibility==='Private')return {label:'Private source',kind:'private'};if(p.workflowUrl||p.releaseUrl)return {label:'Build history · no public APK',kind:''};return {label:'Source linked · no APK',kind:''};}
+function statusFor(p){if(p.artifact)return {label:'APK build available · debug ZIP',kind:'artifact'};if(p.visibility==='Unverified'||!p.repo)return {label:'Origin unverified',kind:'unverified'};if(p.visibility==='Private')return {label:'Private source',kind:'private'};if(p.workflowUrl||p.releaseUrl)return {label:'Build history · no public APK',kind:''};return {label:'Source linked · no APK',kind:''};}
 function cardFor(p){
  const article=make('article','app-card');
  const top=make('div','card-top');top.append(make('span','category-tag',p.category||'Project'));const visibility=make('span','visibility-tag '+(p.visibility==='Private'?'':p.visibility==='Unverified'?'unverified':'public'),p.visibility==='Unverified'?'Unverified':p.visibility==='Private'?'Private':'Public');top.append(visibility);
@@ -108,7 +108,7 @@ function cardFor(p){
  if(p.logo){const img=make('img');img.src=p.logo;img.alt=(p.logoSource?'Original ':'')+p.name+' project mark';img.loading='lazy';img.decoding='async';img.onerror=()=>{mark.replaceChildren(make('span','monogram',initials(p.name)));img.remove();};mark.append(img);}else{mark.append(make('span','monogram',initials(p.name)));}
  const heading=make('div','card-heading');heading.append(make('h3','',p.name),make('span','platform-tag',p.platform||'Platform unknown'));
  const desc=make('p','card-summary',p.summary||'No verified project description is available.');main.append(mark,heading,desc);
- const bottom=make('div','card-bottom');const status=statusFor(p);bottom.append(make('span','status '+status.kind,status.label));const open=make('a','card-open','View project ↗');open.href=main.href;bottom.append(open);
+ const bottom=make('div','card-bottom');const status=statusFor(p);bottom.append(make('span','status '+status.kind,status.label));const open=make('a','card-open',status.kind==='artifact'?'Get APK ↗':'View project ↗');open.href=main.href;bottom.append(open);
  article.append(top,main,bottom);return article;
 }
 function render(){

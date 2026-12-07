@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f4f6fa"><meta name="description" content="Application information, features, platform and release availability on AppKart.">
+<meta name="theme-color" content="#0b1019"><meta name="description" content="Application information, features, platform and release availability on AppKart.">
 <link rel="canonical" href="https://appkart-bay.vercel.app/app.html"><link rel="icon" href="./appkart-official-logo.svg" type="image/svg+xml">
 <meta property="og:site_name" content="AppKart"><meta property="og:type" content="website"><meta property="og:title" content="Application details — AppKart"><meta property="og:description" content="Explore application information and release availability.">
 <title>Application details — AppKart</title>
@@ -17,10 +17,64 @@ main{padding:26px 0 64px}.crumb{margin:0 0 15px;color:var(--quiet);font-size:11p
 @media(max-width:760px){.shell{width:calc(100% - 30px)}.top-inner{height:64px}.brand img{width:125px;height:43px}.back{padding:8px 10px;font-size:10px}main{padding:18px 0 42px}.hero{grid-template-columns:76px minmax(0,1fr);gap:15px;padding:18px;border-radius:18px}.app-icon{width:76px;height:76px;border-radius:18px}.app-icon img{padding:7px}.app-monogram{font-size:25px}.hero h1{font-size:29px}.summary{font-size:12px}.layout{grid-template-columns:1fr}.panel{padding:17px}.panel h2{font-size:17px}.related{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-inner{align-items:flex-start;flex-direction:column}}
 @media(max-width:420px){.hero{grid-template-columns:1fr}.hero .app-icon{width:72px;height:72px}.hero h1{font-size:27px}.facts{grid-template-columns:1fr 1fr}.related{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+:root{color-scheme:dark;--bg:#0b1019;--paper:#121b29;--surface:#172335;--surface2:#1d2c40;--line:rgba(151,181,221,.14);--ink:#f1f6ff;--muted:#a9b8ce;--quiet:#7f91aa;--blue:#2483ff;--blue2:#26b5ff;--cyan:#18d4ee;--orange:#ff9b3d;--shadow:0 18px 55px rgba(0,0,0,.28)}
+html,body{background:var(--bg);color:var(--ink)}
+.topbar{background:rgba(13,20,32,.82);border-bottom:1px solid rgba(146,179,220,.12);box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.top-search input,.filter-select{background:rgba(30,44,64,.76);border-color:rgba(151,181,221,.14);color:var(--ink);backdrop-filter:blur(16px)}
+.top-search input:focus{background:#1a2a40;border-color:rgba(45,151,255,.55);box-shadow:0 0 0 4px rgba(24,132,255,.12)}
+.search-icon{color:#8da6c7}.search-shortcut{border-color:rgba(151,181,221,.18);background:rgba(255,255,255,.035)}
+.icon-btn,.back,.theme{background:rgba(28,42,61,.75);border-color:rgba(151,181,221,.16);color:#dceaff;backdrop-filter:blur(16px)}
+.publisher-pill{border-color:rgba(151,181,221,.16);background:rgba(28,42,61,.48);color:#a9bbd3}
+.hero-panel{background:radial-gradient(ellipse at 88% 18%,rgba(21,124,255,.16),transparent 34%),radial-gradient(ellipse at 76% 90%,rgba(255,137,44,.09),transparent 32%),linear-gradient(125deg,#152338 0%,#192b43 58%,#142238 100%);border-color:rgba(117,166,226,.22);box-shadow:0 24px 70px rgba(0,0,0,.26),inset 0 1px 0 rgba(255,255,255,.055)}
+.hero-panel:before{background:radial-gradient(circle,rgba(28,153,255,.2),transparent 68%)}
+.hero-panel:after{background:radial-gradient(circle,rgba(255,139,36,.12),transparent 70%)}
+.eyebrow{color:#a9c5e8}.hero-copy{color:#b3c3d9}.hero h1{color:#f4f8ff}.hero h1 span{background:linear-gradient(100deg,#1682ff,#24b9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-stat{background:rgba(13,24,39,.72);border-color:rgba(159,194,238,.2);color:#f1f6ff;box-shadow:0 12px 32px rgba(0,0,0,.24);backdrop-filter:blur(22px) saturate(145%)}
+.hero-stat span{color:#9fb1c9}
+.hero-orbit{border-color:rgba(53,160,255,.22);box-shadow:0 0 0 25px rgba(53,160,255,.035),0 0 0 52px rgba(53,160,255,.02)}
+.hero-logo{filter:drop-shadow(0 18px 28px rgba(0,0,0,.34))}
+.btn{background:rgba(28,43,63,.82);border-color:rgba(157,185,222,.17);color:#e4efff;backdrop-filter:blur(12px)}
+.btn:hover{border-color:rgba(74,164,255,.42);box-shadow:0 9px 24px rgba(0,0,0,.18)}
+.btn.primary{background:linear-gradient(110deg,#0869ed,#168ff5);box-shadow:0 10px 28px rgba(12,108,240,.26),inset 0 1px 0 rgba(255,255,255,.2)}
+.stat{background:rgba(20,31,47,.78);border-color:rgba(151,181,221,.13);box-shadow:0 8px 26px rgba(0,0,0,.12);backdrop-filter:blur(16px)}
+.sidebar,.feature-card,.app-card,.panel,.empty{background:linear-gradient(145deg,rgba(23,36,55,.94),rgba(17,27,42,.96));border-color:rgba(151,181,221,.14);box-shadow:0 12px 32px rgba(0,0,0,.12),inset 0 1px 0 rgba(255,255,255,.035);backdrop-filter:blur(16px)}
+.side-nav button{color:#aebdd2}.side-nav button:hover{background:rgba(62,106,159,.16);color:#f1f7ff}
+.side-nav button[aria-pressed=true]{background:linear-gradient(110deg,rgba(18,107,224,.24),rgba(28,162,227,.13));color:#8fc8ff;box-shadow:inset 0 0 0 1px rgba(55,145,255,.17)}
+.side-nav button[aria-pressed=true] .side-icon{background:rgba(28,125,230,.22);color:#83c5ff}
+.side-icon{background:rgba(255,255,255,.055);color:#a8bad2}
+.side-help{background:linear-gradient(145deg,rgba(27,51,79,.8),rgba(57,43,34,.55));border:1px solid rgba(151,181,221,.1)}
+.section-head h2,.panel h2,.empty h3{color:#edf4ff}
+.section-head p,.feature-card p,.panel p,.panel ul{color:#a8b8ce}
+.feature-label,.category-label,.publisher-mini,.feature-info span{color:#8298b5}
+.feature-open,.section-link,.launch-link{color:#58aaff}
+.app-icon{box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 8px 20px hsla(var(--hue),80%,48%,.24),0 0 24px hsla(var(--hue),80%,48%,.08);transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s}
+.app-icon img{background:#101a29;border:1px solid rgba(255,255,255,.1)}
+.card-bottom{border-color:rgba(151,181,221,.12)}.details-link{color:#a9bbd2}
+.status{background:rgba(255,255,255,.06);color:#b5c5da}
+.status.available{background:rgba(32,168,116,.13);color:#80e0b8}.status.available:before{background:#35d49a;box-shadow:0 0 8px #35d49a}
+.status.development{background:rgba(242,162,58,.13);color:#f5c27c}.status.development:before{background:#f2a23a}
+.status.pending{background:rgba(227,123,84,.13);color:#f0a68e}.status.pending:before{background:#e37b54}
+.empty{border-style:dashed}.empty-mark{background:rgba(255,255,255,.07);color:#a9caff}
+.footer{background:#0d1521;border-color:rgba(151,181,221,.12)}.footer-links a,.footer-brand p,.footer-inner{color:#8396b0}
+.skip{color:white}:focus-visible{outline:2px solid #43a5ff;outline-offset:3px}
+.feature-card,.app-card,.panel,.sidebar,.stat,.hero-stat,.icon-btn,.btn{transition:transform .24s cubic-bezier(.2,.75,.25,1),border-color .24s,box-shadow .24s,background .24s}
+.app-card:hover,.feature-card:hover{transform:translateY(-4px);border-color:rgba(61,157,255,.38);box-shadow:0 18px 42px rgba(0,0,0,.24),0 0 24px rgba(25,124,245,.07)}
+.app-card:hover .app-icon,.feature-card:hover .app-icon{transform:translateY(-2px) rotate(-3deg) scale(1.045);filter:saturate(1.12)}
+.hero-orbit{animation:orbitPulse 9s ease-in-out infinite}.hero-logo{animation:logoFloat 7s ease-in-out infinite}.hero-stat{animation:statFloat 6s ease-in-out infinite}
+@keyframes orbitPulse{0%,100%{transform:scale(.98);opacity:.72}50%{transform:scale(1.035);opacity:1}}
+@keyframes logoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes statFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.mobile-nav{background:rgba(16,27,42,.78);border-color:rgba(147,179,219,.2);box-shadow:0 12px 35px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:blur(24px) saturate(155%)}
+.mobile-nav a{color:#9fb1c9}.mobile-nav a:active{color:#70b9ff}
+.notice{background:rgba(255,166,72,.08);border-color:rgba(255,177,91,.2);color:#e8c18e}.notice b{color:#ffd39a}
+.chip{background:rgba(255,255,255,.045);border-color:rgba(151,181,221,.15);color:#aec0d8}
+@media(max-width:760px){.hero-art{min-height:116px;margin-top:5px}.hero-logo{width:220px;height:105px}.hero-orbit{width:155px;height:155px}.hero-stat{right:0;bottom:-3px;padding:9px 12px}.hero-stat strong{font-size:20px}.hero-panel{padding:27px 23px 22px}.hero-copy{line-height:1.72}.hero-cta{gap:9px}.hero-cta .btn{min-height:43px}.topbar{background:rgba(13,20,32,.86)}}
+@media(prefers-reduced-motion:reduce){.hero-orbit,.hero-logo,.hero-stat{animation:none!important}}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="shell top-inner"><a class="brand" href="./" aria-label="AppKart home"><img src="./appkart-official-logo.svg" alt="AppKart"></a><div class="head-actions"><a class="back" href="./">← All applications</a><button class="theme" id="theme" aria-label="Toggle colour theme">◐</button></div></div></header>
+<header class="topbar"><div class="shell top-inner"><a class="brand" href="./" aria-label="AppKart home"><img src="./appkart-official-logo.svg" alt="AppKart"></a><div class="head-actions"><a class="back" href="./">← All applications</a></div></div></header>
 <main class="shell" id="main"><p>Loading application details…</p></main>
 <footer class="footer"><div class="shell footer-inner"><span>Published by <strong>SHIVA TECHNOLOGIES GROUP (STG)</strong> · Founder: Putti Shiva Mallaya</span><a href="https://github.com/heydamir/unslop" target="_blank" rel="noopener noreferrer">Design credit</a></div></footer>
 <script>
@@ -43,8 +97,8 @@ const features=p.features?.length?'<ul>'+p.features.map(f=>'<li>'+esc(f)+'</li>'
 const limitations=p.limitations?.length?'<h3>Known limitations</h3><ul>'+p.limitations.map(f=>'<li>'+esc(f)+'</li>').join("")+'</ul>':"";
 root.innerHTML='<p class="crumb"><a href="./">AppKart</a> / '+esc(cats[0])+' / '+esc(p.name)+'</p><section class="hero">'+appIcon(p)+'<div><p class="eyebrow">'+esc(platform)+' · '+esc(p.releaseStatus||"Details pending")+'</p><h1>'+esc(p.name)+'</h1><p class="summary">'+esc(p.summary||"Product details are being documented.")+'</p><div class="chips">'+cats.map(c=>'<span class="chip">'+esc(c)+'</span>').join("")+'</div><div class="actions">'+web+repo+'</div></div></section><div class="layout"><div class="column"><section class="panel"><h2>About this application</h2><p>'+esc(p.detailedDescription||p.summary||"No detailed public description is available yet.")+'</p><h3>Features</h3>'+features+limitations+'</section><section class="panel"><h2>Download and launch</h2><div class="release"><span class="status '+releaseClass(p)+'">'+esc(p.releaseStatus||"Details pending")+'</span></div><p>'+esc(note)+'</p><div class="actions">'+download+(web&&!platform.toLowerCase().includes("web")?web:"")+'</div><div class="notice"><b>Release information</b>'+esc(note)+' Private source links and temporary build artifacts are not published as public downloads.</div></section><section class="panel"><h2>Product media</h2><p>'+(p.screenshots?.length?"Verified screenshots are referenced in the product record.":"No verified product screenshots are available yet. AppKart does not substitute fabricated screenshots.")+'</p></section></div><aside class="column"><section class="panel"><h2>Application information</h2><div class="facts">'+facts.map(([a,b])=>'<div class="fact"><small>'+esc(a)+'</small><strong>'+esc(b)+'</strong></div>').join("")+'</div></section><section class="panel"><h2>Publisher</h2><p>Published by SHIVA TECHNOLOGIES GROUP (STG). Founder: Putti Shiva Mallaya.</p></section></aside></div>'+(related.length?'<section class="panel" style="margin-top:15px"><h2>Related applications</h2><div class="related">'+related.map(x=>'<a href="./app.html?app='+encodeURIComponent(x.slug)+'">'+appIcon(x)+'<span><b>'+esc(x.name)+'</b><span>'+esc(x.category||"Application")+'</span></span></a>').join("")+'</div></section>':"");
 const schema={"@context":"https://schema.org","@type":"SoftwareApplication","name":p.name,"description":p.summary||"Application listing on AppKart","applicationCategory":cats[0],"operatingSystem":platform,"publisher":{"@type":"Organization","name":"SHIVA TECHNOLOGIES GROUP (STG)"},"url":canonical.href};let sc=document.getElementById("schema");if(!sc){sc=document.createElement("script");sc.id="schema";sc.type="application/ld+json";document.head.appendChild(sc)}sc.textContent=JSON.stringify(schema)}
-document.getElementById("theme").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;try{localStorage.setItem("appkart-theme",next)}catch{}});
-try{const saved=localStorage.getItem("appkart-theme");if(saved==="dark"||saved==="light")document.documentElement.dataset.theme=saved}catch{}
+
+
 fetch("./apps.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Catalogue unavailable");return r.json()}).then(all=>{if(!Array.isArray(all))throw Error("Invalid catalogue");const p=all.find(x=>x.slug===slug||x.aliases?.some(a=>a.toLowerCase()===String(slug||"").toLowerCase()));if(!p){root.innerHTML='<section class="panel"><h1>Application not found</h1><p>This application is not in the AppKart catalogue.</p><a class="btn primary" href="./">Return to applications</a></section>';return}render(p,all)}).catch(()=>{root.innerHTML='<section class="panel"><h1>Catalogue unavailable</h1><p>Application information could not be loaded.</p><a class="btn primary" href="./">Return to AppKart</a></section>'});
 </script>
 </body></html>

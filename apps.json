@@ -39,7 +39,8 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/releases/download/appkart-latest/app-debug.apk",
-    "apkType": "debug"
+    "apkType": "debug",
+    "apkAccess": true
   },
   {
     "slug": "unbound",
@@ -192,7 +193,8 @@
     "logoSource": "Original Android vector artwork, converted for web",
     "logoDark": true,
     "apkUrl": "https://github.com/puttishiva147/Nexro-ultra-/releases/download/appkart-latest/app-debug.apk",
-    "apkType": "debug"
+    "apkType": "debug",
+    "apkAccess": false
   },
   {
     "slug": "freedom-glass",
@@ -317,7 +319,8 @@
     "screenshots": [],
     "logoSource": "Original Android vector artwork, converted for web",
     "apkUrl": "https://github.com/puttishiva147/Flux-assist-/releases/download/appkart-latest/app-debug.apk",
-    "apkType": "debug"
+    "apkType": "debug",
+    "apkAccess": false
   },
   {
     "slug": "votomark",
@@ -388,7 +391,8 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkUrl": "https://github.com/puttishiva147/Punchoo/releases/download/appkart-latest/app-debug.apk",
-    "apkType": "debug"
+    "apkType": "debug",
+    "apkAccess": false
   },
   {
     "slug": "shanti-jeewan",
@@ -426,7 +430,8 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkUrl": "https://github.com/puttishiva147/Shanti-Jeewan/releases/download/appkart-latest/app-debug.apk",
-    "apkType": "debug"
+    "apkType": "debug",
+    "apkAccess": false
   },
   {
     "slug": "chatgpt-skin-overlay",

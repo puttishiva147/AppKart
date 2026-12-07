@@ -47,7 +47,7 @@
     "developer": "Shiva Putti",
     "visibility": "Private",
     "repo": "https://github.com/puttishiva147/Unbound-",
-    "logo": null,
+    "logo": "./unbound-original-logo.svg",
     "summary": "Customizable Android home-screen and system-control experience built with Kotlin and Jetpack Compose.",
     "features": [
       "Customizable home screen and app placement",
@@ -75,7 +75,8 @@
       "runUrl": "https://github.com/puttishiva147/Unbound-/actions/runs/46239822872"
     },
     "screenshots": [],
-    "logoSource": null
+    "logoSource": "Original Android vector mark from the source repository",
+    "logoDark": true
   },
   {
     "slug": "yukri",
@@ -254,7 +255,15 @@
       "kind": "debug APK artifact ZIP",
       "artifactId": 15869895025,
       "createdAt": "2026-12-04T17:39:07Z",
-      "runUrl": "https://github.com/puttishiva147/Campus-Flow-/actions/runs/47388709269"
+      "runUrl": "https://github.com/puttishiva147/Campus-Flow-/actions/runs/47388709269",
+      "alternates": [
+        {
+          "name": "Campus-Flow-Personal-v1.3.8-preview",
+          "artifactId": 15867469277,
+          "createdAt": "2026-12-04T17:39:05Z",
+          "runUrl": "https://github.com/puttishiva147/Campus-Flow-/actions/runs/47388709269"
+        }
+      ]
     },
     "screenshots": [],
     "logoSource": "Original repository asset"
@@ -688,7 +697,7 @@
     "developer": "Shiva Putti",
     "visibility": "Private",
     "repo": "https://github.com/puttishiva147/NIVO",
-    "logo": null,
+    "logo": "./nivo-original-logo.svg",
     "summary": "Android storage-review and backup automation project for organising files across connected accounts without treating local phone storage as the permanent archive.",
     "features": [
       "Latest GitHub Actions debug APK artifact is available",
@@ -713,6 +722,7 @@
       "runUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493"
     },
     "screenshots": [],
-    "logoSource": null
+    "logoSource": "Original NIVO mark adapted from the source repository",
+    "logoDark": false
   }
 ]

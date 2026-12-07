@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#050505">
 <meta name="description" content="Project details, original source, documented features, compatibility and honest release status on AppKart.">
 <meta name="robots" content="index,follow">
-<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./appkart-official-logo.svg" type="image/svg+xml">
 <title>Project details — AppKart</title>
 <style>
 :root{color-scheme:dark;--bg:#11130f;--panel:#191c17;--panel2:#20241d;--line:#34392f;--ink:#f1f2e9;--muted:#a2a89a;--quiet:#737b6d;--lime:#d8ff5c;--amber:#e9c47b;--red:#ff806e;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -41,7 +41,7 @@ main{padding:42px 0 90px}.crumb{color:#888}.crumb a{color:#fff}
 </style></head>
 <body>
 <div class="shell">
-<header class="topbar"><a class="brand" href="./" aria-label="AppKart home"><img class="brand-logo" src="./appkart-official-logo.svg" alt="AppKart from EZflexz official logo"></a><a class="back" href="./#library">← Back to library</a></header>
+<header class="topbar"><a class="brand" href="./" aria-label="AppKart home"><img class="brand-logo" src="./appkart-official-logo.svg" alt="Official EZflexz logo"></a><a class="back" href="./#library">← Back to library</a></header>
 <main id="main" aria-live="polite"><p class="crumb"><a href="./">APPKART</a> / PROJECT DETAILS</p><section class="panel"><p>Loading project record…</p></section></main>
 <footer class="footer"><span>APPKART · CURATED BY SHIVA PUTTI · 2026</span><span>Source claims are based on linked project documentation. Download status is checked separately.</span></footer>
 </div>
@@ -56,7 +56,7 @@ function list(items){return items&&items.length?'<ul>'+items.map(x=>'<li>'+esc(x
 function render(p){
  document.title=p.name+' — AppKart';
  const visibility=p.visibility==='Private'?'Private source':p.visibility==='Unverified'?'Origin unverified':'Public source';
- const logo=p.logo?'<img src="'+esc(p.logo)+'" alt="'+esc(p.name)+' original project mark">':'<span class="monogram">'+esc(initials(p.name))+'</span>';
+ const logo=p.logo?'<img src="'+esc(p.logo)+'" alt="'+esc(p.name)+' original project mark">':'<img src="./appkart-official-logo.svg" alt="AppKart official brand logo">';
  const artifact=p.artifact;
  let download='';
  if(p.platform==='Android'||p.platform==='Android TV'){

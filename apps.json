@@ -62,7 +62,6 @@
     "platform": "Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/YUKRI",
     "logo": "./yukri-original-logo.svg",
     "logoDark": true,
     "summary": "Android-first, permission-based AI workflow coordination foundation for prompt improvement, task context and supported AI-tool handoffs.",
@@ -84,15 +83,7 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version value verified in the reviewed README",
-    "workflowUrl": "https://github.com/puttishiva147/YUKRI/actions/runs/47281889167",
     "lastPushedAt": null,
-    "artifact": {
-      "name": "YUKRI-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 15814829640,
-      "createdAt": "2026-12-04T06:35:41Z",
-      "runUrl": "https://github.com/puttishiva147/YUKRI/actions/runs/47281889167"
-    },
     "screenshots": [],
     "logoSource": "Original repository asset",
     "priority": "major",
@@ -282,7 +273,6 @@
     "platform": "Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/Campus-Flow-",
     "logo": "./campus-flow-original-logo.svg",
     "summary": "Campus-focused digital experience in development, intended to bring student information and everyday campus workflows together.",
     "features": [
@@ -296,23 +286,7 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version or Android compatibility verified in the README",
-    "workflowUrl": "https://github.com/puttishiva147/Campus-Flow-/actions/runs/47388709269",
     "lastPushedAt": null,
-    "artifact": {
-      "name": "Campus-Flow-Public-v1.3.8-preview",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 15869895025,
-      "createdAt": "2026-12-04T17:39:07Z",
-      "runUrl": "https://github.com/puttishiva147/Campus-Flow-/actions/runs/47388709269",
-      "alternates": [
-        {
-          "name": "Campus-Flow-Personal-v1.3.8-preview",
-          "artifactId": 15867469277,
-          "createdAt": "2026-12-04T17:39:05Z",
-          "runUrl": "https://github.com/puttishiva147/Campus-Flow-/actions/runs/47388709269"
-        }
-      ]
-    },
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkType": "debug",
@@ -354,7 +328,6 @@
     "platform": "Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/NIVO",
     "logo": "./nivo-original-logo.svg",
     "summary": "Android storage-review and backup automation project for organising files across connected accounts without treating local phone storage as the permanent archive.",
     "features": [
@@ -370,15 +343,7 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "Not verified from the reviewed source manifest",
-    "workflowUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493",
     "lastPushedAt": "2026-12-07T04:05:04Z",
-    "artifact": {
-      "name": "NIVO-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 16028511270,
-      "createdAt": "2026-12-07T04:05:04Z",
-      "runUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493"
-    },
     "screenshots": [],
     "logoSource": "Original NIVO mark adapted from the source repository",
     "logoDark": false,
@@ -800,7 +765,6 @@
     "platform": "Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/Unbound-",
     "logo": "./unbound-original-logo.svg",
     "summary": "Customizable Android home-screen and system-control experience built with Kotlin and Jetpack Compose.",
     "features": [
@@ -819,15 +783,7 @@
     "versionCode": 1,
     "minAndroid": "Android 7.0 (API 24)+",
     "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/Unbound-/actions/runs/46239822872",
     "lastPushedAt": null,
-    "artifact": {
-      "name": "Unbound-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 15301996878,
-      "createdAt": "2026-11-29T07:57:49Z",
-      "runUrl": "https://github.com/puttishiva147/Unbound-/actions/runs/46239822872"
-    },
     "screenshots": [],
     "logoSource": "Original Android vector mark from the source repository",
     "logoDark": true,
@@ -1120,7 +1076,6 @@
     "platform": "Web app",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/Egle-Eye-",
     "logo": "./egle-eye-original-icon.svg",
     "summary": "Mobile-first virtual shopping web app with a real-time WebGL 3D store experience; installable as a PWA.",
     "features": [
@@ -1139,9 +1094,7 @@
     "versionCode": null,
     "minAndroid": "Modern browser with WebGL; Node.js 20+ for local development",
     "versionSource": "No application version verified in the README",
-    "workflowUrl": "",
     "lastPushedAt": null,
-    "artifact": null,
     "screenshots": [],
     "logoSource": "Original repository asset",
     "priority": "secondary",

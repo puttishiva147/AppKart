@@ -755,6 +755,9 @@
     },
     "screenshots": [],
     "logoSource": "Original NIVO mark adapted from the source repository",
-    "logoDark": false
+    "logoDark": false,
+    "apkUrl": "https://github.com/puttishiva147/NIVO/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug",
+    "apkAccess": "Private repository — GitHub sign-in and authorised access required"
   }
 ]

@@ -54,7 +54,8 @@
     "publicRepository": null,
     "screenshots": [],
     "lastUpdated": null,
-    "logoSource": "Original EZflexz logo from the official project repository"
+    "logoSource": "Original EZflexz logo from the official project repository",
+    "logoWordmark": "https://raw.githubusercontent.com/puttishiva147/EZflexz-/main/assets/ezflexz-logo.webp"
   },
   {
     "slug": "yukri",
@@ -63,7 +64,7 @@
     "platform": "Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
-    "logo": "./yukri-original-logo.svg",
+    "logo": "./yukri-mark.svg",
     "logoDark": true,
     "summary": "Android-first, permission-based AI workflow coordination foundation for prompt improvement, task context and supported AI-tool handoffs.",
     "features": [
@@ -121,7 +122,8 @@
     },
     "officialWebsite": null,
     "publicRepository": null,
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoWordmark": "./yukri-original-logo.svg"
   },
   {
     "slug": "veil",
@@ -320,7 +322,8 @@
     },
     "officialWebsite": null,
     "publicRepository": null,
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoWordmark": "./campus-flow-official-wordmark.svg"
   },
   {
     "slug": "nivo",

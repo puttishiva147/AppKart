@@ -1,44 +1,35 @@
 # AppKart
 
-AppKart is an independent software library for projects by Shiva Putti. It is a static catalogue: every listed application keeps its own source repository, product identity, platform and release process.
+AppKart is an application discovery and distribution catalogue for software published by **SHIVA TECHNOLOGIES GROUP (STG)**. It is not a corporate homepage.
 
-## Site structure
+Live: https://appkart-bay.vercel.app/
 
-- `index.html` — responsive project library, live search, combined category/platform/build filters and sorting.
-- `apps.json` — curated project records. Capabilities and limitations are limited to the linked project documentation.
-- `app.html?app=<slug>` — shared, direct-load project detail page for each catalogue entry.
-- `*.svg`, `*.webp` — original project artwork copied from verified source repositories where available. Missing or corrupt marks are not replaced with invented official logos.
-- `sitemap.xml` — homepage and project detail URLs.
-- No application backend, authentication service, database or JavaScript package build is required.
+## Architecture
+- Static HTML, CSS and vanilla JavaScript
+- Central catalogue: `apps.json`
+- Homepage: `index.html`
+- Shared detail route: `app.html?app=<slug>`
+- Original logo assets are retained in the repository
+- Vercel deploys from `main`
 
-## Release and download policy
+## Catalogue and download links
+Edit product records only in `apps.json`. Homepage, category filters, search, cards and detail pages all read the same registry.
 
-- A repository link is not an APK download.
-- A GitHub Actions workflow page is build history, not a direct APK download.
-- Temporary workflow artifacts are labelled as ZIP archives containing debug APKs. They may require GitHub access and expire; they are not signed production releases.
-- A public signed release APK is shown only when a real GitHub Release asset is verified.
-- Source archives are never labelled as installable applications.
-- Private repositories remain access-controlled.
-- Entries without a verified origin or description are explicitly marked. AppKart does not invent project metadata, capabilities, logos or download links.
+Each record includes a `downloadConfig` object. To enable a public download, set a validated public HTTPS URL and `status: "ready"`. Do not publish private Drive URLs or temporary workflow artifact ZIPs as direct APK links. Web apps use their verified `website` destination.
 
-## Deployment
+## Product identity
+- YUKRI is the current name for VEXORA.
+- PUNCHX is the unified AssistX + Punchoo product; those names are aliases, not separate listings.
+- Freedom Glass includes the My Glass alias.
+- Unbound Launcher includes the Unbound alias.
+- NexroTV includes the Nexro TV alias.
+- VEIL Web/Admin and ChatGPT Skin Overlay are excluded.
 
-The static site is deployed on the existing Vercel project at https://appkart-bay.vercel.app/. A push to `main` triggers the connected deployment. No npm build step is required.
+## Local preview
+Serve the repository root with a static HTTP server. The catalogue is fetched from `apps.json`, so do not open the HTML file directly using a `file://` URL.
 
-GitHub Pages workflow: `.github/workflows/pages.yml`. If GitHub Pages is used, enable **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+## Publisher
+SHIVA TECHNOLOGIES GROUP (STG) · Founder: Putti Shiva Mallaya
 
-## Project separation
-
-This repository contains only the AppKart catalogue website. It does not build or modify the listed applications. EZflexz is intentionally excluded.
-
-## Creator and project identity
-
-AppKart is an independent project catalogue curated by **Putti Shiva Mallaya**, also known professionally as **Shiva Putti** and **Shiva Mallaya**.
-
-- Official portfolio: https://shiva-personal-portfolio.vercel.app/
-- Complete project directory: https://the-index-public.vercel.app/
-- AppKart website: https://appkart-bay.vercel.app/
-
-The names **Putti Shiva**, **Shiva Putti Mallaya**, and **P. Shiva Mallaya** are additional name forms associated with the same creator. These references identify one person; they do not represent separate authors or organisations.
-
-AppKart lists independent software projects and links to their respective sources. Listing a project does not imply that every project is owned by this repository or shares the same release process.
+## Design credit
+The design direction applies [Unslop by Damir Sokolovsky](https://github.com/heydamir/unslop), CC BY 4.0.

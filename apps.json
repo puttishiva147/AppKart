@@ -39,7 +39,8 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkType": "debug",
-    "apkAccess": false
+    "apkAccess": false,
+    "apkUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/releases/download/appkart-latest/app-debug.apk"
   },
   {
     "slug": "unbound",
@@ -232,7 +233,9 @@
     "screenshots": [],
     "logoSource": null,
     "apkType": "debug",
-    "apkInstallNote": "Freedom Glass is built as an Android Runtime Resource Overlay (RRO). Downloading the APK does not guarantee it can be installed as a normal user app; a compatible system overlay installation method may be required."
+    "apkInstallNote": "Freedom Glass is built as an Android Runtime Resource Overlay (RRO). Downloading the APK does not guarantee it can be installed as a normal user app; a compatible system overlay installation method may be required.",
+    "apkUrl": "https://github.com/puttishiva147/My-glass-/releases/download/appkart-latest/app-debug.apk",
+    "apkAccess": false
   },
   {
     "slug": "campus-flow",
@@ -276,10 +279,10 @@
     "logoSource": "Original repository asset",
     "apkUrl": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-public-debug.apk",
     "apkType": "debug",
-    "apkAccess": "Private repository — GitHub sign-in and authorised access required",
+    "apkAccess": false,
     "apkAlternates": [
       {
-        "name": "Personal build",
+        "name": "Personal",
         "url": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-personal-debug.apk"
       }
     ]
@@ -509,7 +512,9 @@
     },
     "screenshots": [],
     "logoSource": "Original repository asset",
-    "apkType": "debug"
+    "apkType": "debug",
+    "apkUrl": "https://github.com/puttishiva147/SEA-FLOW-/releases/download/appkart-latest/app-debug.apk",
+    "apkAccess": false
   },
   {
     "slug": "ntt",
@@ -547,7 +552,9 @@
     },
     "screenshots": [],
     "logoSource": "Original repository asset",
-    "apkType": "debug"
+    "apkType": "debug",
+    "apkUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/releases/download/appkart-latest/app-debug.apk",
+    "apkAccess": false
   },
   {
     "slug": "flexo-ai",

@@ -188,7 +188,9 @@
     },
     "screenshots": [],
     "logoSource": "Original Android vector artwork, converted for web",
-    "logoDark": true
+    "logoDark": true,
+    "apkUrl": "https://github.com/puttishiva147/Nexro-ultra-/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "freedom-glass",
@@ -225,7 +227,9 @@
       "runUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667"
     },
     "screenshots": [],
-    "logoSource": null
+    "logoSource": null,
+    "apkUrl": "https://github.com/puttishiva147/My-glass-/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "campus-flow",
@@ -266,7 +270,16 @@
       ]
     },
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original repository asset",
+    "apkUrl": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-public-debug.apk",
+    "apkType": "debug",
+    "apkAccess": "Private repository — GitHub sign-in required",
+    "apkAlternates": [
+      {
+        "name": "Personal build",
+        "url": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-personal-debug.apk"
+      }
+    ]
   },
   {
     "slug": "assistx",
@@ -299,7 +312,9 @@
       "runUrl": "https://github.com/puttishiva147/Flux-assist-/actions/runs/47793267735"
     },
     "screenshots": [],
-    "logoSource": "Original Android vector artwork, converted for web"
+    "logoSource": "Original Android vector artwork, converted for web",
+    "apkUrl": "https://github.com/puttishiva147/Flux-assist-/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "votomark",
@@ -368,7 +383,9 @@
       "runUrl": "https://github.com/puttishiva147/Punchoo/actions/runs/47793273429"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original repository asset",
+    "apkUrl": "https://github.com/puttishiva147/Punchoo/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "shanti-jeewan",
@@ -404,7 +421,9 @@
       "runUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/47281882099"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original repository asset",
+    "apkUrl": "https://github.com/puttishiva147/Shanti-Jeewan/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "chatgpt-skin-overlay",
@@ -441,7 +460,9 @@
       "runUrl": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay/actions/runs/47281985766"
     },
     "screenshots": [],
-    "logoSource": null
+    "logoSource": null,
+    "apkUrl": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "seaflow",
@@ -557,7 +578,9 @@
       "runUrl": "https://github.com/puttishiva147/Flexo-Ai/actions/runs/41322797861"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original repository asset",
+    "apkUrl": "https://github.com/puttishiva147/Flexo-Ai/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "nexro-tv",
@@ -595,7 +618,9 @@
       "runUrl": "https://github.com/puttishiva147/NexroTV-/actions/runs/46240372627"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset"
+    "logoSource": "Original repository asset",
+    "apkUrl": "https://github.com/puttishiva147/NexroTV-/releases/download/appkart-latest/app-debug.apk",
+    "apkType": "debug"
   },
   {
     "slug": "clipforge",

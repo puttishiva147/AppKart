@@ -1013,7 +1013,8 @@
     "priority": "secondary",
     "id": "nexrotv",
     "aliases": [
-      "Nexro TV"
+      "Nexro TV",
+      "nexro-tv"
     ],
     "categories": [
       "Entertainment",
@@ -1146,7 +1147,8 @@
     "priority": "secondary",
     "id": "eagle-eye",
     "aliases": [
-      "Egle Eye"
+      "Egle Eye",
+      "egle-eye"
     ],
     "categories": [
       "Entertainment",

@@ -40,7 +40,7 @@
     "logoSource": "Original repository asset",
     "apkUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/releases/download/appkart-latest/app-debug.apk",
     "apkType": "debug",
-    "apkAccess": true
+    "apkAccess": false
   },
   {
     "slug": "unbound",

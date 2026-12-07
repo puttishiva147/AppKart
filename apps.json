@@ -2,16 +2,16 @@
   {
     "slug": "ezflexz",
     "name": "EZflexz",
-    "category": "AI creation studio",
+    "category": "AI & Intelligence",
     "platform": "Web app + Android",
-    "developer": "Shiva Putti",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "",
     "website": "https://ezflexz.netlify.app/",
-    "summary": "Flagship AI creation studio and services brand. The supplied Android package is an EZflexz Admin build; its public download is not yet hosted.",
+    "summary": "AI creation studio and services brand for video and creative production.",
     "features": [
       "AI video creation services",
-      "EZflexz brand and product ecosystem"
+      "EZflexz product ecosystem"
     ],
     "limitations": [
       "The attached APK is identified as EZflexz(Admin); it is not a verified public consumer release.",
@@ -21,14 +21,46 @@
     "versionCode": null,
     "versionSource": "Not verified",
     "apkType": "debug",
-    "priority": "major"
+    "priority": "major",
+    "id": "ezflexz",
+    "aliases": [],
+    "categories": [
+      "AI & Intelligence",
+      "Productivity",
+      "Web Applications"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "logo": null,
+    "releaseStatus": "Available",
+    "keywords": [
+      "AI video",
+      "creative studio",
+      "video generation"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "ezflexz",
+      "appName": "EZflexz",
+      "platform": "Web app + Android",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": "https://ezflexz.netlify.app/",
+    "publicRepository": null,
+    "screenshots": [],
+    "lastUpdated": null
   },
   {
     "slug": "yukri",
     "name": "YUKRI",
-    "category": "AI & productivity",
+    "category": "AI & Intelligence",
     "platform": "Android",
-    "developer": "Shiva Putti",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
     "repo": "https://github.com/puttishiva147/YUKRI",
     "logo": "./yukri-original-logo.svg",
@@ -63,14 +95,48 @@
     },
     "screenshots": [],
     "logoSource": "Original repository asset",
-    "priority": "major"
+    "priority": "major",
+    "id": "yukri",
+    "aliases": [
+      "VEXORA"
+    ],
+    "categories": [
+      "AI & Intelligence",
+      "Productivity",
+      "Developer Tools",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "AI controller",
+      "workflow",
+      "prompt",
+      "automation"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "yukri",
+      "appName": "YUKRI",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "lastUpdated": null
   },
   {
     "slug": "veil",
     "name": "VEIL",
-    "category": "Privacy & security",
+    "category": "Security & Privacy",
     "platform": "Android",
-    "developer": "Shiva Putti",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Veil-Privacy-Focused-",
     "logo": "./veil-official-logo.svg",
@@ -105,14 +171,43 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkType": "debug",
-    "priority": "major"
+    "priority": "major",
+    "id": "veil",
+    "categories": [
+      "Security & Privacy",
+      "Utilities",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "Download link pending",
+    "keywords": [
+      "notification privacy",
+      "security",
+      "Android"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "veil",
+      "appName": "VEIL",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": "4.5.6",
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": "https://puttishiva147.github.io/Veil-Privacy-Focused-/",
+    "publicRepository": "https://github.com/puttishiva147/Veil-Privacy-Focused-",
+    "lastUpdated": "2026-11-29T06:36:37Z"
   },
   {
     "slug": "flexo-ai",
     "name": "Flexo AI",
-    "category": "AI & knowledge",
-    "platform": "Android",
-    "developer": "Shiva Putti",
+    "category": "AI & Intelligence",
+    "platform": "Web app",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Flexo-Ai",
     "logo": "./flexo-ai-original-logo.svg",
@@ -147,14 +242,45 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkType": "debug",
-    "priority": "major"
+    "priority": "major",
+    "id": "flexo-ai",
+    "categories": [
+      "AI & Intelligence",
+      "Productivity",
+      "Web Applications"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "website": "https://flexoai.vercel.app/",
+    "releaseStatus": "Available",
+    "keywords": [
+      "AI chat",
+      "knowledge",
+      "assistant",
+      "web app"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "flexo-ai",
+      "appName": "Flexo AI",
+      "platform": "Web app",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": "https://flexoai.vercel.app/",
+    "publicRepository": "https://github.com/puttishiva147/Flexo-Ai",
+    "lastUpdated": "2026-11-15T04:58:06Z"
   },
   {
     "slug": "campus-flow",
     "name": "Campus Flow",
     "category": "Education",
     "platform": "Android",
-    "developer": "Shiva Putti",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
     "repo": "https://github.com/puttishiva147/Campus-Flow-",
     "logo": "./campus-flow-original-logo.svg",
@@ -190,88 +316,112 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkType": "debug",
-    "priority": "major"
+    "priority": "major",
+    "id": "campus-flow",
+    "categories": [
+      "Education",
+      "Productivity",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "campus",
+      "student",
+      "college"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "campus-flow",
+      "appName": "Campus Flow",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "lastUpdated": null
   },
   {
-    "slug": "votomark",
-    "name": "Votomark",
-    "category": "AI protocol & tooling",
-    "platform": "Package",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/Votomark-",
-    "logo": null,
-    "summary": "Protected AI continuity package that distributes encrypted VKMX components separately from licensed access credentials.",
-    "features": [
-      "Independently encrypted source files using AES-256-GCM",
-      "Per-file random salt and nonce",
-      "PBKDF2-HMAC-SHA256 key derivation with 600,000 iterations",
-      "Integrity verification after decryption",
-      "Unlock tool prompts for the master password without storing it"
-    ],
-    "limitations": [
-      "Not an Android application or APK.",
-      "A valid license/access key is required for protected components.",
-      "The master password must not be distributed with the package."
-    ],
-    "version": "1.0.0",
-    "versionCode": null,
-    "minAndroid": "Python 3 package/tooling; not an Android requirement",
-    "versionSource": "README heading",
-    "releaseUrl": "https://github.com/puttishiva147/Votomark-/releases",
-    "workflowUrl": "",
-    "lastPushedAt": "2026-11-15T04:57:30Z",
-    "artifact": null,
-    "screenshots": [],
-    "logoSource": null,
-    "priority": "major"
-  },
-  {
-    "slug": "ntt",
-    "name": "NTT — Not That Type",
-    "category": "Accessibility",
+    "slug": "nivo",
+    "name": "NIVO",
+    "category": "Productivity",
     "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/NTT-Not-That-Type",
-    "logo": "./ntt-original-logo.svg",
-    "summary": "Android screen-understanding and accessibility assistant designed to read on-screen text and numbers, interpret regional number/price formats and provide quick speech and floating controls.",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "visibility": "Private",
+    "repo": "https://github.com/puttishiva147/NIVO",
+    "logo": "./nivo-original-logo.svg",
+    "summary": "Android storage-review and backup automation project for organising files across connected accounts without treating local phone storage as the permanent archive.",
     "features": [
-      "Accessibility-service screen-reading workflow",
-      "Floating assistant via foreground service",
-      "Quick Settings tile for microphone/speech entry",
-      "Speech and number-reading helpers"
+      "Latest GitHub Actions debug APK artifact is available",
+      "Repository source is private"
     ],
     "limitations": [
-      "Requires explicit Accessibility and overlay permissions for related features.",
-      "Behaviour depends on Android permissions and the device.",
-      "The README describes declared services and intended capabilities; it does not claim every feature is independently tested."
+      "This is a debug build, not a verified signed production release.",
+      "The build has not been installation-tested on every Android device.",
+      "Private repository artifacts require authorised GitHub access."
     ],
-    "version": "2.1.3",
-    "versionCode": 7,
-    "minAndroid": "Android 7.0 (API 24)+",
-    "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/47281956873",
-    "lastPushedAt": "2026-11-15T04:57:55Z",
+    "version": null,
+    "versionCode": null,
+    "minAndroid": null,
+    "versionSource": "Not verified from the reviewed source manifest",
+    "workflowUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493",
+    "lastPushedAt": "2026-12-07T04:05:04Z",
     "artifact": {
-      "name": "NTT — Not That Type-debug-apk",
+      "name": "NIVO-debug-apk",
       "kind": "debug APK artifact ZIP",
-      "artifactId": 15815957883,
-      "createdAt": "2026-12-04T06:35:54Z",
-      "runUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/47281956873"
+      "artifactId": 16028511270,
+      "createdAt": "2026-12-07T04:05:04Z",
+      "runUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original NIVO mark adapted from the source repository",
+    "logoDark": false,
     "apkType": "debug",
-    "priority": "major"
+    "priority": "major",
+    "id": "nivo",
+    "categories": [
+      "Productivity",
+      "Utilities",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "storage",
+      "backup",
+      "files",
+      "automation"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "nivo",
+      "appName": "NIVO",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "lastUpdated": "2026-12-07T04:05:04Z"
   },
   {
     "slug": "punchx",
     "name": "PUNCHX",
-    "category": "Utilities & assistant",
+    "category": "Productivity",
     "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Private",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "visibility": "In development",
     "repo": "",
     "logo": null,
     "summary": "Unified Android product combining AssistX and Punchoo into one PUNCHX application.",
@@ -284,14 +434,50 @@
     "version": null,
     "versionCode": null,
     "versionSource": "Not verified",
-    "priority": "major"
+    "priority": "major",
+    "id": "punchx",
+    "aliases": [
+      "AssistX",
+      "Punchoo",
+      "PullNotify"
+    ],
+    "categories": [
+      "Productivity",
+      "Utilities",
+      "Communication",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "Coming Soon",
+    "keywords": [
+      "assistant",
+      "notifications",
+      "quick actions"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "punchx",
+      "appName": "PUNCHX",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "coming-soon"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "screenshots": [],
+    "lastUpdated": null
   },
   {
-    "slug": "seaflow",
-    "name": "SEAFLOW",
-    "category": "Device control",
+    "slug": "sea-flow",
+    "name": "SEA FLOW",
+    "category": "Utilities",
     "platform": "Android",
-    "developer": "Shiva Putti",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/SEA-FLOW-",
     "logo": "./seaflow-original-logo.svg",
@@ -325,18 +511,48 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkType": "debug",
-    "priority": "major"
+    "priority": "major",
+    "id": "sea-flow",
+    "aliases": [
+      "SEAFLOW"
+    ],
+    "categories": [
+      "Utilities",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "Android TV remote",
+      "device control"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "sea-flow",
+      "appName": "SEA FLOW",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": "https://github.com/puttishiva147/SEA-FLOW-",
+    "lastUpdated": "2026-11-24T17:27:39Z"
   },
   {
     "slug": "vyom",
     "name": "VYOM",
-    "category": "Independent product",
-    "platform": "To be verified",
-    "developer": "Shiva Putti",
+    "category": "Experimental Projects",
+    "platform": "Not verified",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Unverified",
     "repo": "",
     "logo": null,
-    "summary": "Major standalone product in the creator's product portfolio.",
+    "summary": "Major standalone product. Public product details are not yet verified.",
     "features": [],
     "limitations": [
       "Public source, platform, feature details and release asset are not yet verified."
@@ -344,52 +560,245 @@
     "version": null,
     "versionCode": null,
     "versionSource": "Not verified",
-    "priority": "major"
+    "priority": "major",
+    "id": "vyom",
+    "categories": [
+      "Experimental Projects"
+    ],
+    "platforms": [],
+    "releaseStatus": "Coming Soon",
+    "keywords": [
+      "standalone product"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "vyom",
+      "appName": "VYOM",
+      "platform": "Not verified",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "coming-soon"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "screenshots": [],
+    "lastUpdated": null
   },
   {
-    "slug": "nivo",
-    "name": "NIVO",
-    "category": "Storage & backup",
+    "slug": "ntt",
+    "name": "NTT",
+    "category": "Utilities",
     "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/NIVO",
-    "logo": "./nivo-original-logo.svg",
-    "summary": "Android storage-review and backup automation project for organising files across connected accounts without treating local phone storage as the permanent archive.",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "visibility": "Public",
+    "repo": "https://github.com/puttishiva147/NTT-Not-That-Type",
+    "logo": "./ntt-original-logo.svg",
+    "summary": "Android screen-understanding and accessibility assistant designed to read on-screen text and numbers, interpret regional number/price formats and provide quick speech and floating controls.",
     "features": [
-      "Latest GitHub Actions debug APK artifact is available",
-      "Repository source is private"
+      "Accessibility-service screen-reading workflow",
+      "Floating assistant via foreground service",
+      "Quick Settings tile for microphone/speech entry",
+      "Speech and number-reading helpers"
     ],
     "limitations": [
-      "This is a debug build, not a verified signed production release.",
-      "The build has not been installation-tested on every Android device.",
-      "Private repository artifacts require authorised GitHub access."
+      "Requires explicit Accessibility and overlay permissions for related features.",
+      "Behaviour depends on Android permissions and the device.",
+      "The README describes declared services and intended capabilities; it does not claim every feature is independently tested."
+    ],
+    "version": "2.1.3",
+    "versionCode": 7,
+    "minAndroid": "Android 7.0 (API 24)+",
+    "versionSource": "Repository README",
+    "workflowUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/47281956873",
+    "lastPushedAt": "2026-11-15T04:57:55Z",
+    "artifact": {
+      "name": "NTT — Not That Type-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15815957883,
+      "createdAt": "2026-12-04T06:35:54Z",
+      "runUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/47281956873"
+    },
+    "screenshots": [],
+    "logoSource": "Original repository asset",
+    "apkType": "debug",
+    "priority": "major",
+    "id": "ntt",
+    "aliases": [
+      "NTT — Not That Type"
+    ],
+    "categories": [
+      "Utilities",
+      "Accessibility",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "accessibility",
+      "screen reader",
+      "speech",
+      "number reader"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "ntt",
+      "appName": "NTT",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": "2.1.3",
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": "https://github.com/puttishiva147/NTT-Not-That-Type",
+    "lastUpdated": "2026-11-15T04:57:55Z"
+  },
+  {
+    "slug": "votomark",
+    "name": "Votomark",
+    "category": "Security & Privacy",
+    "platform": "Package",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "visibility": "Public",
+    "repo": "https://github.com/puttishiva147/Votomark-",
+    "logo": null,
+    "summary": "Protected AI continuity package that distributes encrypted VKMX components separately from licensed access credentials.",
+    "features": [
+      "Independently encrypted source files using AES-256-GCM",
+      "Per-file random salt and nonce",
+      "PBKDF2-HMAC-SHA256 key derivation with 600,000 iterations",
+      "Integrity verification after decryption",
+      "Unlock tool prompts for the master password without storing it"
+    ],
+    "limitations": [
+      "Not an Android application or APK.",
+      "A valid license/access key is required for protected components.",
+      "The master password must not be distributed with the package."
+    ],
+    "version": "1.0.0",
+    "versionCode": null,
+    "minAndroid": "Python 3 package/tooling; not an Android requirement",
+    "versionSource": "README heading",
+    "releaseUrl": "https://github.com/puttishiva147/Votomark-/releases",
+    "workflowUrl": "",
+    "lastPushedAt": "2026-11-15T04:57:30Z",
+    "artifact": null,
+    "screenshots": [],
+    "logoSource": null,
+    "priority": "secondary",
+    "id": "votomark",
+    "categories": [
+      "Security & Privacy",
+      "Developer Tools",
+      "AI & Intelligence"
+    ],
+    "platforms": [
+      "Package"
+    ],
+    "releaseStatus": "Download link pending",
+    "keywords": [
+      "encryption",
+      "AI continuity",
+      "VKMX"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "votomark",
+      "appName": "Votomark",
+      "platform": "Package",
+      "fileType": "Web",
+      "version": "1.0.0",
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": "https://github.com/puttishiva147/Votomark-",
+    "lastUpdated": "2026-11-15T04:57:30Z"
+  },
+  {
+    "slug": "freedom-glass",
+    "name": "Freedom Glass",
+    "category": "Personalization",
+    "platform": "Android",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "visibility": "Public",
+    "repo": "https://github.com/puttishiva147/My-glass-",
+    "logo": null,
+    "summary": "No-root Android Runtime Resource Overlay test package targeting selected Realme / OPPO System UI resources.",
+    "features": [
+      "Attempts to override exposed System UI colours",
+      "Glass-like dark surfaces and notification-shade styling",
+      "Quick Settings tile tints and dividers",
+      "Resource-only overlay; does not replace system partitions"
+    ],
+    "limitations": [
+      "Targets OEM-specific System UI resources and is not a guaranteed compatibility claim.",
+      "Only resources explicitly exposed to overlays can be changed.",
+      "The repository describes this as a device-test build; disable or uninstall if the overlay is rejected."
     ],
     "version": null,
     "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "Not verified from the reviewed source manifest",
-    "workflowUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493",
-    "lastPushedAt": "2026-12-07T04:05:04Z",
+    "minAndroid": "Repository target: Realme UI 7 / Android 16 test build",
+    "versionSource": "Repository README",
+    "workflowUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667",
+    "lastPushedAt": "2026-11-15T04:57:41Z",
     "artifact": {
-      "name": "NIVO-debug-apk",
+      "name": "Freedom Glass-debug-apk",
       "kind": "debug APK artifact ZIP",
-      "artifactId": 16028511270,
-      "createdAt": "2026-12-07T04:05:04Z",
-      "runUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493"
+      "artifactId": 15815537726,
+      "createdAt": "2026-12-04T06:31:06Z",
+      "runUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667"
     },
     "screenshots": [],
-    "logoSource": "Original NIVO mark adapted from the source repository",
-    "logoDark": false,
+    "logoSource": null,
     "apkType": "debug",
-    "priority": "major"
+    "apkInstallNote": "Freedom Glass is built as an Android Runtime Resource Overlay (RRO). Downloading the APK does not guarantee it can be installed as a normal user app; a compatible system overlay installation method may be required.",
+    "priority": "secondary",
+    "id": "freedom-glass",
+    "aliases": [
+      "My Glass"
+    ],
+    "categories": [
+      "Personalization",
+      "Utilities",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "system UI",
+      "overlay",
+      "Android customization"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "freedom-glass",
+      "appName": "Freedom Glass",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": "https://github.com/puttishiva147/My-glass-",
+    "lastUpdated": "2026-11-15T04:57:41Z"
   },
   {
-    "slug": "unbound",
-    "name": "Unbound",
-    "category": "Android experience",
+    "slug": "unbound-launcher",
+    "name": "Unbound Launcher",
+    "category": "Personalization",
     "platform": "Android",
-    "developer": "Shiva Putti",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
     "repo": "https://github.com/puttishiva147/Unbound-",
     "logo": "./unbound-original-logo.svg",
@@ -422,47 +831,84 @@
     "screenshots": [],
     "logoSource": "Original Android vector mark from the source repository",
     "logoDark": true,
-    "priority": "secondary"
+    "priority": "secondary",
+    "id": "unbound-launcher",
+    "aliases": [
+      "Unbound"
+    ],
+    "categories": [
+      "Personalization",
+      "Utilities",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "launcher",
+      "home screen",
+      "Android"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "unbound-launcher",
+      "appName": "Unbound Launcher",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": "1.0",
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "lastUpdated": null
   },
   {
-    "slug": "egle-eye",
-    "name": "Egle Eye",
-    "category": "Shopping & 3D",
-    "platform": "Web app",
-    "developer": "Shiva Putti",
-    "visibility": "Private",
-    "repo": "https://github.com/puttishiva147/Egle-Eye-",
-    "logo": "./egle-eye-original-icon.svg",
-    "summary": "Mobile-first virtual shopping web app with a real-time WebGL 3D store experience; installable as a PWA.",
-    "features": [
-      "First-person Three.js shopping aisle",
-      "Six sample departments: Grocery, Fashion, Electronics, Shoes, Beauty and Furniture",
-      "Interactive 3D product inspection",
-      "Search and teleport to product departments",
-      "Persistent local trolley, quantities and demo order history"
+    "id": "flexo-os",
+    "name": "FLEXO OS",
+    "slug": "flexo-os",
+    "priority": "secondary",
+    "summary": "FLEXO OS project. Public technical details and release information have not yet been verified.",
+    "category": "Experimental Projects",
+    "categories": [
+      "Experimental Projects",
+      "Personalization"
     ],
-    "limitations": [
-      "Catalogue, trolley and demo orders are stored locally in the browser.",
-      "Checkout does not collect money and is not connected to live inventory, retailers or courier fulfilment.",
-      "WebGL support is required for the 3D store."
+    "platform": "Not verified",
+    "platforms": [],
+    "visibility": "Unverified",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "logo": null,
+    "features": [],
+    "releaseStatus": "Coming Soon",
+    "keywords": [
+      "operating system",
+      "FLEXO"
     ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": "Modern browser with WebGL; Node.js 20+ for local development",
-    "versionSource": "No application version verified in the README",
-    "workflowUrl": "",
-    "lastPushedAt": null,
-    "artifact": null,
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "flexo-os",
+      "appName": "FLEXO OS",
+      "platform": "Not verified",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "coming-soon"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
     "screenshots": [],
-    "logoSource": "Original repository asset",
-    "priority": "secondary"
+    "lastUpdated": null
   },
   {
     "slug": "nexro-ultra",
     "name": "Nexro Ultra",
-    "category": "Privacy & security",
+    "category": "Security & Privacy",
     "platform": "Android",
-    "developer": "Shiva Putti",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Nexro-ultra-",
     "logo": "./nexro-ultra-original-logo.svg",
@@ -496,204 +942,42 @@
     "logoSource": "Original Android vector artwork, converted for web",
     "logoDark": true,
     "apkType": "debug",
-    "priority": "secondary"
-  },
-  {
-    "slug": "freedom-glass",
-    "name": "Freedom Glass",
-    "category": "System UI",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/My-glass-",
-    "logo": null,
-    "summary": "No-root Android Runtime Resource Overlay test package targeting selected Realme / OPPO System UI resources.",
-    "features": [
-      "Attempts to override exposed System UI colours",
-      "Glass-like dark surfaces and notification-shade styling",
-      "Quick Settings tile tints and dividers",
-      "Resource-only overlay; does not replace system partitions"
+    "priority": "secondary",
+    "id": "nexro-ultra",
+    "categories": [
+      "Security & Privacy",
+      "Utilities",
+      "Android Applications"
     ],
-    "limitations": [
-      "Targets OEM-specific System UI resources and is not a guaranteed compatibility claim.",
-      "Only resources explicitly exposed to overlays can be changed.",
-      "The repository describes this as a device-test build; disable or uninstall if the overlay is rejected."
+    "platforms": [
+      "Android"
     ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": "Repository target: Realme UI 7 / Android 16 test build",
-    "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667",
-    "lastPushedAt": "2026-11-15T04:57:41Z",
-    "artifact": {
-      "name": "Freedom Glass-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 15815537726,
-      "createdAt": "2026-12-04T06:31:06Z",
-      "runUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667"
+    "releaseStatus": "In development",
+    "keywords": [
+      "notification privacy",
+      "Android"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "nexro-ultra",
+      "appName": "Nexro Ultra",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": "0.2.0",
+      "url": null,
+      "status": "pending"
     },
-    "screenshots": [],
-    "logoSource": null,
-    "apkType": "debug",
-    "apkInstallNote": "Freedom Glass is built as an Android Runtime Resource Overlay (RRO). Downloading the APK does not guarantee it can be installed as a normal user app; a compatible system overlay installation method may be required.",
-    "priority": "secondary"
+    "officialWebsite": null,
+    "publicRepository": "https://github.com/puttishiva147/Nexro-ultra-",
+    "lastUpdated": "2026-11-15T04:57:53Z"
   },
   {
-    "slug": "assistx",
-    "name": "AssistX",
-    "category": "Utilities & assistant",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/Flux-assist-",
-    "logo": "./assistx-original-logo.svg",
-    "summary": "Native Android floating-assistant and quick-action utility built with Kotlin and Jetpack Compose.",
-    "features": [
-      "Android assistant interface and floating-control direction documented in the project README."
-    ],
-    "limitations": [
-      "The reviewed documentation does not establish a verified public APK or production release.",
-      "Overlay and background behaviour depends on Android permissions and OEM battery policies."
-    ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No version verified in the reviewed README",
-    "workflowUrl": "https://github.com/puttishiva147/Flux-assist-/actions/runs/47793267735",
-    "lastPushedAt": "2026-11-15T04:57:19Z",
-    "artifact": {
-      "name": "AssistX-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 16047478878,
-      "createdAt": "2026-12-07T09:47:17Z",
-      "runUrl": "https://github.com/puttishiva147/Flux-assist-/actions/runs/47793267735"
-    },
-    "screenshots": [],
-    "logoSource": "Original Android vector artwork, converted for web",
-    "apkType": "debug",
-    "priority": "secondary"
-  },
-  {
-    "slug": "pullnotify",
-    "name": "PullNotify",
-    "category": "Notifications",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/Punchoo",
-    "logo": "./pullnotify-original-logo.svg",
-    "summary": "Native Android notification-animation prototype that displays a separate overlay cue for selected app notifications.",
-    "features": [
-      "Separate overlay cue triggered by notifications",
-      "User selects apps to monitor",
-      "Local notification handling; message content is not stored or transmitted"
-    ],
-    "limitations": [
-      "Android owns the system notification banner; PullNotify cannot move or replace that banner.",
-      "Requires notification access and display-over-other-apps permission.",
-      "The available build is debug-signed, not a production release."
-    ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No version verified in README",
-    "workflowUrl": "https://github.com/puttishiva147/Punchoo/actions/runs/47793273429",
-    "lastPushedAt": "2026-11-15T04:57:47Z",
-    "artifact": {
-      "name": "PullNotify-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 16047169635,
-      "createdAt": "2026-12-07T09:46:51Z",
-      "runUrl": "https://github.com/puttishiva147/Punchoo/actions/runs/47793273429"
-    },
-    "screenshots": [],
-    "logoSource": "Original repository asset",
-    "apkType": "debug",
-    "priority": "secondary"
-  },
-  {
-    "slug": "shanti-jeewan",
-    "name": "Shanti Jeewan",
-    "category": "Automation",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/Shanti-Jeewan",
-    "logo": "./shanti-jeewan-original-logo.svg",
-    "summary": "Personal Android automation that switches the phone to Silent around a saved home area, speaks a reminder and restores the previous ringer mode on exit.",
-    "features": [
-      "Home geofence with configurable radius",
-      "Spoken reminder at a selected interval",
-      "Restore previous ringer mode when leaving the saved area"
-    ],
-    "limitations": [
-      "Requires location and Do Not Disturb / notification-policy access.",
-      "Geofence delivery can be delayed by Android, GPS, network and battery optimisation.",
-      "WorkManager intervals are approximate; test on the target device before relying on it."
-    ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No version verified in README",
-    "workflowUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/47281882099",
-    "lastPushedAt": "2026-11-15T04:58:14Z",
-    "artifact": {
-      "name": "Shanti Jeewan-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 15816073118,
-      "createdAt": "2026-12-04T06:31:28Z",
-      "runUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/47281882099"
-    },
-    "screenshots": [],
-    "logoSource": "Original repository asset",
-    "apkType": "debug",
-    "priority": "secondary"
-  },
-  {
-    "slug": "chatgpt-skin-overlay",
-    "name": "ChatGPT Skin Overlay",
-    "category": "Communication UI",
-    "platform": "Android",
-    "developer": "Shiva Putti",
-    "visibility": "Public",
-    "repo": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay",
-    "logo": null,
-    "summary": "Unofficial offline Android UI prototype with a ChatGPT-inspired dark chat layout and local mock conversations.",
-    "features": [
-      "Kotlin and Jetpack Compose chat-style screen",
-      "Composer and new-chat action",
-      "Demo messages persisted locally"
-    ],
-    "limitations": [
-      "Not an official OpenAI app and not affiliated with OpenAI.",
-      "Does not connect to ChatGPT or WhatsApp.",
-      "Cannot send or receive WhatsApp messages, read WhatsApp or display over WhatsApp.",
-      "Standalone visual demo, not a system overlay."
-    ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No version verified in README",
-    "workflowUrl": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay/actions/runs/47281985766",
-    "lastPushedAt": "2026-11-29T07:26:06Z",
-    "artifact": {
-      "name": "ChatGPT Skin Overlay-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 15816387466,
-      "createdAt": "2026-12-04T06:32:10Z",
-      "runUrl": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay/actions/runs/47281985766"
-    },
-    "screenshots": [],
-    "logoSource": null,
-    "apkType": "debug",
-    "priority": "secondary"
-  },
-  {
-    "slug": "nexro-tv",
-    "name": "Nexro TV",
-    "category": "TV & entertainment",
-    "platform": "Android TV",
-    "developer": "Shiva Putti",
+    "slug": "nexrotv",
+    "name": "NexroTV",
+    "category": "Entertainment",
+    "platform": "Android TV + Web",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/NexroTV-",
     "logo": "./nexro-tv-original-logo.svg",
@@ -726,102 +1010,405 @@
     "screenshots": [],
     "logoSource": "Original repository asset",
     "apkType": "debug",
-    "priority": "secondary"
+    "priority": "secondary",
+    "id": "nexrotv",
+    "aliases": [
+      "Nexro TV"
+    ],
+    "categories": [
+      "Entertainment",
+      "Utilities",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android TV",
+      "Web"
+    ],
+    "releaseStatus": "Available",
+    "keywords": [
+      "Android TV",
+      "television",
+      "remote"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "nexrotv",
+      "appName": "NexroTV",
+      "platform": "Android TV + Web",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": "https://puttishiva147.github.io/NexroTV-/",
+    "publicRepository": "https://github.com/puttishiva147/NexroTV-",
+    "lastUpdated": "2026-11-15T04:57:58Z"
   },
   {
-    "slug": "clipforge",
-    "name": "ClipForge",
-    "category": "Video & media",
+    "slug": "shanti-jeewan",
+    "name": "Shanti Jeewan",
+    "category": "Productivity",
     "platform": "Android",
-    "developer": null,
-    "visibility": "Unverified",
-    "repo": "",
-    "logo": null,
-    "summary": "This catalogue entry has no verified original repository or project documentation.",
-    "features": [],
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "visibility": "Public",
+    "repo": "https://github.com/puttishiva147/Shanti-Jeewan",
+    "logo": "./shanti-jeewan-original-logo.svg",
+    "summary": "Personal Android automation that switches the phone to Silent around a saved home area, speaks a reminder and restores the previous ringer mode on exit.",
+    "features": [
+      "Home geofence with configurable radius",
+      "Spoken reminder at a selected interval",
+      "Restore previous ringer mode when leaving the saved area"
+    ],
     "limitations": [
-      "Project identity, features, version, compatibility and download source are unverified.",
-      "No download is offered until an authentic source is identified."
+      "Requires location and Do Not Disturb / notification-policy access.",
+      "Geofence delivery can be delayed by Android, GPS, network and battery optimisation.",
+      "WorkManager intervals are approximate; test on the target device before relying on it."
     ],
     "version": null,
     "versionCode": null,
     "minAndroid": null,
-    "versionSource": "No source found in the connected GitHub account",
-    "artifact": null,
+    "versionSource": "No version verified in README",
+    "workflowUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/47281882099",
+    "lastPushedAt": "2026-11-15T04:58:14Z",
+    "artifact": {
+      "name": "Shanti Jeewan-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15816073118,
+      "createdAt": "2026-12-04T06:31:28Z",
+      "runUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/47281882099"
+    },
     "screenshots": [],
-    "logoSource": null,
-    "priority": "secondary"
+    "logoSource": "Original repository asset",
+    "apkType": "debug",
+    "priority": "secondary",
+    "id": "shanti-jeewan",
+    "categories": [
+      "Productivity",
+      "Utilities",
+      "Android Applications"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "automation",
+      "ringer",
+      "geofence"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "shanti-jeewan",
+      "appName": "Shanti Jeewan",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": "https://github.com/puttishiva147/Shanti-Jeewan",
+    "lastUpdated": "2026-11-15T04:58:14Z"
   },
   {
-    "slug": "randomgram-pro",
-    "name": "Randomgram Pro",
-    "category": "Social",
-    "platform": "Web / mobile concept",
-    "developer": null,
-    "visibility": "Unverified",
-    "repo": "",
-    "logo": null,
-    "summary": "This catalogue entry has no verified original repository or project documentation.",
-    "features": [],
+    "slug": "eagle-eye",
+    "name": "Eagle Eye",
+    "category": "Entertainment",
+    "platform": "Web app",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "visibility": "Private",
+    "repo": "https://github.com/puttishiva147/Egle-Eye-",
+    "logo": "./egle-eye-original-icon.svg",
+    "summary": "Mobile-first virtual shopping web app with a real-time WebGL 3D store experience; installable as a PWA.",
+    "features": [
+      "First-person Three.js shopping aisle",
+      "Six sample departments: Grocery, Fashion, Electronics, Shoes, Beauty and Furniture",
+      "Interactive 3D product inspection",
+      "Search and teleport to product departments",
+      "Persistent local trolley, quantities and demo order history"
+    ],
     "limitations": [
-      "Project identity, features, version, compatibility and download source are unverified.",
-      "No download is offered until an authentic source is identified."
+      "Catalogue, trolley and demo orders are stored locally in the browser.",
+      "Checkout does not collect money and is not connected to live inventory, retailers or courier fulfilment.",
+      "WebGL support is required for the 3D store."
     ],
     "version": null,
     "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No source found in the connected GitHub account",
+    "minAndroid": "Modern browser with WebGL; Node.js 20+ for local development",
+    "versionSource": "No application version verified in the README",
+    "workflowUrl": "",
+    "lastPushedAt": null,
     "artifact": null,
     "screenshots": [],
-    "logoSource": null,
-    "priority": "secondary"
+    "logoSource": "Original repository asset",
+    "priority": "secondary",
+    "id": "eagle-eye",
+    "aliases": [
+      "Egle Eye"
+    ],
+    "categories": [
+      "Entertainment",
+      "Web Applications"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "releaseStatus": "In development",
+    "keywords": [
+      "3D store",
+      "shopping",
+      "WebGL",
+      "PWA"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "eagle-eye",
+      "appName": "Eagle Eye",
+      "platform": "Web app",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "lastUpdated": null
   },
   {
-    "slug": "nexro-assistant-phase-1",
-    "name": "NEXRO Assistant — Phase 1",
-    "category": "AI & productivity",
-    "platform": "Android",
-    "developer": null,
-    "visibility": "Unverified",
-    "repo": "",
-    "logo": null,
-    "summary": "This catalogue entry has no verified original repository or project documentation.",
-    "features": [],
-    "limitations": [
-      "Project identity, features, version, compatibility and download source are unverified.",
-      "No download is offered until an authentic source is identified."
+    "id": "appkart",
+    "name": "AppKart",
+    "slug": "appkart",
+    "priority": "secondary",
+    "summary": "Application discovery and download platform for software products published by SHIVA TECHNOLOGIES GROUP.",
+    "category": "Utilities",
+    "categories": [
+      "Utilities",
+      "Web Applications"
     ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No source found in the connected GitHub account",
-    "artifact": null,
+    "platform": "Web app",
+    "platforms": [
+      "Web"
+    ],
+    "website": "https://appkart-bay.vercel.app/",
+    "logo": "./appkart-official-logo.svg",
+    "visibility": "Public",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "releaseStatus": "Available",
+    "features": [
+      "Application discovery and search",
+      "Application categories and detail pages",
+      "Centralized download availability"
+    ],
+    "keywords": [
+      "app store",
+      "application directory",
+      "software marketplace"
+    ],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "appkart",
+      "appName": "AppKart",
+      "platform": "Web app",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "pending"
+    },
+    "officialWebsite": "https://appkart-bay.vercel.app/",
+    "publicRepository": null,
     "screenshots": [],
-    "logoSource": null,
-    "priority": "secondary"
+    "lastUpdated": null
   },
   {
-    "slug": "flexz-lock-screen",
-    "name": "Flexz Lock Screen",
-    "category": "Personalization",
-    "platform": "Android",
-    "developer": null,
-    "visibility": "Unverified",
-    "repo": "",
-    "logo": null,
-    "summary": "This catalogue entry has no verified original repository or project documentation.",
-    "features": [],
-    "limitations": [
-      "Project identity, features, version, compatibility and download source are unverified.",
-      "No download is offered until an authentic source is identified."
+    "id": "nexrochat",
+    "name": "Nexrochat",
+    "slug": "nexrochat",
+    "priority": "secondary",
+    "summary": "Nexrochat project. Public product capabilities and release details have not yet been verified.",
+    "category": "Communication",
+    "categories": [
+      "Communication",
+      "Experimental Projects"
     ],
-    "version": null,
-    "versionCode": null,
-    "minAndroid": null,
-    "versionSource": "No source found in the connected GitHub account",
-    "artifact": null,
+    "platform": "Not verified",
+    "platforms": [],
+    "visibility": "Unverified",
+    "logo": null,
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "releaseStatus": "Coming Soon",
+    "keywords": [
+      "chat",
+      "communication"
+    ],
+    "features": [],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "nexrochat",
+      "appName": "Nexrochat",
+      "platform": "Not verified",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "coming-soon"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
     "screenshots": [],
-    "logoSource": null,
-    "priority": "secondary"
+    "lastUpdated": null
+  },
+  {
+    "id": "flexz-library",
+    "name": "Flexz Library",
+    "slug": "flexz-library",
+    "priority": "secondary",
+    "summary": "Flexz Library project within the EZflexz ecosystem. Public release and feature details are not yet verified.",
+    "category": "Productivity",
+    "categories": [
+      "Productivity",
+      "Web Applications"
+    ],
+    "platform": "Not verified",
+    "platforms": [],
+    "visibility": "Unverified",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "releaseStatus": "Coming Soon",
+    "keywords": [
+      "library",
+      "EZflexz"
+    ],
+    "features": [],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "flexz-library",
+      "appName": "Flexz Library",
+      "platform": "Not verified",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "coming-soon"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "screenshots": [],
+    "lastUpdated": null
+  },
+  {
+    "id": "flux-assist",
+    "name": "Flux Assist",
+    "slug": "flux-assist",
+    "priority": "secondary",
+    "summary": "Flux Assist project. Public product details and release information have not yet been verified.",
+    "category": "Productivity",
+    "categories": [
+      "Productivity",
+      "Utilities",
+      "Experimental Projects"
+    ],
+    "platform": "Not verified",
+    "platforms": [],
+    "visibility": "Unverified",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "releaseStatus": "Coming Soon",
+    "keywords": [
+      "assistant",
+      "utility"
+    ],
+    "features": [],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "flux-assist",
+      "appName": "Flux Assist",
+      "platform": "Not verified",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "coming-soon"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "screenshots": [],
+    "lastUpdated": null
+  },
+  {
+    "id": "shiva-encyclopedia",
+    "name": "Shiva Encyclopedia",
+    "slug": "shiva-encyclopedia",
+    "priority": "secondary",
+    "summary": "Shiva Encyclopedia project. Public content scope and release details have not yet been verified.",
+    "category": "Education",
+    "categories": [
+      "Education",
+      "Web Applications"
+    ],
+    "platform": "Not verified",
+    "platforms": [],
+    "visibility": "Unverified",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "releaseStatus": "Coming Soon",
+    "keywords": [
+      "encyclopedia",
+      "reference",
+      "learning"
+    ],
+    "features": [],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "shiva-encyclopedia",
+      "appName": "Shiva Encyclopedia",
+      "platform": "Not verified",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "coming-soon"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "screenshots": [],
+    "lastUpdated": null
+  },
+  {
+    "id": "ezflexz-store",
+    "name": "EZflexz Store",
+    "slug": "ezflexz-store",
+    "priority": "secondary",
+    "summary": "EZflexz Store project. Public catalogue and release details have not yet been verified.",
+    "category": "Productivity",
+    "categories": [
+      "Productivity",
+      "Web Applications"
+    ],
+    "platform": "Not verified",
+    "platforms": [],
+    "visibility": "Unverified",
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "releaseStatus": "Coming Soon",
+    "keywords": [
+      "store",
+      "EZflexz"
+    ],
+    "features": [],
+    "downloads": [],
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "downloadConfig": {
+      "appId": "ezflexz-store",
+      "appName": "EZflexz Store",
+      "platform": "Not verified",
+      "fileType": "Web",
+      "version": null,
+      "url": null,
+      "status": "coming-soon"
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "screenshots": [],
+    "lastUpdated": null
   }
 ]

@@ -146,7 +146,7 @@ html{background:#050505;scroll-padding-top:100px}body{background:radial-gradient
 <button class="reset" id="reset-filters" type="button">Reset filters</button>
 </div>
 <div class="results-bar"><span><strong id="results-count">20 projects</strong> / filtered index</span><span>Open a card for full project details ↗</span></div>
-<div class="card-grid" id="project-list" aria-live="polite"></div><div class="section-top secondary-heading"><div><p class="section-index">Other projects</p><h2>Secondary apps.</h2></div><p>Smaller utilities, prototypes and supporting projects.</p></div><div class="card-grid" id="secondary-list" aria-live="polite"></div>
+<div class="card-grid" id="project-list" aria-live="polite"></div><div class="section-top secondary-heading"><div><p class="section-index">Other projects</p><h2>Secondary apps.</h2></div><p>Smaller utilities, prototypes and supporting projects.</p></div><div class="card-grid" id="secondary-list" aria-live="polite"></div><div class="section-top secondary-heading"><div><p class="section-index">Other projects</p><h2>Secondary apps.</h2></div><p>Smaller utilities, prototypes and supporting projects.</p></div><div class="card-grid" id="secondary-list" aria-live="polite"></div>
 <div class="empty" id="empty">No projects match those filters. <button class="reset" id="empty-reset" type="button">Clear filters</button></div>
 </section>
 <section class="about" id="about">
@@ -157,7 +157,8 @@ html{background:#050505;scroll-padding-top:100px}body{background:radial-gradient
 <footer class="footer"><span>APPKART · CURATED BY PUTTI SHIVA MALLAYA · 2026</span><span>Official EZflexz brand · <a href="https://github.com/puttishiva147" target="_blank" rel="noopener noreferrer">GitHub ↗</a></span></footer>
 </div>
 <script>
-const list=document.getElementById('project-list');\nconst secondaryList=document.getElementById('secondary-list');
+const list=document.getElementById('project-list');
+const secondaryList=document.getElementById('secondary-list');\nconst secondaryList=document.getElementById('secondary-list');
 const search=document.getElementById('search');
 const category=document.getElementById('category');
 const platform=document.getElementById('platform');
@@ -192,7 +193,10 @@ function render(){
  if(sort.value==='recent')rows.sort((a,b)=>(Date.parse(b.lastPushedAt||'')||0)-(Date.parse(a.lastPushedAt||'')||0)||a.name.localeCompare(b.name));
  else if(sort.value==='platform')rows.sort((a,b)=>(a.platform||'').localeCompare(b.platform||'')||a.name.localeCompare(b.name));
  else rows.sort((a,b)=>a.name.localeCompare(b.name));
- list.replaceChildren(...rows.map(cardFor));
+ const majorRows=rows.filter(p=>p.priority==='major');
+ const secondaryRows=rows.filter(p=>p.priority!=='major');
+ list.replaceChildren(...majorRows.map(cardFor));
+ secondaryList.replaceChildren(...secondaryRows.map(cardFor));
  empty.style.display=rows.length?'none':'block';
  count.textContent=rows.length+' '+(rows.length===1?'project':'projects');
 }

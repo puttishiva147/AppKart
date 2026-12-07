@@ -27,9 +27,15 @@
     "minAndroid": "Android 8.0 (API 26)+",
     "versionSource": "README and app/build.gradle.kts, as documented by the repository",
     "releaseUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/releases",
-    "workflowUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/actions",
+    "workflowUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/actions/runs/47617915331",
     "lastPushedAt": "2026-11-29T06:36:37Z",
-    "artifact": null,
+    "artifact": {
+      "name": "VEIL-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15974730750,
+      "createdAt": "2026-12-06T06:35:07Z",
+      "runUrl": "https://github.com/puttishiva147/Veil-Privacy-Focused-/actions/runs/47617915331"
+    },
     "screenshots": [],
     "logoSource": "Original repository asset"
   },
@@ -59,9 +65,15 @@
     "versionCode": 1,
     "minAndroid": "Android 7.0 (API 24)+",
     "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/Unbound-/actions",
+    "workflowUrl": "https://github.com/puttishiva147/Unbound-/actions/runs/46239822872",
     "lastPushedAt": null,
-    "artifact": null,
+    "artifact": {
+      "name": "Unbound-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15301996878,
+      "createdAt": "2026-11-29T07:57:49Z",
+      "runUrl": "https://github.com/puttishiva147/Unbound-/actions/runs/46239822872"
+    },
     "screenshots": [],
     "logoSource": null
   },
@@ -94,9 +106,15 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version value verified in the reviewed README",
-    "workflowUrl": "https://github.com/puttishiva147/YUKRI/actions",
+    "workflowUrl": "https://github.com/puttishiva147/YUKRI/actions/runs/47281889167",
     "lastPushedAt": null,
-    "artifact": null,
+    "artifact": {
+      "name": "YUKRI-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15814829640,
+      "createdAt": "2026-12-04T06:35:41Z",
+      "runUrl": "https://github.com/puttishiva147/YUKRI/actions/runs/47281889167"
+    },
     "screenshots": [],
     "logoSource": "Original repository asset"
   },
@@ -158,9 +176,15 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "Repository README; version code not stated there",
-    "workflowUrl": "https://github.com/puttishiva147/Nexro-ultra-/actions",
+    "workflowUrl": "https://github.com/puttishiva147/Nexro-ultra-/actions/runs/46240285113",
     "lastPushedAt": "2026-11-15T04:57:53Z",
-    "artifact": null,
+    "artifact": {
+      "name": "Nexro Ultra-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15302140025,
+      "createdAt": "2026-11-29T07:57:50Z",
+      "runUrl": "https://github.com/puttishiva147/Nexro-ultra-/actions/runs/46240285113"
+    },
     "screenshots": [],
     "logoSource": "Original Android vector artwork, converted for web",
     "logoDark": true
@@ -190,9 +214,15 @@
     "versionCode": null,
     "minAndroid": "Repository target: Realme UI 7 / Android 16 test build",
     "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/My-glass-/actions",
+    "workflowUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667",
     "lastPushedAt": "2026-11-15T04:57:41Z",
-    "artifact": null,
+    "artifact": {
+      "name": "Freedom Glass-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15815537726,
+      "createdAt": "2026-12-04T06:31:06Z",
+      "runUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667"
+    },
     "screenshots": [],
     "logoSource": null
   },
@@ -217,9 +247,15 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version or Android compatibility verified in the README",
-    "workflowUrl": "https://github.com/puttishiva147/Campus-Flow-/actions",
+    "workflowUrl": "https://github.com/puttishiva147/Campus-Flow-/actions/runs/47388709269",
     "lastPushedAt": null,
-    "artifact": null,
+    "artifact": {
+      "name": "Campus-Flow-Public-v1.3.8-preview",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15869895025,
+      "createdAt": "2026-12-04T17:39:07Z",
+      "runUrl": "https://github.com/puttishiva147/Campus-Flow-/actions/runs/47388709269"
+    },
     "screenshots": [],
     "logoSource": "Original repository asset"
   },
@@ -244,9 +280,15 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version verified in the reviewed README",
-    "workflowUrl": "https://github.com/puttishiva147/Flux-assist-/actions",
+    "workflowUrl": "https://github.com/puttishiva147/Flux-assist-/actions/runs/47793267735",
     "lastPushedAt": "2026-11-15T04:57:19Z",
-    "artifact": null,
+    "artifact": {
+      "name": "AssistX-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 16047478878,
+      "createdAt": "2026-12-07T09:47:17Z",
+      "runUrl": "https://github.com/puttishiva147/Flux-assist-/actions/runs/47793267735"
+    },
     "screenshots": [],
     "logoSource": "Original Android vector artwork, converted for web"
   },
@@ -307,14 +349,14 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version verified in README",
-    "workflowUrl": "https://github.com/puttishiva147/Punchoo/actions/runs/43678994536",
+    "workflowUrl": "https://github.com/puttishiva147/Punchoo/actions/runs/47793273429",
     "lastPushedAt": "2026-11-15T04:57:47Z",
     "artifact": {
       "name": "PullNotify-debug-apk",
       "kind": "debug APK artifact ZIP",
-      "createdAt": "2026-11-15T04:59:21Z",
-      "expiresAt": "2026-12-15T04:59:20Z",
-      "runUrl": "https://github.com/puttishiva147/Punchoo/actions/runs/43678994536"
+      "artifactId": 16047169635,
+      "createdAt": "2026-12-07T09:46:51Z",
+      "runUrl": "https://github.com/puttishiva147/Punchoo/actions/runs/47793273429"
     },
     "screenshots": [],
     "logoSource": "Original repository asset"
@@ -343,9 +385,15 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version verified in README",
-    "workflowUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/43679023940",
+    "workflowUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/47281882099",
     "lastPushedAt": "2026-11-15T04:58:14Z",
-    "artifact": null,
+    "artifact": {
+      "name": "Shanti Jeewan-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15816073118,
+      "createdAt": "2026-12-04T06:31:28Z",
+      "runUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/47281882099"
+    },
     "screenshots": [],
     "logoSource": "Original repository asset"
   },
@@ -374,9 +422,15 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version verified in README",
-    "workflowUrl": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay/actions",
+    "workflowUrl": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay/actions/runs/47281985766",
     "lastPushedAt": "2026-11-29T07:26:06Z",
-    "artifact": null,
+    "artifact": {
+      "name": "ChatGPT Skin Overlay-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15816387466,
+      "createdAt": "2026-12-04T06:32:10Z",
+      "runUrl": "https://github.com/puttishiva147/ChatGPT-Skin-Overlay/actions/runs/47281985766"
+    },
     "screenshots": [],
     "logoSource": null
   },
@@ -407,14 +461,14 @@
     "versionCode": null,
     "minAndroid": "Android 8.0 (API 26)+",
     "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/SEA-FLOW-/actions/runs/45448816873",
+    "workflowUrl": "https://github.com/puttishiva147/SEA-FLOW-/actions/runs/47281893854",
     "lastPushedAt": "2026-11-24T17:27:39Z",
     "artifact": {
-      "name": "seaflow-debug-apk",
+      "name": "SEAFLOW-debug-apk",
       "kind": "debug APK artifact ZIP",
-      "createdAt": "2026-11-24T17:29:21Z",
-      "expiresAt": "2027-02-22T17:27:41Z",
-      "runUrl": "https://github.com/puttishiva147/SEA-FLOW-/actions/runs/45448816873"
+      "artifactId": 15815522892,
+      "createdAt": "2026-12-04T06:31:44Z",
+      "runUrl": "https://github.com/puttishiva147/SEA-FLOW-/actions/runs/47281893854"
     },
     "screenshots": [],
     "logoSource": "Original repository asset"
@@ -444,9 +498,15 @@
     "versionCode": 7,
     "minAndroid": "Android 7.0 (API 24)+",
     "versionSource": "Repository README",
-    "workflowUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/43679003129",
+    "workflowUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/47281956873",
     "lastPushedAt": "2026-11-15T04:57:55Z",
-    "artifact": null,
+    "artifact": {
+      "name": "NTT — Not That Type-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15815957883,
+      "createdAt": "2026-12-04T06:35:54Z",
+      "runUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/47281956873"
+    },
     "screenshots": [],
     "logoSource": "Original repository asset"
   },
@@ -478,9 +538,15 @@
     "versionCode": null,
     "minAndroid": null,
     "versionSource": "No version verified in README",
-    "workflowUrl": "https://github.com/puttishiva147/Flexo-Ai/actions",
+    "workflowUrl": "https://github.com/puttishiva147/Flexo-Ai/actions/runs/41322797861",
     "lastPushedAt": "2026-11-15T04:58:06Z",
-    "artifact": null,
+    "artifact": {
+      "name": "Flexo AI-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 15301546093,
+      "createdAt": "2026-11-29T07:40:44Z",
+      "runUrl": "https://github.com/puttishiva147/Flexo-Ai/actions/runs/41322797861"
+    },
     "screenshots": [],
     "logoSource": "Original repository asset"
   },
@@ -510,14 +576,14 @@
     "minAndroid": null,
     "versionSource": "No version verified in README",
     "website": "https://puttishiva147.github.io/NexroTV-/",
-    "workflowUrl": "https://github.com/puttishiva147/NexroTV-/actions/runs/40299430306",
+    "workflowUrl": "https://github.com/puttishiva147/NexroTV-/actions/runs/46240372627",
     "lastPushedAt": "2026-11-15T04:57:58Z",
     "artifact": {
-      "name": "nexro-tv-launcher-debug-apk",
+      "name": "Nexro TV-debug-apk",
       "kind": "debug APK artifact ZIP",
-      "createdAt": "2026-10-26T09:26:32Z",
-      "expiresAt": "2027-01-24T09:25:29Z",
-      "runUrl": "https://github.com/puttishiva147/NexroTV-/actions/runs/40299430306"
+      "artifactId": 15301098152,
+      "createdAt": "2026-11-29T08:01:17Z",
+      "runUrl": "https://github.com/puttishiva147/NexroTV-/actions/runs/46240372627"
     },
     "screenshots": [],
     "logoSource": "Original repository asset"
@@ -611,6 +677,41 @@
     "minAndroid": null,
     "versionSource": "No source found in the connected GitHub account",
     "artifact": null,
+    "screenshots": [],
+    "logoSource": null
+  },
+  {
+    "slug": "nivo",
+    "name": "NIVO",
+    "category": "Storage & backup",
+    "platform": "Android",
+    "developer": "Shiva Putti",
+    "visibility": "Private",
+    "repo": "https://github.com/puttishiva147/NIVO",
+    "logo": null,
+    "summary": "Android storage-review and backup automation project for organising files across connected accounts without treating local phone storage as the permanent archive.",
+    "features": [
+      "Latest GitHub Actions debug APK artifact is available",
+      "Repository source is private"
+    ],
+    "limitations": [
+      "This is a debug build, not a verified signed production release.",
+      "The build has not been installation-tested on every Android device.",
+      "Private repository artifacts require authorised GitHub access."
+    ],
+    "version": null,
+    "versionCode": null,
+    "minAndroid": null,
+    "versionSource": "Not verified from the reviewed source manifest",
+    "workflowUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493",
+    "lastPushedAt": "2026-12-07T04:05:04Z",
+    "artifact": {
+      "name": "NIVO-debug-apk",
+      "kind": "debug APK artifact ZIP",
+      "artifactId": 16028511270,
+      "createdAt": "2026-12-07T04:05:04Z",
+      "runUrl": "https://github.com/puttishiva147/NIVO/actions/runs/47746524493"
+    },
     "screenshots": [],
     "logoSource": null
   }

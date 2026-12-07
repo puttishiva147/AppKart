@@ -231,7 +231,8 @@
     "screenshots": [],
     "logoSource": null,
     "apkUrl": "https://github.com/puttishiva147/My-glass-/releases/download/appkart-latest/app-debug.apk",
-    "apkType": "debug"
+    "apkType": "debug",
+    "apkInstallNote": "Freedom Glass is built as an Android Runtime Resource Overlay (RRO). Downloading the APK does not guarantee it can be installed as a normal user app; a compatible system overlay installation method may be required."
   },
   {
     "slug": "campus-flow",

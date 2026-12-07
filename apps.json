@@ -32,7 +32,7 @@
     "platforms": [
       "Web"
     ],
-    "logo": null,
+    "logo": "https://raw.githubusercontent.com/puttishiva147/EZflexz-/main/assets/ezflexz-logo.webp",
     "releaseStatus": "Available",
     "keywords": [
       "AI video",
@@ -53,7 +53,8 @@
     "officialWebsite": "https://ezflexz.netlify.app/",
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "Original EZflexz logo from the official project repository"
   },
   {
     "slug": "yukri",
@@ -288,7 +289,7 @@
     "versionSource": "No version or Android compatibility verified in the README",
     "lastPushedAt": null,
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original symbol extracted from the official Campus Flow logo",
     "apkType": "debug",
     "priority": "major",
     "id": "campus-flow",
@@ -388,7 +389,7 @@
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "In development",
     "repo": "",
-    "logo": null,
+    "logo": "./punchx-catalogue-icon.svg",
     "summary": "Unified Android product combining AssistX and Punchoo into one PUNCHX application.",
     "features": [
       "Unified AssistX and Punchoo product direction"
@@ -435,7 +436,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo"
   },
   {
     "slug": "sea-flow",
@@ -516,7 +518,7 @@
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Unverified",
     "repo": "",
-    "logo": null,
+    "logo": "./vyom-catalogue-icon.svg",
     "summary": "Major standalone product. Public product details are not yet verified.",
     "features": [],
     "limitations": [
@@ -549,7 +551,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo"
   },
   {
     "slug": "ntt",
@@ -631,7 +634,7 @@
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Votomark-",
-    "logo": null,
+    "logo": "./votomark-catalogue-icon.svg",
     "summary": "Protected AI continuity package that distributes encrypted VKMX components separately from licensed access credentials.",
     "features": [
       "Independently encrypted source files using AES-256-GCM",
@@ -654,7 +657,7 @@
     "lastPushedAt": "2026-11-15T04:57:30Z",
     "artifact": null,
     "screenshots": [],
-    "logoSource": null,
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo",
     "priority": "secondary",
     "id": "votomark",
     "categories": [
@@ -694,7 +697,7 @@
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/My-glass-",
-    "logo": null,
+    "logo": "./freedom-glass-catalogue-icon.svg",
     "summary": "No-root Android Runtime Resource Overlay test package targeting selected Realme / OPPO System UI resources.",
     "features": [
       "Attempts to override exposed System UI colours",
@@ -721,7 +724,7 @@
       "runUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667"
     },
     "screenshots": [],
-    "logoSource": null,
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo",
     "apkType": "debug",
     "apkInstallNote": "Freedom Glass is built as an Android Runtime Resource Overlay (RRO). Downloading the APK does not guarantee it can be installed as a normal user app; a compatible system overlay installation method may be required.",
     "priority": "secondary",
@@ -836,7 +839,7 @@
     "platforms": [],
     "visibility": "Unverified",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
-    "logo": null,
+    "logo": "./flexo-os-catalogue-icon.svg",
     "features": [],
     "releaseStatus": "Coming Soon",
     "keywords": [
@@ -857,7 +860,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo"
   },
   {
     "slug": "nexro-ultra",
@@ -1192,7 +1196,7 @@
     "platform": "Not verified",
     "platforms": [],
     "visibility": "Unverified",
-    "logo": null,
+    "logo": "./nexrochat-catalogue-icon.svg",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "releaseStatus": "Coming Soon",
     "keywords": [
@@ -1214,7 +1218,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo"
   },
   {
     "id": "flexz-library",
@@ -1251,7 +1256,9 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logo": "./flexz-library-catalogue-icon.svg",
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo"
   },
   {
     "id": "flux-assist",
@@ -1289,7 +1296,9 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logo": "./flux-assist-catalogue-icon.svg",
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo"
   },
   {
     "id": "shiva-encyclopedia",
@@ -1327,7 +1336,9 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logo": "./shiva-encyclopedia-catalogue-icon.svg",
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo"
   },
   {
     "id": "ezflexz-store",
@@ -1364,6 +1375,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logo": "./ezflexz-store-catalogue-icon.svg",
+    "logoSource": "AppKart-generated catalogue illustration; not an official brand logo"
   }
 ]

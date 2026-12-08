@@ -6,7 +6,7 @@
     "platform": "Web app + Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
-    "repo": "",
+    "repo": "https://github.com/puttishiva147/EZflexz-",
     "website": "https://ezflexz.netlify.app/",
     "summary": "AI creation studio and services brand for video and creative production.",
     "features": [
@@ -32,7 +32,7 @@
     "platforms": [
       "Web"
     ],
-    "logo": null,
+    "logo": "./ezflexz-original-logo.svg",
     "releaseStatus": "Available",
     "keywords": [
       "AI video",
@@ -53,7 +53,9 @@
     "officialWebsite": "https://ezflexz.netlify.app/",
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoDark": false,
+    "logoSource": "Original repository asset"
   },
   {
     "slug": "yukri",
@@ -120,7 +122,8 @@
     },
     "officialWebsite": null,
     "publicRepository": null,
-    "lastUpdated": null
+    "lastUpdated": null,
+    "repo": "https://github.com/puttishiva147/YUKRI"
   },
   {
     "slug": "veil",
@@ -191,7 +194,8 @@
     },
     "officialWebsite": "https://puttishiva147.github.io/Veil-Privacy-Focused-/",
     "publicRepository": "https://github.com/puttishiva147/Veil-Privacy-Focused-",
-    "lastUpdated": "2026-11-29T06:36:37Z"
+    "lastUpdated": "2026-11-29T06:36:37Z",
+    "logoDark": false
   },
   {
     "slug": "flexo-ai",
@@ -231,7 +235,7 @@
       "runUrl": "https://github.com/puttishiva147/Flexo-Ai/actions/runs/41322797861"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original repository launcher asset",
     "apkType": "debug",
     "priority": "major",
     "id": "flexo-ai",
@@ -264,7 +268,8 @@
     },
     "officialWebsite": "https://flexoai.vercel.app/",
     "publicRepository": "https://github.com/puttishiva147/Flexo-Ai",
-    "lastUpdated": "2026-11-15T04:58:06Z"
+    "lastUpdated": "2026-11-15T04:58:06Z",
+    "logoDark": false
   },
   {
     "slug": "campus-flow",
@@ -288,7 +293,7 @@
     "versionSource": "No version or Android compatibility verified in the README",
     "lastPushedAt": null,
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original repository launcher vector",
     "apkType": "debug",
     "priority": "major",
     "id": "campus-flow",
@@ -319,7 +324,9 @@
     },
     "officialWebsite": null,
     "publicRepository": null,
-    "lastUpdated": null
+    "lastUpdated": null,
+    "repo": "https://github.com/puttishiva147/Campus-Flow-",
+    "logoDark": true
   },
   {
     "slug": "nivo",
@@ -345,8 +352,8 @@
     "versionSource": "Not verified from the reviewed source manifest",
     "lastPushedAt": "2026-12-07T04:05:04Z",
     "screenshots": [],
-    "logoSource": "Original NIVO mark adapted from the source repository",
-    "logoDark": false,
+    "logoSource": "Original repository SVG",
+    "logoDark": true,
     "apkType": "debug",
     "priority": "major",
     "id": "nivo",
@@ -378,7 +385,8 @@
     },
     "officialWebsite": null,
     "publicRepository": null,
-    "lastUpdated": "2026-12-07T04:05:04Z"
+    "lastUpdated": "2026-12-07T04:05:04Z",
+    "repo": "https://github.com/puttishiva147/NIVO"
   },
   {
     "slug": "punchx",
@@ -435,7 +443,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "No standalone PUNCHX logo asset found; legacy source repositories do not establish a PUNCHX mark"
   },
   {
     "slug": "sea-flow",
@@ -474,7 +483,7 @@
       "runUrl": "https://github.com/puttishiva147/SEA-FLOW-/actions/runs/47281893854"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original repository vector drawable",
     "apkType": "debug",
     "priority": "major",
     "id": "sea-flow",
@@ -506,7 +515,8 @@
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/SEA-FLOW-",
-    "lastUpdated": "2026-11-24T17:27:39Z"
+    "lastUpdated": "2026-11-24T17:27:39Z",
+    "logoDark": true
   },
   {
     "slug": "vyom",
@@ -515,7 +525,7 @@
     "platform": "Not verified",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Unverified",
-    "repo": "",
+    "repo": "https://github.com/puttishiva147/Vyom",
     "logo": null,
     "summary": "Major standalone product. Public product details are not yet verified.",
     "features": [],
@@ -549,7 +559,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "No standalone logo asset found in the source repository"
   },
   {
     "slug": "ntt",
@@ -586,7 +597,7 @@
       "runUrl": "https://github.com/puttishiva147/NTT-Not-That-Type/actions/runs/47281956873"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original repository launcher asset",
     "apkType": "debug",
     "priority": "major",
     "id": "ntt",
@@ -621,7 +632,8 @@
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/NTT-Not-That-Type",
-    "lastUpdated": "2026-11-15T04:57:55Z"
+    "lastUpdated": "2026-11-15T04:57:55Z",
+    "logoDark": false
   },
   {
     "slug": "votomark",
@@ -654,7 +666,7 @@
     "lastPushedAt": "2026-11-15T04:57:30Z",
     "artifact": null,
     "screenshots": [],
-    "logoSource": null,
+    "logoSource": "No standalone logo asset found in the source repository",
     "priority": "secondary",
     "id": "votomark",
     "categories": [
@@ -721,7 +733,7 @@
       "runUrl": "https://github.com/puttishiva147/My-glass-/actions/runs/47281859667"
     },
     "screenshots": [],
-    "logoSource": null,
+    "logoSource": "No standalone logo asset found in the source repository",
     "apkType": "debug",
     "apkInstallNote": "Freedom Glass is built as an Android Runtime Resource Overlay (RRO). Downloading the APK does not guarantee it can be installed as a normal user app; a compatible system overlay installation method may be required.",
     "priority": "secondary",
@@ -785,7 +797,7 @@
     "versionSource": "Repository README",
     "lastPushedAt": null,
     "screenshots": [],
-    "logoSource": "Original Android vector mark from the source repository",
+    "logoSource": "Original repository launcher asset",
     "logoDark": true,
     "priority": "secondary",
     "id": "unbound-launcher",
@@ -819,7 +831,8 @@
     },
     "officialWebsite": null,
     "publicRepository": null,
-    "lastUpdated": null
+    "lastUpdated": null,
+    "repo": "https://github.com/puttishiva147/Unbound-"
   },
   {
     "id": "flexo-os",
@@ -857,7 +870,9 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "repo": "https://github.com/puttishiva147/Flexo-OS",
+    "logoSource": "No standalone logo asset found in the source repository"
   },
   {
     "slug": "nexro-ultra",
@@ -895,8 +910,8 @@
       "runUrl": "https://github.com/puttishiva147/Nexro-ultra-/actions/runs/46240285113"
     },
     "screenshots": [],
-    "logoSource": "Original Android vector artwork, converted for web",
-    "logoDark": true,
+    "logoSource": "Original repository vector drawable",
+    "logoDark": false,
     "apkType": "debug",
     "priority": "secondary",
     "id": "nexro-ultra",
@@ -964,7 +979,7 @@
       "runUrl": "https://github.com/puttishiva147/NexroTV-/actions/runs/46240372627"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original repository vector drawable",
     "apkType": "debug",
     "priority": "secondary",
     "id": "nexrotv",
@@ -1000,7 +1015,8 @@
     },
     "officialWebsite": "https://puttishiva147.github.io/NexroTV-/",
     "publicRepository": "https://github.com/puttishiva147/NexroTV-",
-    "lastUpdated": "2026-11-15T04:57:58Z"
+    "lastUpdated": "2026-11-15T04:57:58Z",
+    "logoDark": false
   },
   {
     "slug": "shanti-jeewan",
@@ -1036,7 +1052,7 @@
       "runUrl": "https://github.com/puttishiva147/Shanti-Jeewan/actions/runs/47281882099"
     },
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original repository SVG",
     "apkType": "debug",
     "priority": "secondary",
     "id": "shanti-jeewan",
@@ -1096,7 +1112,7 @@
     "versionSource": "No application version verified in the README",
     "lastPushedAt": null,
     "screenshots": [],
-    "logoSource": "Original repository asset",
+    "logoSource": "Original repository SVG",
     "priority": "secondary",
     "id": "eagle-eye",
     "aliases": [
@@ -1130,7 +1146,8 @@
     },
     "officialWebsite": null,
     "publicRepository": null,
-    "lastUpdated": null
+    "lastUpdated": null,
+    "repo": "https://github.com/puttishiva147/Egle-Eye-"
   },
   {
     "id": "appkart",
@@ -1176,7 +1193,8 @@
     "officialWebsite": "https://appkart-bay.vercel.app/",
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "AppKart's official repository logo"
   },
   {
     "id": "nexrochat",
@@ -1214,7 +1232,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "No standalone logo asset or repository found"
   },
   {
     "id": "flexz-library",
@@ -1251,7 +1270,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "No standalone logo asset or repository found"
   },
   {
     "id": "flux-assist",
@@ -1289,7 +1309,11 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "repo": "https://github.com/puttishiva147/Flux-assist-",
+    "logo": "./unbound-original-logo.svg",
+    "logoDark": true,
+    "logoSource": "Original repository launcher asset; same source image as Unbound Launcher"
   },
   {
     "id": "shiva-encyclopedia",
@@ -1364,6 +1388,7 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "No separate official store logo asset or repository found"
   }
 ]

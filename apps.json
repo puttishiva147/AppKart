@@ -1165,7 +1165,7 @@
       "Web"
     ],
     "website": "https://appkart-bay.vercel.app/",
-    "logo": "./appkart-official-logo.svg",
+    "logo": "./favicon.svg",
     "visibility": "Public",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "releaseStatus": "Available",
@@ -1194,7 +1194,7 @@
     "publicRepository": null,
     "screenshots": [],
     "lastUpdated": null,
-    "logoSource": "AppKart's official repository logo"
+    "logoSource": "Official AppKart application icon from its own repository"
   },
   {
     "id": "nexrochat",
@@ -1351,7 +1351,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "screenshots": [],
-    "lastUpdated": null
+    "lastUpdated": null,
+    "logoSource": "No standalone logo asset or repository found"
   },
   {
     "id": "ezflexz-store",

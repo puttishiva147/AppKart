@@ -1,5 +1,9 @@
 # AppKart
 
+<p align="center">
+  <a href="https://shiva-technologies-group.vercel.app/"><img src="https://img.shields.io/badge/Explore%20STG-Official%20Website-C9A96E?style=for-the-badge&labelColor=111111" alt="Explore Shiva Technologies Group" /></a>
+</p>
+
 AppKart is an application discovery and distribution catalogue for software published by **SHIVA TECHNOLOGIES GROUP (STG)**. It is not a corporate homepage.
 
 Live: https://appkart-bay.vercel.app/

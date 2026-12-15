@@ -30,12 +30,3 @@ Serve the repository root with a static HTTP server. The catalogue is fetched fr
 
 ## Publisher
 SHIVA TECHNOLOGIES GROUP (STG) · Founder: Putti Shiva Mallaya
-
-## Design credit
-The design direction applies [Unslop by Damir Sokolovsky](https://github.com/heydamir/unslop), CC BY 4.0.
-
-## Creator & Founder
-
-**Putti Shiva Mallaya — Founder of EZflexz.**
-
-EZflexz is the founder's public-facing technology and creative brand. EZflexz Studios represents its creative and production work. SHIVA TECHNOLOGIES GROUP (STG) is the broader corporate identity and organizational umbrella. This project remains documented according to its own product identity and scope.

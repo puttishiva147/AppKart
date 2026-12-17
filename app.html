@@ -164,6 +164,31 @@ main{padding:30px 0 68px!important}
  .top-search{min-width:0!important}
 }
 
+
+/* Mobile product detail: remove the unused right-side grid track */
+@media(max-width:760px){
+  .hero{grid-template-columns:minmax(0,1fr)!important;gap:13px!important;align-items:start!important;width:100%!important;min-width:0!important}
+  .hero>div{min-width:0!important;width:100%!important;max-width:100%!important}
+  .hero .app-icon{width:76px!important;height:76px!important;margin:0!important}
+  .hero .app-wordmark{max-width:100%!important}
+  .hero .summary{max-width:none!important;width:100%!important}
+  .hero .chips,.hero .actions{max-width:100%!important}
+  .hero .actions .btn{flex:1 1 145px!important;min-width:0!important}
+  .layout{grid-template-columns:minmax(0,1fr)!important;width:100%!important;min-width:0!important}
+  .layout>.column,.layout>.column>*{min-width:0!important;width:100%!important}
+  .panel{width:100%!important;min-width:0!important}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .related{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:420px){
+  .shell{width:calc(100% - 24px)!important}
+  main{padding-top:15px!important}
+  .hero{padding:16px!important}
+  .panel{padding:15px!important}
+  .hero .actions .btn{flex:1 1 100%!important}
+  .related{grid-template-columns:minmax(0,1fr)!important}
+}
+
 </style>
 </head>
 <body>

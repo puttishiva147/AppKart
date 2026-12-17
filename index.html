@@ -260,6 +260,23 @@ body{background:#f5f7fb!important;color:#20242c!important}
  .brand img{width:100%!important;height:100%!important}
 }
 
+
+/* Reposition primary navigation: compact editorial section switcher below the header */
+.section-nav{position:sticky;top:0;z-index:30;padding:10px 0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.section-nav-inner{width:min(1180px,calc(100% - 48px));margin:0 auto;display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.section-nav-link{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid transparent;border-radius:999px;color:var(--muted);font-size:12px;font-weight:700;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.section-nav-link span{font-size:15px;line-height:1}
+.section-nav-link:hover,.section-nav-link.is-active{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.section-nav-link.is-active{box-shadow:inset 0 0 0 1px rgba(36,131,255,.12);color:var(--blue)}
+@media(max-width:760px){
+ .section-nav{top:0;padding:8px 0}
+ .section-nav-inner{width:calc(100% - 30px);justify-content:space-between;gap:6px}
+ .section-nav-link{flex:1;justify-content:center;padding:10px 7px;font-size:11px}
+ .section-nav-link span{font-size:14px}
+ .mobile-nav{display:none!important}
+ body{padding-bottom:0!important}
+}
+
 </style>
 </head>
 <body>
@@ -269,6 +286,7 @@ body{background:#f5f7fb!important;color:#20242c!important}
 <div class="top-search"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search apps, tools and projects…" aria-label="Search applications" autocomplete="off"><span class="search-shortcut">⌘ K</span></div>
 <div class="top-actions"><span class="publisher-pill"><i class="publisher-dot"></i> STG collection</span></div>
 </div></header>
+<nav class="section-nav" aria-label="Main sections"><div class="section-nav-inner"><a class="section-nav-link is-active" href="./"><span>⌂</span> Discover</a><a class="section-nav-link" href="#catalogue"><span>▦</span> Applications</a><a class="section-nav-link" href="#featured"><span>✦</span> Featured</a></div></nav>
 <main class="shell">
 <section class="hero"><div class="hero-panel">
 <div><p class="eyebrow">The application destination</p><h1>Good software.<br><span>One place.</span></h1><p class="hero-copy">Explore a growing collection of apps and digital tools. Find what each product does, check its release status, and open its official destination.</p><div class="hero-cta"><a class="btn primary" href="#catalogue">Explore applications <span>↗</span></a><a class="btn" href="#featured">Discover featured</a></div></div>
@@ -285,7 +303,7 @@ body{background:#f5f7fb!important;color:#20242c!important}
 </div></div>
 </main>
 <footer class="footer"><div class="shell footer-inner"><div class="footer-brand"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3BvbTfd0Ur59KTcMMTRcfphnn9V/fa9b0b46-eabb-439f-906c-b623160ef4c2.png" alt="AppKart official logo"><p>Published by SHIVA TECHNOLOGIES GROUP (STG)</p></div><nav class="footer-links"><a href="#catalogue">Applications</a><a href="#featured">Featured</a><a href="https://apps-store-ezflexz.edgeone.dev/ezflexz-store.html" target="_blank" rel="noopener noreferrer">EZflexz Store ↗</a></nav></div></footer>
-<nav class="mobile-nav" aria-label="Quick navigation"><a href="./"><b>⌂</b>Home</a><a href="#catalogue"><b>▦</b>Apps</a><a href="#featured"><b>✦</b>Featured</a></nav>
+
 <script>
 const $=s=>document.querySelector(s);let apps=[],activeCategory="All Apps";
 const categoryList=["All Apps","AI & Intelligence","Productivity","Education","Security & Privacy","Communication","Entertainment","Utilities","Personalization","Developer Tools","Web Applications","Android Applications","Experimental Projects","Accessibility"];
@@ -310,5 +328,8 @@ $("#clear-filters").addEventListener("click",()=>{$("#search").value="";$("#plat
 
 document.addEventListener("keydown",e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){e.preventDefault();$("#search").focus()}if(e.key==="Escape"&&document.activeElement===$("#search")){$("#search").value="";render();$("#search").blur()}});
 init();
+
+// Highlight the section shortcut currently in view.
+(()=>{const links=[...document.querySelectorAll('.section-nav-link[href^="#"]')];const targets=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);if(!('IntersectionObserver'in window)||!targets.length)return;const observer=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;links.forEach(a=>a.classList.toggle('is-active',a.getAttribute('href')==='#'+visible.target.id));},{rootMargin:'-18% 0px -65% 0px',threshold:[0,.1,.35]});targets.forEach(t=>observer.observe(t));})();
 </script>
 </body></html>

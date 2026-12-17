@@ -491,10 +491,10 @@
     "screenshots": [],
     "lastUpdated": null,
     "logoSource": "No standalone PUNCHX logo asset found; legacy source repositories do not establish a PUNCHX mark",
-    "apkType": "debug",
-    "releaseChannel": "Public GitHub release",
-    "releaseTag": "appkart-latest",
-    "releaseDate": "2026-12-07"
+    "apkType": null,
+    "releaseChannel": null,
+    "releaseTag": null,
+    "releaseDate": null
   },
   {
     "slug": "sea-flow",

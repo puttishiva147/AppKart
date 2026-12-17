@@ -380,19 +380,19 @@
     "category": "Productivity",
     "platform": "Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
-    "visibility": "Not linked",
-    "repo": null,
+    "visibility": "Public",
+    "repo": "https://github.com/puttishiva147/Punchoo/tree/punchx/combined-app",
     "logo": "./punchx-current-icon.svg",
     "summary": "Unified Android product combining AssistX and Punchoo into one PUNCHX application.",
     "features": [
       "Unified AssistX and Punchoo product direction"
     ],
     "limitations": [
-      "The merged PUNCHX source repository and current APK release have not yet been verified for public listing."
+      "This is a debug-signed build, not a production-signed release."
     ],
     "version": null,
     "versionCode": null,
-    "versionSource": "Not verified",
+    "versionSource": "GitHub Actions successful combined APK build; debug build",
     "priority": "major",
     "id": "punchx",
     "aliases": [
@@ -409,33 +409,40 @@
     "platforms": [
       "Android"
     ],
-    "releaseStatus": "Coming Soon",
+    "releaseStatus": "Available",
     "keywords": [
       "assistant",
       "notifications",
       "quick actions"
     ],
-    "downloads": [],
+    "downloads": [
+      {
+        "platform": "Android",
+        "fileType": "APK",
+        "url": "https://github.com/puttishiva147/Punchoo/releases/download/appkart-latest/app-debug.apk",
+        "label": "PUNCHX combined debug APK"
+      }
+    ],
     "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
     "downloadConfig": {
       "appId": "punchx",
       "appName": "PUNCHX",
       "platform": "Android",
       "fileType": "APK",
-      "version": null,
-      "url": null,
-      "status": "coming-soon",
-      "note": "No official public PUNCHX repository or APK release was verified. The Flux Assist repository is not a PUNCHX source."
+      "version": "Debug build · 16 Dec 2026",
+      "url": "https://github.com/puttishiva147/Punchoo/releases/download/appkart-latest/app-debug.apk",
+      "status": "ready",
+      "note": "Combined PUNCHX debug APK built successfully from the punchx/combined-app branch. Debug-signed, not a production-signed release."
     },
     "officialWebsite": null,
-    "publicRepository": null,
+    "publicRepository": "https://github.com/puttishiva147/Punchoo",
     "screenshots": [],
     "lastUpdated": null,
-    "logoSource": "Current available Punchoo launcher icon (legacy source; PUNCHX-specific artwork not verified)",
-    "apkType": null,
-    "releaseChannel": null,
-    "releaseTag": null,
-    "releaseDate": null,
+    "logoSource": "Current available Punchoo launcher icon; dedicated PUNCHX artwork not verified",
+    "apkType": "debug",
+    "releaseChannel": "Debug build",
+    "releaseTag": "appkart-latest",
+    "releaseDate": "2026-12-16",
     "logoDark": true
   },
   {

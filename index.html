@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1019">
+<meta name="theme-color" content="#f5f7fb">
 <meta name="description" content="Discover applications from SHIVA TECHNOLOGIES GROUP. Explore verified product information, categories and official destinations in AppKart.">
 <link rel="canonical" href="https://appkart-bay.vercel.app/">
 <link rel="icon" href="./appkart-official-logo.svg" type="image/svg+xml">
@@ -98,6 +98,73 @@ html,body{background:var(--bg);color:var(--ink)}
 .featured-row{gap:15px}
 @media(max-width:760px){.app-card{padding:14px;min-height:225px}.card-main .app-icon{width:58px;height:58px}.app-name h3{font-size:13px}.card-description{font-size:11px;min-height:68px}}
 
+
+/* Clean Play Store-inspired marketplace layout */
+:root{color-scheme:light!important;--bg:#f5f7fb;--paper:#fff;--surface:#f0f3f8;--surface2:#e8edf5;--line:#e2e7ef;--ink:#20242c;--muted:#596273;--quiet:#737e90;--blue:#1769e0;--blue2:#3988f5;--cyan:#17a7cf;--orange:#e88a26;--shadow:0 2px 10px rgba(27,39,58,.06)}
+html,body,[data-theme=dark]{color-scheme:light!important;background:#f5f7fb!important;color:#20242c!important}
+body{background:#f5f7fb!important;color:#20242c!important}
+.topbar{background:#fff!important;border-bottom:1px solid #e6eaf0!important;backdrop-filter:none!important;box-shadow:0 1px 3px rgba(20,30,50,.04)!important}
+.top-inner{height:64px!important;gap:22px!important}
+.brand img{width:104px!important;height:40px!important}
+.top-search input{background:#f1f3f6!important;border:1px solid #edf0f4!important;color:#20242c!important;border-radius:24px!important;box-shadow:none!important}
+.top-search input:focus{background:#fff!important;border-color:#8ab4f8!important}
+.search-icon{color:#657080!important}
+.publisher-pill{background:#f4f6f9!important;color:#5b6574!important;border:0!important}
+.hero{padding:22px 0 18px!important}
+.hero-panel{min-height:0!important;padding:26px 30px!important;border:1px solid #e6eaf0!important;border-radius:18px!important;background:#fff!important;box-shadow:0 2px 8px rgba(25,39,60,.05)!important;grid-template-columns:1fr!important}
+.hero-panel:before,.hero-panel:after,.hero-art{display:none!important}
+.hero .eyebrow{color:#667085!important;margin-bottom:8px!important}
+.hero h1{font-size:clamp(28px,3.5vw,40px)!important;letter-spacing:-.04em!important;color:#20242c!important}
+.hero h1 span{color:#1769e0!important;background:none!important}
+.hero-copy{margin-top:9px!important;color:#5f6877!important;font-size:14px!important;max-width:680px!important}
+.hero-cta{margin-top:16px!important}
+.btn{background:#fff!important;color:#303846!important;border:1px solid #dfe4eb!important;border-radius:9px!important;box-shadow:none!important;backdrop-filter:none!important;min-height:40px!important}
+.btn.primary{background:#1769e0!important;color:#fff!important;border-color:#1769e0!important}
+.stats{gap:10px!important;margin-bottom:22px!important}
+.stat{background:#fff!important;border:1px solid #e6eaf0!important;border-radius:12px!important;box-shadow:none!important}
+.stat strong{color:#20242c!important}
+.stat span{color:#667085!important}
+.content-layout{grid-template-columns:200px minmax(0,1fr)!important;gap:20px!important}
+.sidebar{background:#fff!important;border:1px solid #e6eaf0!important;border-radius:14px!important;box-shadow:none!important}
+.side-nav button{color:#4c5665!important}
+.side-nav button[aria-pressed=true]{background:#eaf2ff!important;color:#1558bd!important;box-shadow:none!important}
+.side-nav button[aria-pressed=true] .side-icon{background:#d8e7ff!important;color:#1558bd!important}
+.side-icon{background:#f0f3f8!important}
+.side-help{background:#f6f8fb!important;border:1px solid #edf0f4!important}
+.section-head h2{font-size:21px!important;color:#20242c!important}
+.section-head p{color:#697386!important}
+.featured-row{display:flex!important;gap:14px!important;overflow-x:auto!important;overflow-y:hidden!important;padding:2px 2px 12px!important;margin-bottom:24px!important;scroll-snap-type:x mandatory!important;scrollbar-width:thin!important}
+.feature-card{flex:0 0 290px!important;min-height:164px!important;padding:16px!important;background:#fff!important;border:1px solid #e5e9f0!important;border-radius:14px!important;box-shadow:0 1px 4px rgba(20,30,50,.04)!important;scroll-snap-align:start!important}
+.feature-card:hover,.app-card:hover{transform:translateY(-2px)!important;box-shadow:0 5px 14px rgba(20,30,50,.08)!important;border-color:#cbd5e1!important}
+.feature-label,.category-label,.publisher-mini,.feature-info span{color:#687386!important}
+.feature-card p{color:#596273!important}
+.feature-open,.section-link,.launch-link{color:#1769e0!important}
+.app-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+.app-card{padding:16px!important;min-height:205px!important;background:#fff!important;border:1px solid #e5e9f0!important;border-radius:14px!important;box-shadow:0 1px 4px rgba(20,30,50,.04)!important}
+.card-main{gap:12px!important;margin:13px 0 10px!important}
+.card-main .app-icon,.app-icon{width:56px!important;height:56px!important;border-radius:14px!important}
+.app-icon{box-shadow:none!important;border:1px solid #edf0f4!important}
+.app-icon img{background:transparent!important;padding:3px!important;border:0!important}
+.app-name h3{font-size:14px!important;color:#20242c!important}
+.app-name p,.card-description{color:#596273!important}
+.card-description{font-size:11px!important;line-height:1.55!important;min-height:50px!important}
+.card-bottom{border-top:1px solid #edf0f4!important}
+.card-actions .launch-link,.card-actions .details-link{background:#f3f6fb!important;border:1px solid #e5eaf2!important;border-radius:8px!important;color:#185abc!important}
+.card-actions .launch-link{background:#eaf2ff!important;border-color:#d6e5ff!important}
+.status{background:#f1f3f6!important;color:#5e6878!important}
+.status.available{background:#e7f5ec!important;color:#137343!important}
+.status.development{background:#fff4df!important;color:#875400!important}
+.status.pending{background:#fff0eb!important;color:#a64d2b!important}
+.filter-select{background:#fff!important;color:#394252!important;border:1px solid #dfe4eb!important}
+.empty{background:#fff!important;border:1px dashed #cfd6e0!important}
+.footer{background:#fff!important;border-top:1px solid #e6eaf0!important}
+.footer-links a,.footer-brand p,.footer-inner{color:#626d7c!important}
+.mobile-nav{background:rgba(255,255,255,.97)!important;border:1px solid #e2e7ef!important;box-shadow:0 4px 18px rgba(20,30,50,.1)!important;backdrop-filter:none!important}
+.mobile-nav a{color:#596273!important}
+@media(max-width:1100px){.app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:760px){.top-inner{height:58px!important;gap:10px!important}.brand img{width:86px!important;height:34px!important}.hero{padding:14px 0!important}.hero-panel{padding:20px!important}.hero h1{font-size:30px!important}.hero-copy{font-size:12px!important}.content-layout{display:block!important}.sidebar{margin-bottom:16px!important}.featured-row{gap:10px!important}.feature-card{flex-basis:260px!important}.app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}.app-card{padding:12px!important;min-height:210px!important}.card-main .app-icon{width:52px!important;height:52px!important}.app-name h3{font-size:12px!important}.card-description{font-size:10px!important;min-height:54px!important}.card-bottom{gap:7px!important}.footer-inner{gap:12px!important}}
+@media(max-width:410px){.app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.app-card{padding:10px!important}.card-actions{gap:5px!important}.card-actions a{font-size:9px!important;padding:0 8px!important}}
+
 </style>
 </head>
 <body>
@@ -105,7 +172,7 @@ html,body{background:var(--bg);color:var(--ink)}
 <header class="topbar"><div class="shell top-inner">
 <a class="brand" href="./" aria-label="AppKart home"><img src="./appkart-official-logo.svg" alt="AppKart"></a>
 <div class="top-search"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search apps, tools and projects…" aria-label="Search applications" autocomplete="off"><span class="search-shortcut">⌘ K</span></div>
-<div class="top-actions"><a class="btn" href="https://apps-store-ezflexz.edgeone.dev/ezflexz-store.html" target="_blank" rel="noopener noreferrer">EZflexz Store ↗</a><span class="publisher-pill"><i class="publisher-dot"></i> STG collection</span></div>
+<div class="top-actions"><span class="publisher-pill"><i class="publisher-dot"></i> STG collection</span></div>
 </div></header>
 <main class="shell">
 <section class="hero"><div class="hero-panel">
@@ -116,14 +183,14 @@ html,body{background:var(--bg);color:var(--ink)}
 <div class="content-layout">
 <aside class="sidebar" aria-label="Application categories"><p class="side-title">Explore library</p><nav class="side-nav" id="categories"></nav><hr class="side-divider"><div class="side-help"><b>Built to be clear.</b><p>Release labels reflect the current product record. Unverified downloads stay disabled until an official link is supplied.</p></div></aside>
 <div class="main-column">
-<section id="featured"><div class="section-head"><div><h2>Featured picks</h2><p>Explore the flagship products in the collection</p></div><a class="section-link" href="https://apps-store-ezflexz.edgeone.dev/ezflexz-store.html" target="_blank" rel="noopener noreferrer">EZflexz Store ↗</a></div><div class="featured-row" id="featured-row"></div></section>
+<section id="featured"><div class="section-head"><div><h2>Featured apps</h2><p>Explore the flagship products in the collection</p></div></div><div class="featured-row" id="featured-row"></div></section>
 <section id="catalogue"><div class="section-head catalogue-head"><div><h2>Explore applications</h2><p id="catalogue-subtitle">Browse every listed product in one place</p></div><div class="catalogue-tools"><span class="result-count" id="count" aria-live="polite">Loading catalogue…</span><select class="filter-select" id="platform" aria-label="Filter by platform"><option value="">All platforms</option><option value="Android">Android</option><option value="Web">Web</option><option value="Android TV">Android TV</option><option value="Package">Package</option></select><select class="filter-select" id="install" aria-label="Filter by availability"><option value="">All availability</option><option value="apk">APK available</option><option value="web">Web app available</option></select><select class="filter-select" id="status" aria-label="Filter by release status"><option value="">All statuses</option><option>Available</option><option>In development</option><option>Download link pending</option><option>Coming Soon</option></select><select class="filter-select" id="sort" aria-label="Sort applications"><option value="featured">Featured first</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option><option value="newest">Recently updated</option></select></div></div>
 <div class="app-grid" id="apps-grid"></div><div class="empty" id="empty"><div class="empty-mark">⌕</div><h3>No matching applications</h3><p>Try another search or clear your filters.</p><button class="btn" id="clear-filters">Clear filters</button></div>
 </section>
 </div></div>
 </main>
 <footer class="footer"><div class="shell footer-inner"><div class="footer-brand"><img src="./appkart-official-logo.svg" alt="AppKart"><p>Published by SHIVA TECHNOLOGIES GROUP (STG)</p></div><nav class="footer-links"><a href="#catalogue">Applications</a><a href="#featured">Featured</a><a href="https://apps-store-ezflexz.edgeone.dev/ezflexz-store.html" target="_blank" rel="noopener noreferrer">EZflexz Store ↗</a></nav></div></footer>
-<nav class="mobile-nav" aria-label="Quick navigation"><a href="./"><b>⌂</b>Home</a><a href="#catalogue"><b>▦</b>Apps</a><a href="#featured"><b>✦</b>Featured</a><a href="https://apps-store-ezflexz.edgeone.dev/ezflexz-store.html" target="_blank" rel="noopener noreferrer"><b>↗</b>EZ Store</a></nav>
+<nav class="mobile-nav" aria-label="Quick navigation"><a href="./"><b>⌂</b>Home</a><a href="#catalogue"><b>▦</b>Apps</a><a href="#featured"><b>✦</b>Featured</a></nav>
 <script>
 const $=s=>document.querySelector(s);let apps=[],activeCategory="All Apps";
 const categoryList=["All Apps","AI & Intelligence","Productivity","Education","Security & Privacy","Communication","Entertainment","Utilities","Personalization","Developer Tools","Web Applications","Android Applications","Experimental Projects","Accessibility"];

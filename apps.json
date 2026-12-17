@@ -49,7 +49,7 @@
       "version": null,
       "url": null,
       "status": "pending",
-      "note": "The website is publicly accessible; the source repository is private and no public APK release was found."
+      "note": "Repository is private. No public APK download is available in AppKart."
     },
     "officialWebsite": "https://ezflexz.netlify.app/",
     "publicRepository": null,
@@ -119,7 +119,8 @@
       "fileType": "APK",
       "version": null,
       "url": null,
-      "status": "pending"
+      "status": "pending",
+      "note": "Repository is private. No public APK download is available in AppKart."
     },
     "officialWebsite": null,
     "publicRepository": null,
@@ -189,15 +190,15 @@
       "appName": "VEIL",
       "platform": "Android",
       "fileType": "APK",
-      "version": "4.5.6",
+      "version": null,
       "url": "https://github.com/puttishiva147/Veil-Privacy-Focused-/releases/download/appkart-latest/app-debug.apk",
       "status": "ready",
       "sizeBytes": 26525897,
       "releaseTag": "appkart-latest",
-      "releaseDate": "2026-12-07",
-      "releaseChannel": "Public GitHub release",
+      "releaseDate": "2026-12-16T13:18:16Z",
+      "releaseChannel": "Latest public APK",
       "debugSigned": true,
-      "note": "Debug-signed APK from the public GitHub release. Not a production-signed release."
+      "note": "Latest public GitHub APK asset uploaded 16 December 2026. Debug-signed build; not a production-signed Play Store release."
     },
     "officialWebsite": "https://puttishiva147.github.io/Veil-Privacy-Focused-/",
     "publicRepository": "https://github.com/puttishiva147/Veil-Privacy-Focused-",
@@ -205,13 +206,13 @@
     "logoDark": false,
     "releaseTag": "appkart-latest",
     "releaseDate": "2026-12-07",
-    "releaseChannel": "Public GitHub release"
+    "releaseChannel": "Latest public APK"
   },
   {
     "slug": "flexo-ai",
     "name": "Flexo AI",
     "category": "AI & Intelligence",
-    "platform": "Web + Android",
+    "platform": "Web app + Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Flexo-Ai",
@@ -271,17 +272,17 @@
     "downloadConfig": {
       "appId": "flexo-ai",
       "appName": "Flexo AI",
-      "platform": "Android",
+      "platform": "Web app + Android",
       "fileType": "APK",
       "version": null,
       "url": "https://github.com/puttishiva147/Flexo-Ai/releases/download/appkart-latest/app-debug.apk",
       "status": "ready",
       "sizeBytes": 10513808,
       "releaseTag": "appkart-latest",
-      "releaseDate": "2026-12-07",
-      "releaseChannel": "Public GitHub release",
+      "releaseDate": "2026-12-07T12:07:14Z",
+      "releaseChannel": "Latest public APK",
       "debugSigned": true,
-      "note": "Debug-signed APK from the public GitHub release. Not a production-signed release."
+      "note": "Public Android APK release asset uploaded 7 December 2026. Debug-signed build; web app remains available separately."
     },
     "officialWebsite": "https://flexoai.vercel.app/",
     "publicRepository": "https://github.com/puttishiva147/Flexo-Ai",
@@ -289,7 +290,7 @@
     "logoDark": false,
     "releaseTag": "appkart-latest",
     "releaseDate": "2026-12-07",
-    "releaseChannel": "Public GitHub release"
+    "releaseChannel": "Latest public APK"
   },
   {
     "slug": "campus-flow",
@@ -325,7 +326,7 @@
     "platforms": [
       "Android"
     ],
-    "releaseStatus": "Available",
+    "releaseStatus": "In development",
     "keywords": [
       "campus",
       "student",
@@ -338,15 +339,27 @@
       "appName": "Campus Flow",
       "platform": "Android",
       "fileType": "APK",
-      "version": "1.3.8",
+      "version": null,
       "url": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-public-debug.apk",
       "status": "ready",
       "sizeBytes": 76795536,
       "releaseTag": "preview",
-      "releaseDate": "2026-12-04",
+      "releaseDate": "2026-12-14T13:53:31Z",
       "releaseChannel": "Public preview",
       "debugSigned": true,
-      "note": "Public preview APK, debug-signed. The CI debug keystore is regenerated for each run; installing this preview may require uninstalling an older preview build first."
+      "note": "Two public preview APK variants are available. Both are debug-signed; select the intended audience build before installing.",
+      "variants": [
+        {
+          "label": "Public",
+          "url": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-public-debug.apk",
+          "fileName": "app-public-debug.apk"
+        },
+        {
+          "label": "Personal",
+          "url": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-personal-debug.apk",
+          "fileName": "app-personal-debug.apk"
+        }
+      ]
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/Campus-Flow-",
@@ -410,7 +423,8 @@
       "fileType": "APK",
       "version": null,
       "url": null,
-      "status": "pending"
+      "status": "pending",
+      "note": "Repository is private. No public APK download is available in AppKart."
     },
     "officialWebsite": null,
     "publicRepository": null,
@@ -553,10 +567,10 @@
       "status": "ready",
       "sizeBytes": 9568046,
       "releaseTag": "appkart-latest",
-      "releaseDate": "2026-12-07",
-      "releaseChannel": "Public GitHub release",
+      "releaseDate": "2026-12-15T15:14:17Z",
+      "releaseChannel": "Latest public APK",
       "debugSigned": true,
-      "note": "Debug-signed APK from the public GitHub release. Not a production-signed release."
+      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release."
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/SEA-FLOW-",
@@ -564,7 +578,7 @@
     "logoDark": true,
     "releaseTag": "appkart-latest",
     "releaseDate": "2026-12-07",
-    "releaseChannel": "Public GitHub release"
+    "releaseChannel": "Latest public APK"
   },
   {
     "slug": "vyom",
@@ -580,7 +594,7 @@
     "limitations": [
       "Public source, platform, feature details and release asset are not yet verified."
     ],
-    "version": "Build 127",
+    "version": "build-127",
     "versionCode": null,
     "versionSource": "Not verified",
     "priority": "major",
@@ -602,15 +616,15 @@
       "appName": "VYOM",
       "platform": "Android",
       "fileType": "APK",
-      "version": "Build 127",
+      "version": null,
       "url": "https://github.com/puttishiva147/Vyom/releases/download/build-127/app-debug.apk",
       "status": "ready",
       "sizeBytes": 8484111,
       "releaseTag": "build-127",
-      "releaseDate": "2026-12-16",
-      "releaseChannel": "Public GitHub release",
+      "releaseDate": "2026-12-16T12:56:59Z",
+      "releaseChannel": "Build 127",
       "debugSigned": true,
-      "note": "Latest public GitHub release asset checked on 16 December 2026."
+      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release."
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/Vyom",
@@ -620,7 +634,7 @@
     "apkType": "debug",
     "releaseTag": "build-127",
     "releaseDate": "2026-12-16",
-    "releaseChannel": "Public GitHub release"
+    "releaseChannel": "Build 127"
   },
   {
     "slug": "ntt",
@@ -686,15 +700,15 @@
       "appName": "NTT",
       "platform": "Android",
       "fileType": "APK",
-      "version": "2.1.3",
+      "version": null,
       "url": "https://github.com/puttishiva147/NTT-Not-That-Type/releases/download/appkart-latest/app-debug.apk",
       "status": "ready",
       "sizeBytes": 26490994,
       "releaseTag": "appkart-latest",
-      "releaseDate": "2026-12-07",
-      "releaseChannel": "Public GitHub release",
+      "releaseDate": "2026-12-15T15:18:49Z",
+      "releaseChannel": "Latest public APK",
       "debugSigned": true,
-      "note": "Debug-signed APK from the public GitHub release. Not a production-signed release."
+      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release."
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/NTT-Not-That-Type",
@@ -702,7 +716,7 @@
     "logoDark": false,
     "releaseTag": "appkart-latest",
     "releaseDate": "2026-12-07",
-    "releaseChannel": "Public GitHub release"
+    "releaseChannel": "Latest public APK"
   },
   {
     "slug": "votomark",
@@ -762,7 +776,7 @@
       "version": "1.0.0",
       "url": null,
       "status": "pending",
-      "note": "Public repository confirmed; no public APK release or downloadable workflow artifact found."
+      "note": "Public repository verified. No public APK release asset was found in the repository releases."
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/Votomark-",
@@ -819,7 +833,7 @@
     "platforms": [
       "Android"
     ],
-    "releaseStatus": "Download link pending",
+    "releaseStatus": "Available",
     "keywords": [
       "system UI",
       "overlay",
@@ -833,14 +847,19 @@
       "platform": "Android",
       "fileType": "APK",
       "version": null,
-      "url": null,
-      "status": "pending",
-      "note": "The public release asset is only 8,847 bytes and has not been verified as an installable APK. No download button is published until a valid APK is available."
+      "url": "https://github.com/puttishiva147/My-glass-/releases/download/appkart-latest/app-debug.apk",
+      "status": "ready",
+      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release.",
+      "releaseTag": "appkart-latest",
+      "releaseChannel": "Latest public APK",
+      "releaseDate": "2026-12-15T15:12:03Z",
+      "debugSigned": true
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/My-glass-",
     "lastUpdated": "2026-11-15T04:57:41Z",
-    "apkVerification": "Pending: release APK asset is only 8,847 bytes."
+    "apkVerification": "Pending: release APK asset is only 8,847 bytes.",
+    "releaseChannel": "Latest public APK"
   },
   {
     "slug": "unbound-launcher",
@@ -899,7 +918,8 @@
       "fileType": "APK",
       "version": "1.0",
       "url": null,
-      "status": "pending"
+      "status": "pending",
+      "note": "Repository is private. No public APK download is available in AppKart."
     },
     "officialWebsite": null,
     "publicRepository": null,
@@ -923,7 +943,7 @@
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "logo": null,
     "features": [],
-    "releaseStatus": "Coming Soon",
+    "releaseStatus": "In development",
     "keywords": [
       "operating system",
       "FLEXO"
@@ -938,7 +958,7 @@
       "version": null,
       "url": null,
       "status": "pending",
-      "note": "Public repository confirmed; no public APK release or downloadable workflow artifact found."
+      "note": "Public repository verified. No public APK release asset was found in the repository releases."
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/Flexo-OS",
@@ -1008,28 +1028,28 @@
       "appName": "Nexro Ultra",
       "platform": "Android",
       "fileType": "APK",
-      "version": "0.2.0",
+      "version": null,
       "url": "https://github.com/puttishiva147/Nexro-ultra-/releases/download/appkart-latest/app-debug.apk",
       "status": "ready",
       "sizeBytes": 10173452,
       "releaseTag": "appkart-latest",
-      "releaseDate": "2026-12-07",
-      "releaseChannel": "Public GitHub release",
+      "releaseDate": "2026-12-07T12:06:51Z",
+      "releaseChannel": "Latest public APK",
       "debugSigned": true,
-      "note": "Debug-signed APK from the public GitHub release. Not a production-signed release."
+      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release."
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/Nexro-ultra-",
     "lastUpdated": "2026-11-15T04:57:53Z",
     "releaseTag": "appkart-latest",
     "releaseDate": "2026-12-07",
-    "releaseChannel": "Public GitHub release"
+    "releaseChannel": "Latest public APK"
   },
   {
     "slug": "nexrotv",
     "name": "NexroTV",
     "category": "Entertainment",
-    "platform": "Android TV + Web",
+    "platform": "Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/NexroTV-",
@@ -1096,10 +1116,10 @@
       "status": "ready",
       "sizeBytes": 11864445,
       "releaseTag": "appkart-latest",
-      "releaseDate": "2026-12-07",
-      "releaseChannel": "Public GitHub release",
+      "releaseDate": "2026-12-07T12:05:18Z",
+      "releaseChannel": "Latest public APK",
       "debugSigned": true,
-      "note": "Debug-signed APK from the public GitHub release. Not a production-signed release."
+      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release."
     },
     "officialWebsite": "https://puttishiva147.github.io/NexroTV-/",
     "publicRepository": "https://github.com/puttishiva147/NexroTV-",
@@ -1107,7 +1127,7 @@
     "logoDark": false,
     "releaseTag": "appkart-latest",
     "releaseDate": "2026-12-07",
-    "releaseChannel": "Public GitHub release"
+    "releaseChannel": "Latest public APK"
   },
   {
     "slug": "shanti-jeewan",
@@ -1173,17 +1193,17 @@
       "status": "ready",
       "sizeBytes": 3595313,
       "releaseTag": "appkart-latest",
-      "releaseDate": "2026-12-07",
-      "releaseChannel": "Public GitHub release",
+      "releaseDate": "2026-12-15T15:13:41Z",
+      "releaseChannel": "Latest public APK",
       "debugSigned": true,
-      "note": "Debug-signed APK from the public GitHub release. Not a production-signed release."
+      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release."
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/Shanti-Jeewan",
     "lastUpdated": "2026-11-15T04:58:14Z",
     "releaseTag": "appkart-latest",
     "releaseDate": "2026-12-07",
-    "releaseChannel": "Public GitHub release"
+    "releaseChannel": "Latest public APK"
   },
   {
     "slug": "eagle-eye",
@@ -1242,7 +1262,8 @@
       "fileType": "Web",
       "version": null,
       "url": null,
-      "status": "pending"
+      "status": "pending",
+      "note": "Repository is private. No public APK download is available in AppKart."
     },
     "officialWebsite": null,
     "publicRepository": null,
@@ -1310,7 +1331,7 @@
     ],
     "platform": "Not verified",
     "platforms": [],
-    "visibility": "Unverified",
+    "visibility": "Not linked",
     "logo": null,
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "releaseStatus": "Coming Soon",
@@ -1349,7 +1370,7 @@
     ],
     "platform": "Not verified",
     "platforms": [],
-    "visibility": "Unverified",
+    "visibility": "Not linked",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "releaseStatus": "Coming Soon",
     "keywords": [
@@ -1386,11 +1407,11 @@
       "Utilities",
       "Experimental Projects"
     ],
-    "platform": "Not verified",
+    "platform": "Android",
     "platforms": [],
     "visibility": "Public",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
-    "releaseStatus": "In development",
+    "releaseStatus": "Available",
     "keywords": [
       "assistant",
       "utility"
@@ -1401,12 +1422,16 @@
     "downloadConfig": {
       "appId": "flux-assist",
       "appName": "Flux Assist",
-      "platform": "Not verified",
-      "fileType": "Web",
+      "platform": "Android",
+      "fileType": "APK",
       "version": null,
-      "url": null,
-      "status": "pending",
-      "note": "The linked public repository currently publishes a PUNCHX release APK, not a separately identified Flux Assist APK."
+      "url": "https://github.com/puttishiva147/Flux-assist-/releases/download/appkart-latest/app-debug.apk",
+      "status": "ready",
+      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release.",
+      "releaseTag": "appkart-latest",
+      "releaseChannel": "Latest public APK",
+      "releaseDate": "2026-12-14T14:01:51Z",
+      "debugSigned": true
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/Flux-assist-",
@@ -1415,7 +1440,9 @@
     "repo": "https://github.com/puttishiva147/Flux-assist-",
     "logo": "./unbound-original-logo.svg",
     "logoDark": true,
-    "logoSource": "Original repository launcher asset; same source image as Unbound Launcher"
+    "logoSource": "Original repository launcher asset; same source image as Unbound Launcher",
+    "apkType": "debug",
+    "releaseChannel": "Latest public APK"
   },
   {
     "id": "shiva-encyclopedia",
@@ -1430,7 +1457,7 @@
     ],
     "platform": "Not verified",
     "platforms": [],
-    "visibility": "Unverified",
+    "visibility": "Not linked",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "releaseStatus": "Coming Soon",
     "keywords": [
@@ -1469,7 +1496,7 @@
     ],
     "platform": "Not verified",
     "platforms": [],
-    "visibility": "Unverified",
+    "visibility": "Not linked",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "releaseStatus": "Coming Soon",
     "keywords": [

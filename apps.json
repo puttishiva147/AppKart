@@ -526,7 +526,7 @@
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Vyom",
-    "logo": null,
+    "logo": "./vyom-original-logo.svg",
     "summary": "Major standalone product. Public product details are not yet verified.",
     "features": [],
     "limitations": [
@@ -568,11 +568,12 @@
     "publicRepository": "https://github.com/puttishiva147/Vyom",
     "screenshots": [],
     "lastUpdated": null,
-    "logoSource": "No standalone logo asset found in the source repository",
+    "logoSource": "Official VYOM branding asset from puttishiva147/Vyom",
     "apkType": "debug",
     "releaseTag": "build-127",
     "releaseDate": "2026-12-16",
-    "releaseChannel": "Build 127"
+    "releaseChannel": "Build 127",
+    "logoDark": true
   },
   {
     "slug": "ntt",

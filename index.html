@@ -310,6 +310,12 @@ html{scroll-padding-top:12px}
 /* Keep AppKart identity/search header pinned; section links scroll naturally */
 .topbar{position:sticky!important;top:0!important;z-index:50!important}
 .section-nav{position:relative!important;top:auto!important;z-index:1!important}
+
+/* Tighten the AppKart wordmark's left inset: crop transparent padding inside its header slot */
+.brand{overflow:hidden!important}
+.brand img{width:calc(100% + 22px)!important;max-width:none!important;transform:translateX(-22px)!important;transform-origin:left center!important}
+@media(max-width:760px){.brand img{width:calc(100% + 17px)!important;transform:translateX(-17px)!important}}
+
 </style>
 </head>
 <body>

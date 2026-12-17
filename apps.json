@@ -665,7 +665,7 @@
     "platform": "Android",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Private",
-    "logo": "./unbound-original-logo.svg",
+    "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20108%20108%22%3E%3Crect%20width%3D%22108%22%20height%3D%22108%22%20rx%3D%2224%22%20fill%3D%22%2308080A%22%2F%3E%3Cpath%20d%3D%22M29%2032%2044%2038V68L29%2076Z%22%20fill%3D%22%23E6E6EB%22%2F%3E%3Cpath%20d%3D%22M44%2038%2048%2040V70L44%2068Z%22%20fill%3D%22%23B8B8C2%22%2F%3E%3Cpath%20d%3D%22M44%2068%2048%2070%2058%2082%2052%2078Z%22%20fill%3D%22%23585862%22%2F%3E%3Cpath%20d%3D%22M52%2078%2058%2082V74L48%2070Z%22%20fill%3D%22%237A7A85%22%2F%3E%3Cpath%20d%3D%22M58%2074V32L64%2036V77Z%22%20fill%3D%22%239C9CA8%22%2F%3E%3Cpath%20d%3D%22M64%2036%2079%2030V72L64%2077Z%22%20fill%3D%22%23D2D2DA%22%2F%3E%3C%2Fsvg%3E",
     "summary": "Customizable Android home-screen and system-control experience built with Kotlin and Jetpack Compose.",
     "features": [
       "Customizable home screen and app placement",
@@ -685,7 +685,7 @@
     "versionSource": "Repository README",
     "lastPushedAt": null,
     "screenshots": [],
-    "logoSource": "Original repository launcher asset",
+    "logoSource": "Official Unbound Launcher icon reconstructed from the repository's ic_launcher_foreground.xml and ic_launcher_background.xml",
     "logoDark": true,
     "priority": "secondary",
     "id": "unbound-launcher",

@@ -682,14 +682,12 @@
       "Assistive floating control and capability checks"
     ],
     "limitations": [
-      "The repository describes an Android application foundation, not unrestricted system control.",
-      "Privileged and user-granted capabilities must be enabled by the device owner.",
-      "OEM and Android-version restrictions affect individual system actions."
+      "APK link supplied by publisher; signing, version and integrity have not been independently verified."
     ],
-    "version": "1.0",
-    "versionCode": 1,
+    "version": "Not verified",
+    "versionCode": null,
     "minAndroid": "Android 7.0 (API 24)+",
-    "versionSource": "Repository README",
+    "versionSource": "Not verified — publisher-provided Google Drive APK",
     "lastPushedAt": null,
     "screenshots": [],
     "logoSource": "Official Unbound Launcher icon reconstructed from the repository's ic_launcher_foreground.xml and ic_launcher_background.xml",
@@ -707,28 +705,38 @@
     "platforms": [
       "Android"
     ],
-    "releaseStatus": "In development",
+    "releaseStatus": "Available",
     "keywords": [
       "launcher",
       "home screen",
       "Android"
     ],
-    "downloads": [],
+    "downloads": [
+      {
+        "platform": "Android",
+        "fileType": "APK",
+        "url": "https://drive.google.com/uc?export=download&id=1PPl1AHzWykQfmjfYkoIL4XoT4RB_beES",
+        "label": "Unbound Launcher APK"
+      }
+    ],
     "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
     "downloadConfig": {
       "appId": "unbound-launcher",
       "appName": "Unbound Launcher",
       "platform": "Android",
       "fileType": "APK",
-      "version": "1.0",
-      "url": null,
-      "status": "pending",
-      "note": "Repository is private. No public APK download is available in AppKart."
+      "version": "User-provided APK",
+      "url": "https://drive.google.com/uc?export=download&id=1PPl1AHzWykQfmjfYkoIL4XoT4RB_beES",
+      "status": "ready",
+      "note": "APK download link supplied by the publisher. Debug/release signing and APK integrity have not been independently verified."
     },
     "officialWebsite": null,
     "publicRepository": null,
     "lastUpdated": null,
-    "repo": "https://github.com/puttishiva147/Unbound-"
+    "repo": "https://github.com/puttishiva147/Unbound-",
+    "releaseChannel": "APK download",
+    "apkType": "Not verified",
+    "releaseDate": null
   },
   {
     "slug": "nexro-ultra",

@@ -326,7 +326,7 @@
     "platforms": [
       "Android"
     ],
-    "releaseStatus": "In development",
+    "releaseStatus": "Available",
     "keywords": [
       "campus",
       "student",
@@ -352,12 +352,14 @@
         {
           "label": "Public",
           "url": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-public-debug.apk",
-          "fileName": "app-public-debug.apk"
+          "fileName": "app-public-debug.apk",
+          "sizeBytes": 76795536
         },
         {
           "label": "Personal",
           "url": "https://github.com/puttishiva147/Campus-Flow-/releases/download/preview/app-personal-debug.apk",
-          "fileName": "app-personal-debug.apk"
+          "fileName": "app-personal-debug.apk",
+          "sizeBytes": 76795536
         }
       ]
     },
@@ -828,7 +830,7 @@
     "platforms": [
       "Android"
     ],
-    "releaseStatus": "Available",
+    "releaseStatus": "Download link pending",
     "keywords": [
       "system UI",
       "overlay",
@@ -842,9 +844,9 @@
       "platform": "Android",
       "fileType": "APK",
       "version": null,
-      "url": "https://github.com/puttishiva147/My-glass-/releases/download/appkart-latest/app-debug.apk",
-      "status": "ready",
-      "note": "Public GitHub release asset. This APK is debug-signed; it is not a production-signed Google Play release.",
+      "url": null,
+      "status": "pending",
+      "note": "The public GitHub release lists an app-debug.apk of only 8,847 bytes. This is unusually small for an installable Android app and has not been validated as a working APK, so AppKart is withholding the download until the asset is verified.",
       "releaseTag": "appkart-latest",
       "releaseChannel": "Latest public APK",
       "releaseDate": "2026-12-15T15:12:03Z",
@@ -1426,7 +1428,8 @@
       "releaseTag": "appkart-latest",
       "releaseChannel": "Latest public APK",
       "releaseDate": "2026-12-14T14:01:51Z",
-      "debugSigned": true
+      "debugSigned": true,
+      "sizeBytes": 22700196
     },
     "officialWebsite": null,
     "publicRepository": "https://github.com/puttishiva147/Flux-assist-",

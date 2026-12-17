@@ -382,7 +382,7 @@
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
     "visibility": "Not linked",
     "repo": null,
-    "logo": null,
+    "logo": "./punchx-current-icon.svg",
     "summary": "Unified Android product combining AssistX and Punchoo into one PUNCHX application.",
     "features": [
       "Unified AssistX and Punchoo product direction"
@@ -431,11 +431,12 @@
     "publicRepository": null,
     "screenshots": [],
     "lastUpdated": null,
-    "logoSource": "No standalone PUNCHX logo asset found; legacy source repositories do not establish a PUNCHX mark",
+    "logoSource": "Current available Punchoo launcher icon (legacy source; PUNCHX-specific artwork not verified)",
     "apkType": null,
     "releaseChannel": null,
     "releaseTag": null,
-    "releaseDate": null
+    "releaseDate": null,
+    "logoDark": true
   },
   {
     "slug": "sea-flow",

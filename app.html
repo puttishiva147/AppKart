@@ -135,6 +135,13 @@ main{padding:30px 0 68px!important}
 .brand{background:#080b11!important;border:1px solid rgba(255,255,255,.16)!important;box-shadow:0 3px 12px rgba(0,0,0,.28)!important;padding:4px 7px!important}
 .brand img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;mix-blend-mode:normal!important;border-radius:6px!important}
 
+
+/* Respect each product's original logo contrast */
+.app-icon img.logo-dark{background:#101a29!important;border-color:rgba(255,255,255,.12)!important}
+.app-icon img.logo-light{background:#fff!important;border-color:#edf0f5!important}
+.app-icon img{display:block;object-fit:contain!important}
+.app-icon:has(img.logo-dark){background:#101a29!important;border-color:#34445a!important}
+
 </style>
 </head>
 <body>
@@ -147,7 +154,7 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const palette=["208","192","24","265","225","32","175","245","285","15","215","335","185","45","230","300"];
 function hueFor(name){let n=0;for(const c of String(name||""))n=(n*31+c.charCodeAt(0))>>>0;return palette[n%palette.length]}
 function initials(name){return String(name||"App").split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join("").toUpperCase()}
-function appIcon(p){const img=p.logo?'<img src="'+esc(p.logo)+'" alt="'+esc(p.name)+' logo" onerror="this.remove();this.parentElement.insertAdjacentHTML(\'beforeend\',\'<span class=&quot;app-monogram&quot;>'+esc(initials(p.name))+'</span>\')">':'<span class="app-monogram">'+esc(initials(p.name))+'</span>';return '<span class="app-icon" style="--hue:'+hueFor(p.name)+'">'+img+'</span>'}
+function appIcon(p){const logoClass=p.logoDark?"logo-dark":"logo-light";const img=p.logo?'<img class="'+logoClass+'" src="'+esc(p.logo)+'" alt="'+esc(p.name)+' official logo" decoding="async" onerror="this.remove();this.parentElement.insertAdjacentHTML(\'beforeend\',\'<span class=&quot;app-monogram&quot;>'+esc(initials(p.name))+'</span>\')">':'<span class="app-monogram">'+esc(initials(p.name))+'</span>';return '<span class="app-icon" style="--hue:'+hueFor(p.name)+'">'+img+'</span>'}
 function safeLink(url,label,primary=false){if(!url)return "";try{const u=new URL(url);if(u.protocol!=="https:")return "";return '<a class="btn '+(primary?"primary":"")+'" href="'+esc(u.href)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>'}catch{return ""}}
 function releaseClass(p){const s=(p.releaseStatus||"").toLowerCase();return s==="available"?"available":s==="in development"?"development":s.includes("pending")?"pending":""}
 function formatBytes(n){if(!Number.isFinite(Number(n))||Number(n)<=0)return "Not verified";const units=["B","KB","MB","GB"];let v=Number(n),i=0;while(v>=1024&&i<units.length-1){v/=1024;i++}return v.toFixed(i===0?0:1)+" "+units[i]}

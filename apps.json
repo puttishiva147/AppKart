@@ -1486,37 +1486,46 @@
     "name": "EZflexz Store",
     "slug": "ezflexz-store",
     "priority": "secondary",
-    "summary": "EZflexz Store project. Public catalogue and release details have not yet been verified.",
+    "summary": "The official EZflexz Store — discover and access applications and digital products from the EZflexz ecosystem.",
     "category": "Productivity",
     "categories": [
       "Productivity",
       "Web Applications"
     ],
-    "platform": "Not verified",
-    "platforms": [],
-    "visibility": "Not linked",
+    "platform": "Web app",
+    "platforms": [
+      "Web"
+    ],
+    "visibility": "Public",
     "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
-    "releaseStatus": "Coming Soon",
+    "releaseStatus": "Available",
     "keywords": [
       "store",
       "EZflexz"
     ],
-    "features": [],
+    "features": [
+      "Central app and product discovery",
+      "Product information and screenshots where available",
+      "Direct access to official product destinations"
+    ],
     "downloads": [],
     "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
     "downloadConfig": {
       "appId": "ezflexz-store",
       "appName": "EZflexz Store",
-      "platform": "Not verified",
+      "platform": "Web",
       "fileType": "Web",
       "version": null,
-      "url": null,
-      "status": "coming-soon"
+      "url": "https://apps-store-ezflexz.edgeone.dev/ezflexz-store.html",
+      "status": "ready",
+      "note": "Official EZflexz Store website."
     },
-    "officialWebsite": null,
+    "officialWebsite": "https://apps-store-ezflexz.edgeone.dev/ezflexz-store.html",
     "publicRepository": null,
     "screenshots": [],
     "lastUpdated": null,
-    "logoSource": "No separate official store logo asset or repository found"
+    "logoSource": "No separate official store logo asset or repository found",
+    "website": "https://apps-store-ezflexz.edgeone.dev/ezflexz-store.html",
+    "detailedDescription": "EZflexz Store is the central destination for exploring apps and digital products from the EZflexz ecosystem. Open the official store to browse its current catalogue, product information and available downloads."
   }
 ]

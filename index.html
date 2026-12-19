@@ -410,6 +410,11 @@ html{scroll-padding-top:12px}
 .ezflexz-promo-action{overflow:visible!important}
 .ezflexz-promo-logo{display:block!important;border:0!important;border-radius:20px!important;overflow:hidden!important;clip-path:inset(0 round 20px)!important;-webkit-clip-path:inset(0 round 20px)!important;mask-image:radial-gradient(white,black)!important;-webkit-mask-image:-webkit-radial-gradient(white,black)!important;box-shadow:none!important}
 @media(max-width:760px){.ezflexz-promo-logo{border-radius:18px!important;clip-path:inset(0 round 18px)!important;-webkit-clip-path:inset(0 round 18px)!important}}
+
+/* Real rounded clipping container around the black EZFLEXZ logo artwork */
+.ezflexz-logo-frame{display:block;flex:0 1 310px;width:min(100%,310px);height:78px;border-radius:20px!important;overflow:hidden!important;isolation:isolate;clip-path:inset(0 round 20px)!important;-webkit-clip-path:inset(0 round 20px)!important;background:#020713;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.ezflexz-logo-frame img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:contain!important;object-position:center!important;border:0!important;border-radius:0!important;clip-path:none!important;-webkit-clip-path:none!important;box-shadow:none!important;margin:0!important}
+@media(max-width:760px){.ezflexz-logo-frame{flex-basis:240px;width:min(100%,240px);height:60px;border-radius:18px!important;clip-path:inset(0 round 18px)!important;-webkit-clip-path:inset(0 round 18px)!important}}
 </style>
 <script type="application/ld+json">
 {
@@ -461,7 +466,7 @@ html{scroll-padding-top:12px}
 </div></section>
 <section class="ezflexz-promo" id="ezflexz-promo" aria-label="EZflexz promotion">
 <div class="ezflexz-promo-copy"><p class="ezflexz-promo-label">Featured brand · EZflexz</p><h2>Your first action film-style video is on us.</h2><p>Order your first video free with EZFLEXZ. Use promo code <strong class="ezflexz-code">EZFLEXZ10</strong> at checkout and bring your action-film idea to life.</p></div>
-<div class="ezflexz-promo-action"><img class="ezflexz-promo-logo" src="./ezflexz-original-logo.svg" alt="EZFLEXZ official logo" loading="lazy"><a class="ezflexz-promo-button" href="https://ezflexz.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Explore the official EZflexz website">Claim your free video <span aria-hidden="true">↗</span></a><small class="ezflexz-promo-note">Official EZflexz website</small></div>
+<div class="ezflexz-promo-action"><span class="ezflexz-logo-frame"><img class="ezflexz-promo-logo" src="./ezflexz-original-logo.svg" alt="EZFLEXZ official logo" loading="lazy"></span><a class="ezflexz-promo-button" href="https://ezflexz.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Explore the official EZflexz website">Claim your free video <span aria-hidden="true">↗</span></a><small class="ezflexz-promo-note">Official EZflexz website</small></div>
 </section>
 <div class="stats" aria-label="Catalogue statistics"><div class="stat"><i class="stat-mark"></i><strong id="total">—</strong><span>applications</span></div><div class="stat"><i class="stat-mark"></i><strong id="major">—</strong><span>major products</span></div><div class="stat"><i class="stat-mark"></i><strong id="available">—</strong><span>available now</span></div></div>
 <div class="content-layout">

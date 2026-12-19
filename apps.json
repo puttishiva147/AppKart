@@ -903,8 +903,8 @@
     "visibility": "Public",
     "repo": "https://github.com/puttishiva147/Vyom-Plus",
     "publicRepository": "https://github.com/puttishiva147/Vyom-Plus",
-    "logo": "./vyom-original-logo.svg",
-    "logoSource": "Shared official VYOM brand asset; VYOM+ is the Android companion product",
+    "logo": "./vyom-plus-official-logo.svg",
+    "logoSource": "Official VYOM+ logo from the VYOM-Plus repository (vyom-logo.svg)",
     "summary": "Android companion app for the VYOM platform, designed to stay synchronized with the main VYOM experience and provide mobile-specific access.",
     "features": [
       "Android companion experience for the VYOM platform",

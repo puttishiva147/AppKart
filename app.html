@@ -253,6 +253,19 @@ main{padding:30px 0 68px!important}
 
 
 .ezflexz-code{display:inline-flex;align-items:center;margin:2px 3px;padding:4px 9px;border:1px dashed rgba(117,174,255,.58);border-radius:6px;background:rgba(37,112,224,.12);color:#dceaff;font:800 11px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;white-space:nowrap}
+
+/* Final mobile-safe EZflexz campaign treatment: no card, no logo tile */
+.ezflexz-ad{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(220px,320px)!important;align-items:center!important;gap:30px!important;margin:22px 0 32px!important;padding:32px 28px!important;border:0!important;border-radius:0!important;background:radial-gradient(ellipse at 82% 50%,rgba(30,103,226,.25),transparent 38%),linear-gradient(112deg,#07101f 0%,#0b1a31 55%,#071326 100%)!important;box-shadow:none!important;overflow:hidden!important;color:#fff!important}
+.ezflexz-ad:before,.ezflexz-ad:after{display:none!important}
+.ezflexz-ad h2{color:#fff!important;font-size:clamp(25px,3.3vw,38px)!important;line-height:1.12!important;letter-spacing:-.045em!important}
+.ezflexz-ad p{color:#c2d0e4!important;font-size:13px!important;line-height:1.7!important}
+.ezflexz-ad-label{color:#8dbbff!important}
+.ezflexz-ad-logo{width:min(100%,310px)!important;height:78px!important;object-fit:contain!important;mix-blend-mode:screen!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.ezflexz-ad-action{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important}
+.ezflexz-code{display:inline-flex!important;padding:5px 10px!important;border:1px dashed rgba(145,190,255,.6)!important;border-radius:5px!important;background:rgba(55,119,220,.16)!important;color:#fff!important;font:800 12px ui-monospace,monospace!important;letter-spacing:.08em!important}
+.ezflexz-ad-button{border-radius:999px!important;min-height:44px!important;padding:0 20px!important;font-weight:800!important}
+@media(max-width:760px){.ezflexz-ad{grid-template-columns:1fr!important;gap:17px!important;padding:25px 20px!important;margin:18px 0 25px!important}.ezflexz-ad h2{font-size:29px!important}.ezflexz-ad-action{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:12px!important}.ezflexz-ad-logo{width:48%!important;max-width:220px!important;height:54px!important;object-position:left center!important}.ezflexz-ad-button{white-space:normal!important;text-align:center!important;max-width:52%!important;padding:0 13px!important;font-size:11px!important}}
+
 </style>
 </head>
 <body>

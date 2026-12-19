@@ -917,9 +917,9 @@
       "APK is debug-signed and intended for testing; it is not a production-signed Google Play release.",
       "TV Connect requires a compatible VYOM device and network pairing for remote-control features."
     ],
-    "version": "Latest successful build (17 Dec 2026)",
+    "version": "Build #53 · 19 Dec 2026",
     "versionCode": null,
-    "versionSource": "GitHub Actions successful build run 50038162437",
+    "versionSource": "GitHub Actions successful build #53, commit 82e9868fd914ca7c6fe442957bfa3e52aaa915ec",
     "priority": "secondary",
     "categories": [
       "Productivity & Personalization",
@@ -948,27 +948,27 @@
       "appName": "VYOM+",
       "platform": "Android",
       "fileType": "APK",
-      "version": "Latest successful build (17 Dec 2026)",
+      "version": "Build #53 · 19 Dec 2026",
       "url": "https://github.com/puttishiva147/Vyom-Plus/releases/download/appkart-latest/app-debug.apk",
       "status": "ready",
       "releaseTag": "appkart-latest",
-      "releaseDate": "2026-12-17T11:06:22Z",
-      "releaseChannel": "Latest public APK",
+      "releaseDate": "2026-12-19T10:31:15Z",
+      "releaseChannel": "Latest successful build",
       "debugSigned": true,
-      "note": "Latest successful VYOM+ debug APK from GitHub Actions run 50038162437, published as a public GitHub release asset. Debug-signed; not a production-signed Google Play release."
+      "note": "Build #53 completed successfully. The AppKart public release asset is being refreshed automatically by the VYOM+ build workflow. Debug-signed; not a production-signed Google Play release."
     },
     "officialWebsite": null,
-    "lastUpdated": "2026-12-17T11:06:22Z",
+    "lastUpdated": "2026-12-19T10:31:15Z",
     "apkType": "debug",
-    "workflowUrl": "https://github.com/puttishiva147/Vyom-Plus/actions/runs/50038162437",
+    "workflowUrl": "https://github.com/puttishiva147/Vyom-Plus/actions/runs/50476449483",
     "artifact": {
       "name": "Vyom-Plus-debug-apk",
-      "kind": "debug APK artifact ZIP",
-      "artifactId": 17106983125,
-      "createdAt": "2026-12-17T11:06:22Z",
-      "runUrl": "https://github.com/puttishiva147/Vyom-Plus/actions/runs/50038162437"
+      "kind": "debug APK workflow artifact",
+      "artifactId": 17305117376,
+      "createdAt": "2026-12-19T10:31:12Z",
+      "runUrl": "https://github.com/puttishiva147/Vyom-Plus/actions/runs/50476449483"
     },
     "logoDark": true,
-    "releaseChannel": "Latest public APK"
+    "releaseChannel": "Latest successful build"
   }
 ]

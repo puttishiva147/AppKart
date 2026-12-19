@@ -904,8 +904,8 @@
     "repo": "https://github.com/puttishiva147/Vyom-Plus",
     "publicRepository": "https://github.com/puttishiva147/Vyom-Plus",
     "logo": "./vyom-plus-official-logo.svg",
-    "logoSource": "Official VYOM+ logo from the VYOM-Plus repository (vyom-logo.svg)",
-    "summary": "Android companion app for the VYOM platform, designed to stay synchronized with the main VYOM experience and provide mobile-specific access.",
+    "logoSource": "Official VYOM+ Android launcher icon reconstructed directly from the repository's ic_launcher_foreground.xml and ic_launcher_background.xml (not the VYOM platform logo).",
+    "summary": "VYOM+ is the native Android companion app for VYOM, combining a phone launcher experience with TV Connect controls for a paired VYOM device.",
     "features": [
       "Android companion experience for the VYOM platform",
       "Separate Branch 1, Branch 2 and Branch 3 profiles",
@@ -914,12 +914,12 @@
       "Two-way synchronization with the main VYOM platform"
     ],
     "limitations": [
-      "Requires the main VYOM platform for the connected companion experience.",
-      "Latest APK is currently available as a GitHub Actions artifact, not a public release asset; a public direct-download URL is not yet available."
+      "APK is debug-signed and intended for testing; it is not a production-signed Google Play release.",
+      "TV Connect requires a compatible VYOM device and network pairing for remote-control features."
     ],
-    "version": null,
+    "version": "Latest successful build (17 Dec 2026)",
     "versionCode": null,
-    "versionSource": "Not verified from a published release",
+    "versionSource": "GitHub Actions successful build run 50038162437",
     "priority": "secondary",
     "categories": [
       "Productivity & Personalization",
@@ -928,23 +928,34 @@
     "platforms": [
       "Android"
     ],
-    "releaseStatus": "Build artifact available; public APK download pending",
+    "releaseStatus": "Available",
     "keywords": [
       "VYOM companion",
       "Android",
       "profiles",
       "desktop sync"
     ],
-    "downloads": [],
+    "downloads": [
+      {
+        "platform": "Android",
+        "fileType": "APK",
+        "url": "https://github.com/puttishiva147/Vyom-Plus/releases/download/appkart-latest/app-debug.apk",
+        "label": "Download VYOM+ APK"
+      }
+    ],
     "downloadConfig": {
       "appId": "vyom-plus",
       "appName": "VYOM+",
       "platform": "Android",
       "fileType": "APK",
-      "version": null,
-      "url": null,
-      "status": "pending",
-      "note": "Latest debug APK is available in GitHub Actions artifact Vyom-Plus-debug-apk (run 50038162437). It must be published as a public release asset before AppKart can provide a direct APK download."
+      "version": "Latest successful build (17 Dec 2026)",
+      "url": "https://github.com/puttishiva147/Vyom-Plus/releases/download/appkart-latest/app-debug.apk",
+      "status": "ready",
+      "releaseTag": "appkart-latest",
+      "releaseDate": "2026-12-17T11:06:22Z",
+      "releaseChannel": "Latest public APK",
+      "debugSigned": true,
+      "note": "Latest successful VYOM+ debug APK from GitHub Actions run 50038162437, published as a public GitHub release asset. Debug-signed; not a production-signed Google Play release."
     },
     "officialWebsite": null,
     "lastUpdated": "2026-12-17T11:06:22Z",
@@ -957,6 +968,7 @@
       "createdAt": "2026-12-17T11:06:22Z",
       "runUrl": "https://github.com/puttishiva147/Vyom-Plus/actions/runs/50038162437"
     },
-    "logoDark": true
+    "logoDark": true,
+    "releaseChannel": "Latest public APK"
   }
 ]

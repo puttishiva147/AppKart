@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Prism Workspace logo">
+  <rect width="128" height="128" rx="28" fill="#11110F"/>
+  <path d="M27 88 53 28l24 60H27Z" fill="#D8D5CC"/>
+  <path d="m53 28 48 60H77L53 28Z" fill="#FF5C28"/>
+  <path d="m27 88 50 0 24 0H27Z" fill="#77766F"/>
+  <path d="m53 28 24 60-24-14-14 14Z" fill="#F4F1EA" opacity=".92"/>
+  <path d="m27 88 26-60 24 60" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linejoin="round" opacity=".8"/>
+</svg>

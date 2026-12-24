@@ -970,5 +970,87 @@
     },
     "logoDark": true,
     "releaseChannel": "Latest successful build"
+  },
+  {
+    "slug": "prism-workspace",
+    "id": "prism-workspace",
+    "name": "Prism Workspace",
+    "category": "Productivity",
+    "categories": [
+      "Productivity",
+      "AI & Intelligence",
+      "Utilities",
+      "Android Applications"
+    ],
+    "platform": "Android",
+    "platforms": [
+      "Android"
+    ],
+    "developer": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "publisher": "SHIVA TECHNOLOGIES GROUP (STG)",
+    "visibility": "Public",
+    "repo": "https://github.com/puttishiva147/prism-workspace",
+    "publicRepository": "https://github.com/puttishiva147/prism-workspace",
+    "logo": "./prism-workspace-official-logo.svg",
+    "logoDark": true,
+    "logoSource": "AppKart Prism Workspace catalogue mark, aligned with the official Prism Workspace visual identity",
+    "summary": "A multi-AI Android workspace for running independent signed-in account windows, switching between them, and arranging multiple AI services side by side.",
+    "features": [
+      "Independent per-window account sessions with isolated cookies and web storage",
+      "Save signed-in windows to the Home Shortcuts screen and restore them later",
+      "Closing the app preserves saved windows and account sessions",
+      "Freeform floating windows with drag, resize, minimize and arrange controls",
+      "Two-, three- and four-pane split-screen layouts",
+      "Supports Claude, ChatGPT, Gemini, Perplexity, Grok, DeepSeek, Copilot and Mistral"
+    ],
+    "limitations": [
+      "Requires Android 8.0 (API 26) or later.",
+      "Physical-device verification of account sign-in persistence and split-screen behaviour remains the user's final device check."
+    ],
+    "version": "2.1.0",
+    "versionCode": 3,
+    "minAndroid": "Android 8.0 (API 26)+",
+    "versionSource": "Prism Workspace GitHub v2.1.0 release notes",
+    "releaseUrl": "https://github.com/puttishiva147/prism-workspace/releases/tag/v2.1.0",
+    "releaseTag": "v2.1.0",
+    "releaseDate": "2026-12-24",
+    "releaseChannel": "Latest release",
+    "releaseStatus": "Available",
+    "priority": "major",
+    "keywords": [
+      "multi AI",
+      "multiple accounts",
+      "AI workspace",
+      "split screen",
+      "independent sessions",
+      "floating windows"
+    ],
+    "screenshots": [],
+    "downloads": [
+      {
+        "platform": "Android",
+        "fileType": "APK",
+        "url": "https://github.com/puttishiva147/prism-workspace/raw/releases/PrismWorkspace-release.apk",
+        "label": "Prism Workspace v2.1.0 APK"
+      }
+    ],
+    "downloadConfig": {
+      "appId": "prism-workspace",
+      "appName": "Prism Workspace",
+      "platform": "Android",
+      "fileType": "APK",
+      "version": "2.1.0",
+      "versionCode": 3,
+      "url": "https://github.com/puttishiva147/prism-workspace/raw/releases/PrismWorkspace-release.apk",
+      "status": "ready",
+      "sizeBytes": 1767817,
+      "releaseTag": "v2.1.0",
+      "releaseDate": "2026-12-24",
+      "releaseChannel": "Latest release",
+      "debugSigned": false,
+      "note": "Signed release APK from the Prism Workspace v2.1.0 release notes (APK signature scheme v2 verified by the project release)."
+    },
+    "officialWebsite": null,
+    "lastUpdated": "2026-12-24T03:26:51Z"
   }
 ]

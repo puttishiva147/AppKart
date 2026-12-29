@@ -1052,5 +1052,66 @@
     },
     "officialWebsite": null,
     "lastUpdated": "2026-12-24T03:26:51Z"
+  },
+  {
+    "slug": "briick",
+    "id": "briick",
+    "name": "Briick",
+    "category": "Business & Collaboration",
+    "categories": [
+      "Business & Collaboration",
+      "Productivity",
+      "Startup Ecosystem"
+    ],
+    "platform": "Web · Android · iOS",
+    "platforms": [
+      "Web",
+      "Android",
+      "iOS"
+    ],
+    "developer": "Briick",
+    "publisher": "Briick",
+    "visibility": "Private",
+    "repo": "https://github.com/puttishiva147/Briick",
+    "logo": "./briick-logo.jpg",
+    "logoSource": "Official Briick logo copied from the canonical Briick repository assets; original artwork preserved.",
+    "summary": "A company-building and collaboration platform for founders, teams, partners and contributors, bringing company discovery, workspaces, contribution records, proposals, milestones, resources and governance workflows into one product.",
+    "features": [
+      "Company discovery",
+      "Team workspaces",
+      "Contribution records",
+      "Proposals and milestones",
+      "Shared resources",
+      "Governance workflows"
+    ],
+    "limitations": [
+      "In development; availability and feature readiness are not yet publicly verified.",
+      "No public app download is offered."
+    ],
+    "priority": "major",
+    "releaseStatus": "In development",
+    "keywords": [
+      "Briick",
+      "company building",
+      "collaboration",
+      "founders",
+      "teams",
+      "startups"
+    ],
+    "screenshots": [],
+    "downloads": [],
+    "downloadConfig": {
+      "appId": "briick",
+      "appName": "Briick",
+      "platform": "Web · Android · iOS",
+      "fileType": "None",
+      "version": null,
+      "url": null,
+      "status": "unavailable",
+      "note": "Briick is listed for product discovery only. No APK or app package is published or hosted by AppKart."
+    },
+    "officialWebsite": null,
+    "publicRepository": null,
+    "lastUpdated": "2026-12-27T16:32:30Z"
   }
 ]

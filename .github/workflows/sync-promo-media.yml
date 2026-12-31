@@ -1,4 +1,5 @@
 name: Sync promotional videos
+# Publishes direct same-origin MP4 assets for browser-safe playback.
 on:
   push:
     branches: [main]

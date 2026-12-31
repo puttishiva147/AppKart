@@ -1091,7 +1091,7 @@
       "No public app download is offered."
     ],
     "priority": "major",
-    "releaseStatus": "In development",
+    "releaseStatus": "Coming Soon",
     "keywords": [
       "Briick",
       "company building",
@@ -1110,9 +1110,8 @@
       "version": null,
       "url": null,
       "status": "unavailable",
-      "note": "Briick is listed for product discovery only. No APK or app package is published or hosted by AppKart."
+      "note": "Briick is coming soon. The official website and public access will be announced when the product is ready."
     },
-    "officialWebsite": "https://github.com/puttishiva147/Briick",
     "publicRepository": "https://github.com/puttishiva147/Briick",
     "lastUpdated": "2026-12-27T16:32:30Z",
     "previewVideo": "/api/video?id=1bg6RCOvey_Nt4s7QlALXf40ZqeQ4uNW3"

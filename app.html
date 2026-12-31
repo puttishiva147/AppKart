@@ -290,6 +290,7 @@ main{padding:30px 0 68px!important}
 @media(max-width:760px){.ezflexz-logo-frame{flex-basis:240px;width:min(100%,240px);height:60px;border-radius:18px!important;clip-path:inset(0 round 18px)!important;-webkit-clip-path:inset(0 round 18px)!important}}
 .cinematic-preview video{display:block;width:100%;aspect-ratio:16/9;max-height:560px;object-fit:contain;background:#03070d;border-radius:14px}.cinematic-preview-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.cinematic-preview-head span{font-size:9px;letter-spacing:.18em;color:var(--blue);font-weight:800}.cinematic-preview-head b{font-size:12px;color:var(--muted)}
 </style>
+<link rel="stylesheet" href="./promo-system.css">
 </head>
 <body>
 <header class="topbar"><div class="shell top-inner"><a class="brand" href="./" aria-label="AppKart home"><img src="https://d2ol7oe51mr4n9.cloudfront.net/user_3BvbTfd0Ur59KTcMMTRcfphnn9V/fa9b0b46-eabb-439f-906c-b623160ef4c2.png" alt="AppKart official logo"></a><div class="head-actions"><a class="back explore-cta" href="./" aria-label="Explore all applications"><span class="explore-icon">⌕</span><span>Explore apps</span><span class="explore-arrow">↗</span></a></div></div></header>
@@ -328,4 +329,5 @@ const schema={"@context":"https://schema.org","@type":"SoftwareApplication","nam
 
 fetch("./apps.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Catalogue unavailable");return r.json()}).then(all=>{if(!Array.isArray(all))throw Error("Invalid catalogue");const p=all.find(x=>x.slug===slug||x.aliases?.some(a=>a.toLowerCase()===String(slug||"").toLowerCase()));if(!p){root.innerHTML='<section class="panel"><h1>Application not found</h1><p>This application is not in the AppKart catalogue.</p><a class="btn primary" href="./">Return to applications</a></section>';return}render(p,all)}).catch(()=>{root.innerHTML='<section class="panel"><h1>Catalogue unavailable</h1><p>Application information could not be loaded.</p><a class="btn primary" href="./">Return to AppKart</a></section>'});
 </script>
+<script src="./promo-system.js" defer></script>
 </body></html>

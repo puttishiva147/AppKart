@@ -13,7 +13,8 @@
       "description": "From a bold concept to a cinematic video, create something people stop scrolling for.",
       "video": "/api/video?id=1pbMsheRwqh__-FncvGy3z53X2jFx1kE2",
       "url": "https://ezflexzofficial.netlify.app/",
-      "cta": "Explore EZflexz ↗"
+      "cta": "Explore EZflexz ↗",
+      "poster": "./ezflexz-original-logo.svg"
     },
     {
       "brand": "Briick",

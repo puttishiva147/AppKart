@@ -11,7 +11,7 @@
       "title": "Make your idea the main character.",
       "kicker": "Featured brand · EZflexz",
       "description": "From a bold concept to a cinematic video, create something people stop scrolling for.",
-      "video": "https://drive.usercontent.google.com/download?id=1pbMsheRwqh__-FncvGy3z53X2jFx1kE2&export=download&confirm=t",
+      "video": "/api/video?id=1pbMsheRwqh__-FncvGy3z53X2jFx1kE2",
       "url": "https://ezflexzofficial.netlify.app/",
       "cta": "Explore EZflexz ↗"
     },
@@ -20,7 +20,7 @@
       "title": "Build what comes next.",
       "kicker": "Featured product · Briick",
       "description": "Discover Briick — a collaboration platform for founders, teams and contributors.",
-      "video": "https://drive.usercontent.google.com/download?id=1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT&export=download&confirm=t",
+      "video": "/api/video?id=1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT",
       "url": "https://github.com/puttishiva147/Briick",
       "cta": "Explore Briick ↗"
     },

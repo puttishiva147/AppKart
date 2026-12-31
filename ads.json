@@ -21,7 +21,7 @@
       "title": "Build what comes next.",
       "kicker": "Featured product · Briick",
       "description": "Discover Briick — a collaboration platform for founders, teams and contributors.",
-      "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BvbTfd0Ur59KTcMMTRcfphnn9V/ace6ad70-b0e4-4d37-8860-3f6657f35d69.mp4",
+      "video": "/api/video?id=1bg6RCOvey_Nt4s7QlALXf40ZqeQ4uNW3",
       "url": "https://github.com/puttishiva147/Briick",
       "cta": "Explore Briick ↗",
       "poster": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BvbTfd0Ur59KTcMMTRcfphnn9V/e62b4bec-7292-494e-995b-bc63733bae30.png"
@@ -33,7 +33,8 @@
       "description": "Explore YUKRI — an Android-first AI workflow coordination foundation.",
       "url": "https://github.com/puttishiva147/YUKRI",
       "cta": "Explore YUKRI ↗",
-      "poster": "./yukri-original-logo.svg"
+      "poster": "./yukri-original-logo.svg",
+      "video": "/api/video?id=18Fg37vMdbUvA2SmPnylEFxSAMdrqJttF"
     },
     {
       "brand": "VEIL",
@@ -42,7 +43,8 @@
       "description": "Explore VEIL — privacy controls for selected incoming notifications.",
       "url": "https://puttishiva147.github.io/Veil-Privacy-Focused-/",
       "cta": "Explore VEIL ↗",
-      "poster": "./veil-official-logo.svg"
+      "poster": "./veil-official-logo.svg",
+      "video": "/api/video?id=1JNPASndYRXYeE3vowKn_UCzFGW4S4Ov2"
     }
   ],
   "rotationSeconds": 70

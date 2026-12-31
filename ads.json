@@ -22,7 +22,8 @@
       "description": "Discover Briick — a collaboration platform for founders, teams and contributors.",
       "video": "/api/video?id=1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT",
       "url": "https://github.com/puttishiva147/Briick",
-      "cta": "Explore Briick ↗"
+      "cta": "Explore Briick ↗",
+      "poster": "https://raw.githubusercontent.com/puttishiva147/Briick/main/assets/briick-app-icon.png"
     },
     {
       "brand": "YUKRI",
@@ -30,7 +31,8 @@
       "kicker": "Featured product · YUKRI",
       "description": "Explore YUKRI — an Android-first AI workflow coordination foundation.",
       "url": "https://github.com/puttishiva147/YUKRI",
-      "cta": "Explore YUKRI ↗"
+      "cta": "Explore YUKRI ↗",
+      "poster": "./yukri-original-logo.svg"
     },
     {
       "brand": "VEIL",
@@ -38,7 +40,8 @@
       "kicker": "Featured product · VEIL",
       "description": "Explore VEIL — privacy controls for selected incoming notifications.",
       "url": "https://puttishiva147.github.io/Veil-Privacy-Focused-/",
-      "cta": "Explore VEIL ↗"
+      "cta": "Explore VEIL ↗",
+      "poster": "./veil-official-logo.svg"
     }
   ],
   "rotationSeconds": 70

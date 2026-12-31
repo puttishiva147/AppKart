@@ -1,50 +1,23 @@
-const ALLOWED = new Set([
-  "1pbMsheRwqh__-FncvGy3z53X2jFx1kE2",
-  "1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT"
-]);
-async function get(url, range, cookie) {
-  const headers = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36", "Accept": "video/mp4,video/*,application/octet-stream,*/*" };
-  if (range) headers.Range = range;
-  if (cookie) headers.Cookie = cookie;
-  return fetch(url, { headers, redirect: "follow" });
+const ALLOWED = new Set(["1pbMsheRwqh__-FncvGy3z53X2jFx1kE2","1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT"]);
+const UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36";
+const isMedia=r=>{const t=(r.headers.get("content-type")||"").toLowerCase();return r.ok&&(t.startsWith("video/")||t.includes("application/octet-stream")||t.includes("binary/octet-stream"));};
+function cookies(r){return (r.headers.get("set-cookie")||"").split(/, (?=[^;,]+=)/).map(x=>x.split(";")[0]).filter(Boolean).join("; ");}
+async function get(url,range,cookie){const h={"User-Agent":UA,"Accept":"video/mp4,video/*,application/octet-stream,*/*"};if(range)h.Range=range;if(cookie)h.Cookie=cookie;return fetch(url,{headers:h,redirect:"follow"});}
+async function resolve(id,range){
+ const first=await get("https://drive.google.com/uc?export=download&id="+encodeURIComponent(id),range);
+ if(isMedia(first))return first;
+ const cookie=cookies(first);
+ const html=(first.headers.get("content-type")||"").includes("text/html")?await first.text():"";
+ const token=((cookie.match(/download_warning[^=]*=([^;]+)/)||[])[1])||((html.match(/[?&]confirm=([0-9A-Za-z_-]+)/)||html.match(/name=["']confirm["']\s+value=["']([^"']+)/i)||html.match(/confirm=([0-9A-Za-z_-]+)/)||[])[1])||"";
+ if(token){const r=await get("https://drive.usercontent.google.com/download?id="+encodeURIComponent(id)+"&export=download&confirm="+encodeURIComponent(token),range,cookie);if(isMedia(r))return r;await r.body?.cancel();}
+ const direct=await get("https://drive.usercontent.google.com/download?id="+encodeURIComponent(id)+"&export=download&confirm=t",range,cookie);
+ if(isMedia(direct))return direct;
+ const detail=direct.status+" "+(direct.headers.get("content-type")||"unknown content type");await direct.body?.cancel();
+ throw new Error("Drive returned "+detail+". The source must be shared as Anyone with the link.");
 }
-const media = r => r.ok && /^(video\/|application\/octet-stream)/i.test(r.headers.get("content-type") || "");
-module.exports = async function handler(req, res) {
-  const id = String(req.query.id || "");
-  if (!ALLOWED.has(id)) return res.status(400).send("Unknown promotional video");
-  const range = req.headers.range;
-  let stream = null, reason = "Google Drive did not return a video stream";
-  try {
-    // Start on the canonical Drive host so its confirmation cookie/token can be collected.
-    const first = await get("https://drive.google.com/uc?export=download&id=" + encodeURIComponent(id), range);
-    if (media(first)) stream = first;
-    else {
-      const cookie = (first.headers.get("set-cookie") || "").split(/, (?=[^;,]+=)/).map(v => v.split(";")[0]).filter(Boolean).join("; ");
-      const html = (first.headers.get("content-type") || "").includes("text/html") ? await first.text() : "";
-      const token = (html.match(/[?&]confirm=([0-9A-Za-z_-]+)/) || html.match(/name=["']confirm["']\s+value=["']([^"']+)/i) || html.match(/confirm=([0-9A-Za-z_-]+)/) || [])[1];
-      reason = "Drive returned " + first.status + " " + (first.headers.get("content-type") || "");
-      if (token) {
-        const confirmed = await get("https://drive.usercontent.google.com/download?id=" + encodeURIComponent(id) + "&export=download&confirm=" + encodeURIComponent(token), range, cookie);
-        if (media(confirmed)) stream = confirmed;
-        else { reason = "Confirmed download returned " + confirmed.status + " " + (confirmed.headers.get("content-type") || ""); await confirmed.body?.cancel(); }
-      }
-    }
-    if (!stream) {
-      const direct = await get("https://drive.usercontent.google.com/download?id=" + encodeURIComponent(id) + "&export=download&confirm=t", range);
-      if (media(direct)) stream = direct;
-      else { reason = "Direct download returned " + direct.status + " " + (direct.headers.get("content-type") || ""); await direct.body?.cancel(); }
-    }
-  } catch (error) { reason = error.message; }
-  if (!stream) return res.status(502).json({ error: "Video source is unavailable. The Drive file must be shared as Anyone with the link.", detail: reason });
-  res.status(stream.status === 206 ? 206 : 200);
-  res.setHeader("Content-Type", stream.headers.get("content-type") || "video/mp4");
-  res.setHeader("Content-Disposition", "inline");
-  res.setHeader("Accept-Ranges", stream.headers.get("accept-ranges") || "bytes");
-  res.setHeader("Cache-Control", "public, max-age=3600, s-maxage=3600");
-  for (const h of ["content-length", "content-range", "last-modified", "etag"]) {
-    const value = stream.headers.get(h);
-    if (value) res.setHeader(h, value);
-  }
-  if (!stream.body) return res.end();
-  require("node:stream").Readable.fromWeb(stream.body).pipe(res);
+module.exports=async function(req,res){
+ const id=String(req.query.id||"");if(!ALLOWED.has(id))return res.status(404).json({error:"Unknown AppKart video"});
+ try{const up=await resolve(id,req.headers.range);res.status(up.status===206?206:200);res.setHeader("Content-Type",up.headers.get("content-type")||"video/mp4");res.setHeader("Content-Disposition","inline");res.setHeader("Accept-Ranges","bytes");res.setHeader("Cache-Control","public, max-age=1800, s-maxage=1800, stale-while-revalidate=3600");for(const h of ["content-length","content-range","last-modified","etag"]){const v=up.headers.get(h);if(v)res.setHeader(h,v);}if(!up.body)return res.end();const {pipeline}=require("node:stream");const {Readable}=require("node:stream");pipeline(Readable.fromWeb(up.body),res,e=>{if(e&& !res.headersSent)res.status(502).end("Video stream interrupted");});}
+ catch(e){if(!res.headersSent)res.status(502).json({error:"Promotional video unavailable",detail:e.message});else res.end();}
 };
+module.exports.config={maxDuration:60};

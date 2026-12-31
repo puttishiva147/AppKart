@@ -1073,7 +1073,7 @@
     "publisher": "Briick",
     "visibility": "Private",
     "repo": "https://github.com/puttishiva147/Briick",
-    "logo": "./briick-app-icon.png",
+    "logo": "https://raw.githubusercontent.com/puttishiva147/Briick/main/assets/briick-app-icon.png",
     "logoSource": "Official Briick logo copied from the canonical Briick repository assets; original artwork preserved.",
     "summary": "A company-building and collaboration platform for founders, teams, partners and contributors, bringing company discovery, workspaces, contribution records, proposals, milestones, resources and governance workflows into one product.",
     "features": [

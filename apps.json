@@ -1074,7 +1074,7 @@
     "visibility": "Private",
     "repo": "https://github.com/puttishiva147/Briick",
     "logo": "https://raw.githubusercontent.com/puttishiva147/Briick/main/assets/briick-app-icon.png",
-    "logoSource": "Official Briick logo copied from the canonical Briick repository assets; original artwork preserved.",
+    "logoSource": "Original Briick repository app icon and wordmark",
     "summary": "A company-building and collaboration platform for founders, teams, partners and contributors, bringing company discovery, workspaces, contribution records, proposals, milestones, resources and governance workflows into one product.",
     "features": [
       "Company discovery",
@@ -1110,8 +1110,10 @@
       "status": "unavailable",
       "note": "Briick is listed for product discovery only. No APK or app package is published or hosted by AppKart."
     },
-    "officialWebsite": null,
-    "publicRepository": null,
-    "lastUpdated": "2026-12-27T16:32:30Z"
+    "officialWebsite": "https://github.com/puttishiva147/Briick",
+    "publicRepository": "https://github.com/puttishiva147/Briick",
+    "lastUpdated": "2026-12-27T16:32:30Z",
+    "logoWordmark": "https://raw.githubusercontent.com/puttishiva147/Briick/main/assets/briick-wordmark.png",
+    "previewVideo": "https://drive.google.com/uc?export=download&id=1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT"
   }
 ]

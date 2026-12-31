@@ -333,5 +333,5 @@ const schema={"@context":"https://schema.org","@type":"SoftwareApplication","nam
 
 fetch("./apps.json",{cache:"default"}).then(r=>{if(!r.ok)throw Error("Catalogue unavailable");return r.json()}).then(all=>{if(!Array.isArray(all))throw Error("Invalid catalogue");const p=all.find(x=>x.slug===slug||x.aliases?.some(a=>a.toLowerCase()===String(slug||"").toLowerCase()));if(!p){root.innerHTML='<section class="panel"><h1>Application not found</h1><p>This application is not in the AppKart catalogue.</p><a class="btn primary" href="./">Return to applications</a></section>';return}render(p,all)}).catch(()=>{root.innerHTML='<section class="panel"><h1>Catalogue unavailable</h1><p>Application information could not be loaded.</p><a class="btn primary" href="./">Return to AppKart</a></section>'});
 </script>
-<script src="./ad-system.js?v=20261231-9" defer></script>
+<script src="./ad-system.js?v=20261231-10" defer></script>
 </body></html>

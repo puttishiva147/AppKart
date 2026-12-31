@@ -480,13 +480,13 @@ html{scroll-padding-top:12px}
 <div><p class="eyebrow">The application destination</p><h1>Good software.<br><span>One place.</span></h1><p class="hero-copy">Explore a growing collection of apps and digital tools. Find what each product does, check its release status, and open its official destination.</p><div class="hero-cta"><a class="btn primary" href="#catalogue">Explore applications <span>↗</span></a><a class="btn" href="#featured">Discover featured</a></div></div>
 <div class="hero-art"><div class="hero-orbit"></div><img class="hero-logo" src="./appkart-official-logo.svg" alt="AppKart brand mark"><div class="hero-stat"><strong id="hero-total">—</strong><span>listed applications</span></div></div>
 </div></section>
-<section class="ezflexz-promo" id="ezflexz-promo" aria-label="EZflexz video campaign">
+<section class="ezflexz-promo" id="ezflexz-promo" aria-label="Top advertisement · EZflexz">
  <div class="ezflexz-promo-copy"><p class="ezflexz-promo-label">Featured brand · EZflexz</p><h2>Make your idea the main character.</h2><p>From a bold concept to a cinematic video, create something people stop scrolling for.</p><a class="ezflexz-promo-button" href="https://ezflexzofficial.netlify.app/" target="_blank" rel="noopener noreferrer">Make your video ↗</a></div>
- <div class="campaign-video-wrap"><video class="campaign-video" data-drive-id="1pbMsheRwqh__-FncvGy3z53X2jFx1kE2" autoplay muted playsinline controls preload="metadata" aria-label="EZflexz promotional video"></video><span class="video-caption">EZflexz · Create something unforgettable</span></div>
+ <div class="campaign-video-wrap"><video class="campaign-video" data-drive-id="1pbMsheRwqh__-FncvGy3z53X2jFx1kE2" muted playsinline controls preload="none" aria-label="EZflexz promotional video"></video><span class="video-caption">EZflexz · Create something unforgettable</span></div>
  </section>
- <section class="brand-showcase" aria-label="Briick and Briick Admin video showcase">
- <div class="brand-showcase-copy"><span class="showcase-kicker">Built for the next move</span><h2>One platform. Clearer control.</h2><p>Explore Briick and its private Command Center through their own product films.</p><div class="showcase-links"><a href="./app.html?app=briick">Briick product ↗</a><a href="https://briick-command-center.vercel.app" target="_blank" rel="noopener noreferrer">Briick Admin ↗</a><a href="./app.html?app=yukri">YUKRI ↗</a><a href="./app.html?app=veil">VEIL ↗</a><a href="https://ezflexzofficial.netlify.app/" target="_blank" rel="noopener noreferrer">EZflexz ↗</a></div></div>
- <div class="showcase-video"><video data-drive-id="1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT" controls playsinline preload="metadata" aria-label="Briick Admin product video"></video><span>BRIICK COMMAND CENTER</span></div>
+ <section class="brand-showcase" aria-label="Bottom advertisement · Briick">
+ <div class="brand-showcase-copy"><span class="showcase-kicker">Featured product · Briick</span><h2>Build what comes next.</h2><p>Discover Briick — a collaboration platform for founders, teams and contributors.</p><div class="showcase-links"><a href="./app.html?app=briick">Explore Briick ↗</a><a href="./app.html?app=yukri">Explore YUKRI ↗</a><a href="./app.html?app=veil">Explore VEIL ↗</a></div></div>
+ <div class="showcase-video"><video data-drive-id="1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT" controls playsinline preload="none" aria-label="Briick product video"></video><span>BRIICK · PRODUCT FILM</span></div>
  </section>
  <button class="ezflexz-float" id="ezflexz-float" type="button" aria-label="Open EZflexz video offer"><img src="./ezflexz-promo-logo.svg" alt=""><span>Make a video</span></button>
  <div class="ezflexz-modal" id="ezflexz-modal" hidden role="dialog" aria-modal="true" aria-labelledby="ezflexz-modal-title"><div class="ezflexz-modal-card"><button class="ezflexz-modal-close" type="button" aria-label="Close">×</button><p class="ezflexz-promo-label">EZflexz Studio</p><h2 id="ezflexz-modal-title">Your idea deserves a bigger screen.</h2><p>Turn your concept into a video people remember.</p><a class="ezflexz-promo-button" href="https://ezflexzofficial.netlify.app/" target="_blank" rel="noopener noreferrer">Make your video ↗</a></div></div>
@@ -534,7 +534,11 @@ init();
 
 // Highlight the section shortcut currently in view.
 (()=>{const links=[...document.querySelectorAll('.section-nav-link[href^="#"]')];const targets=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);if(!('IntersectionObserver'in window)||!targets.length)return;const observer=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;links.forEach(a=>a.classList.toggle('is-active',a.getAttribute('href')==='#'+visible.target.id));},{rootMargin:'-18% 0px -65% 0px',threshold:[0,.1,.35]});targets.forEach(t=>observer.observe(t));})();
-document.querySelectorAll("video[data-drive-id]").forEach(v=>{v.src="https://drive.google.com/uc?export=download&id="+encodeURIComponent(v.dataset.driveId);});
+document.querySelectorAll("video[data-drive-id]").forEach(v=>{
+ const id=v.dataset.driveId;
+ v.src="https://drive.usercontent.google.com/download?id="+encodeURIComponent(id)+"&export=download&confirm=t";
+ v.load();
+});
 const ezButton=document.getElementById("ezflexz-float"),ezModal=document.getElementById("ezflexz-modal");
 ezButton?.addEventListener("click",()=>{ezModal.hidden=false;ezModal.querySelector("button")?.focus()});
 ezModal?.querySelector(".ezflexz-modal-close")?.addEventListener("click",()=>{ezModal.hidden=true;ezButton?.focus()});

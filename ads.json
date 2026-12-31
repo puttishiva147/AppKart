@@ -24,7 +24,7 @@
       "video": "/api/video?id=1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT",
       "url": "https://github.com/puttishiva147/Briick",
       "cta": "Explore Briick ↗",
-      "poster": "https://raw.githubusercontent.com/puttishiva147/Briick/main/assets/briick-logo.jpg"
+      "poster": "./briick-logo.jpg"
     },
     {
       "brand": "YUKRI",

@@ -23,6 +23,23 @@
       "video": "https://drive.usercontent.google.com/download?id=1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT&export=download&confirm=t",
       "url": "https://github.com/puttishiva147/Briick",
       "cta": "Explore Briick ↗"
+    },
+    {
+      "brand": "YUKRI",
+      "title": "Your AI workflow, intelligently connected.",
+      "kicker": "Featured product · YUKRI",
+      "description": "Explore YUKRI — an Android-first AI workflow coordination foundation.",
+      "url": "https://github.com/puttishiva147/YUKRI",
+      "cta": "Explore YUKRI ↗"
+    },
+    {
+      "brand": "VEIL",
+      "title": "Your notifications. Your privacy.",
+      "kicker": "Featured product · VEIL",
+      "description": "Explore VEIL — privacy controls for selected incoming notifications.",
+      "url": "https://puttishiva147.github.io/Veil-Privacy-Focused-/",
+      "cta": "Explore VEIL ↗"
     }
-  ]
+  ],
+  "rotationSeconds": 70
 }

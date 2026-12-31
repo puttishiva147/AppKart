@@ -524,5 +524,5 @@ init();
 (()=>{const links=[...document.querySelectorAll('.section-nav-link[href^="#"]')];const targets=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);if(!('IntersectionObserver'in window)||!targets.length)return;const observer=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;links.forEach(a=>a.classList.toggle('is-active',a.getAttribute('href')==='#'+visible.target.id));},{rootMargin:'-18% 0px -65% 0px',threshold:[0,.1,.35]});targets.forEach(t=>observer.observe(t));})();
 
 </script>
-<script src="./ad-system.js?v=20261231-8" defer></script>
+<script src="./ad-system.js?v=20261231-9" defer></script>
 </body></html>

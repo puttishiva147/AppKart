@@ -17,6 +17,14 @@ Edit product records only in `apps.json`. Homepage, category filters, search, ca
 
 Each record includes a `downloadConfig` object. To enable a public download, set a validated public HTTPS URL and `status: "ready"`. Do not publish private Drive URLs or temporary workflow artifact ZIPs as direct APK links. Web apps use their verified `website` destination.
 
+## Platform-wide advertising
+- `ad-system.js` injects a shared top and bottom promotional placement on every HTML page (`index.html`, `app.html`, `privacy.html`, and `terms.html`).
+- `ads.json` is the single campaign registry. Add each new promotional video or link as a new object in its `campaigns` array; the shared system makes every campaign eligible for both placements across all pages.
+- Campaign fields: `brand`, `title`, `kicker`, `description`, `video` (optional direct, publicly playable video URL), `url` (official destination), and `cta`.
+- Videos are user-initiated with controls; they do not autoplay. Both placements rotate through the registry on page load.
+- Any `previewVideo` URL in `apps.json` is also discovered and made eligible automatically, without editing individual HTML pages.
+- Use direct, publicly accessible video URLs that support browser playback. A Drive sharing page is not a direct video stream.
+
 ## Product identity
 - YUKRI is the current name for VEXORA.
 - PUNCHX is the unified AssistX + Punchoo product; those names are aliases, not separate listings.

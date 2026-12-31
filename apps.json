@@ -66,7 +66,8 @@
     "officialWebsite": null,
     "publicRepository": null,
     "lastUpdated": null,
-    "repo": "https://github.com/puttishiva147/YUKRI"
+    "repo": "https://github.com/puttishiva147/YUKRI",
+    "previewVideo": "/api/video?id=18Fg37vMdbUvA2SmPnylEFxSAMdrqJttF"
   },
   {
     "slug": "veil",
@@ -147,7 +148,8 @@
     "logoDark": false,
     "releaseTag": "appkart-latest",
     "releaseDate": "2026-12-19",
-    "releaseChannel": "Latest public APK"
+    "releaseChannel": "Latest public APK",
+    "previewVideo": "/api/video?id=1JNPASndYRXYeE3vowKn_UCzFGW4S4Ov2"
   },
   {
     "slug": "flexo-ai",
@@ -1113,6 +1115,6 @@
     "officialWebsite": "https://github.com/puttishiva147/Briick",
     "publicRepository": "https://github.com/puttishiva147/Briick",
     "lastUpdated": "2026-12-27T16:32:30Z",
-    "previewVideo": "https://d2ol7oe51mr4n9.cloudfront.net/user_3BvbTfd0Ur59KTcMMTRcfphnn9V/ace6ad70-b0e4-4d37-8860-3f6657f35d69.mp4"
+    "previewVideo": "/api/video?id=1bg6RCOvey_Nt4s7QlALXf40ZqeQ4uNW3"
   }
 ]

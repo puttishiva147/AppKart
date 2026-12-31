@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "rotationSeconds": 18,
+  "promotions": [
+    {
+      "id": "ezflexz",
+      "title": "EZflexz Studios",
+      "eyebrow": "Featured brand",
+      "description": "Turn your ideas into cinematic videos and creative experiences.",
+      "url": "https://ezflexzofficial.netlify.app/",
+      "videoId": "1pbMsheRwqh__-FncvGy3z53X2jFx1kE2",
+      "cta": "Explore EZflexz"
+    },
+    {
+      "id": "briick",
+      "title": "Briick",
+      "eyebrow": "Featured product",
+      "description": "Discover Briick — a collaboration platform for founders, teams and contributors.",
+      "url": "https://github.com/puttishiva147/Briick",
+      "videoId": "1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT",
+      "cta": "Explore Briick"
+    }
+  ]
+}

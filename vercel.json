@@ -1,0 +1,22 @@
+{
+  "headers": [
+    {
+      "source": "/(apps|ads)\\.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(ad-system\\.js|.*\\.(svg|png|jpg|jpeg|webp|woff2))",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
+  ]
+}

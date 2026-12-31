@@ -11,11 +11,12 @@ function enhanceOneVideo(v){
  if(v.closest(".ak-ad")||v.dataset.akEnhanced==="1")return;
  v.dataset.akEnhanced="1";v.autoplay=true;v.muted=true;v.defaultMuted=true;v.loop=true;v.playsInline=true;v.playbackRate=1.3;v.defaultPlaybackRate=1.3;v.preload="none";
  ["autoplay","muted","loop","playsinline","webkit-playsinline"].forEach(a=>v.setAttribute(a,""));
- v.addEventListener("loadedmetadata",()=>{v.playbackRate=1.3;v.defaultPlaybackRate=1.3;},{once:true});
+ const play=()=>{v.muted=true;v.defaultMuted=true;v.playbackRate=1.3;v.defaultPlaybackRate=1.3;const p=v.play();if(p&&p.catch)p.catch(()=>{v.dataset.akAutoplayBlocked="1";});};
+ const load=()=>{if(v.dataset.akLoaded==="1"){if(v.readyState>=2)play();return;}const source=v.dataset.src||v.getAttribute("data-src")||v.getAttribute("src");if(!source)return;v.dataset.akLoaded="1";v.preload="auto";if(!v.getAttribute("src"))v.setAttribute("src",source);v.load();if(v.readyState>=2)play();};
+ v.addEventListener("loadedmetadata",()=>{v.playbackRate=1.3;v.defaultPlaybackRate=1.3;});
+ v.addEventListener("canplay",play);
  v.addEventListener("error",()=>{v.dataset.akVideoFailed="1";},{once:true});
- const start=()=>{if(!v.src){const source=v.dataset.src||v.getAttribute("data-src");if(source){v.src=source;v.load();}else return;}v.preload="auto";if(v.readyState>=2){v.playbackRate=1.3;const p=v.play();if(p&&p.catch)p.catch(()=>{});}};
- v.addEventListener("canplay",()=>{v.playbackRate=1.3;const p=v.play();if(p&&p.catch)p.catch(()=>{});},{once:true});
- if("IntersectionObserver" in window){const o=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)start();else v.pause();}),{rootMargin:"180px 0px",threshold:0.05});o.observe(v);}else start();
+ if("IntersectionObserver" in window){const o=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)load();else v.pause();}),{rootMargin:"260px 0px",threshold:0.05});o.observe(v);}else load();
 }
 function enhanceInlineVideos(){
  document.querySelectorAll("video").forEach(enhanceOneVideo);

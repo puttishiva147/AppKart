@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/(apps|ads)\\.json",
+      "source": "/apps.json",
       "headers": [
         {
           "key": "Cache-Control",
@@ -10,7 +10,16 @@
       ]
     },
     {
-      "source": "/(ad-system\\.js|.*\\.(svg|png|jpg|jpeg|webp|woff2))",
+      "source": "/ads.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/ad-system.js",
       "headers": [
         {
           "key": "Cache-Control",

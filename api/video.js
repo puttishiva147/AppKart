@@ -1,4 +1,4 @@
-const ALLOWED = new Set(["1pbMsheRwqh__-FncvGy3z53X2jFx1kE2","1fBA6Dmn5KJJqKHb6UAGa3sCy9Vi-fHcT"]);
+const ALLOWED = new Set(["1JNPASndYRXYeE3vowKn_UCzFGW4S4Ov2","18Fg37vMdbUvA2SmPnylEFxSAMdrqJttF","1bg6RCOvey_Nt4s7QlALXf40ZqeQ4uNW3","1pbMsheRwqh__-FncvGy3z53X2jFx1kE2"]);
 const UA="Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 Chrome/131 Mobile Safari/537.36";
 const isMedia=r=>{const t=(r.headers.get("content-type")||"").toLowerCase();return r.ok&&(t.startsWith("video/")||t.includes("application/octet-stream")||t.includes("binary/octet-stream"));};
 function cookies(r){return (r.headers.get("set-cookie")||"").split(/, (?=[^;,]+=)/).map(x=>x.split(";")[0]).filter(Boolean).join("; ");}

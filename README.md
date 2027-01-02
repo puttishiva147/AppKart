@@ -49,3 +49,12 @@ SHIVA TECHNOLOGIES GROUP (STG) · Founder: Putti Shiva Mallaya
 
 ## Repository standards
 [Contributing guidelines](CONTRIBUTING.md) · [Security policy](SECURITY.md)
+
+## Credits
+
+- **Platform:** AppKart — application catalogue and distribution platform
+- **Founder and platform creator:** Putti Shiva Mallaya
+- **Corporate attribution:** SHIVA TECHNOLOGIES GROUP (STG)
+- **Official corporate website:** https://shiva-technologies-group.vercel.app/
+
+AppKart is a distribution platform and catalogue; it is not presented as a separate STG product.
